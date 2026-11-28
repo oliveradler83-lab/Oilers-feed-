@@ -1,5 +1,21 @@
 [
  {
+  "id": "6ec8cc4424b8",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Vasily Podkolzin hat in 28 Spielen 14 Tore und 10 Vorlagen gesammelt. Das macht zusammen 24 Punkte in dieser Saison! Mit so vielen Scorerpunkten zeigt er, wie wertvoll er für die Oilers ist. 🔥 Let's go, Vasily!\n\n#Oilers #LetsGoOilers #Podkolzin",
+  "image": "img/5c57d34b21cf.png",
+  "link": null,
+  "created": "2026-11-28T20:10:57+00:00"
+ },
+ {
+  "id": "d6f693159ff5",
+  "type": "News",
+  "text": "📰 NEWS\n\nAutsch! 😬 Die Oilers waren ausgeruht und trotzdem haben die Seattle Kraken sie richtig müde aussehen lassen. Laut Edmonton Journal war das ein echter Dämpfer. Kopf hoch, Oilers-Familie, weiter geht's! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEE4b3JLc0tsUldVeDhYZnJhWnNQY0pnMWJrMjJTblNNX2pmeGo5c2oxTlVzYi1GUko1M0I3YmNYdElTdmp4Vjd6aEJzQnFNSVJQZ0JlRXhQVWlJa3ZxZW1qckdrQUs5UkgybS11elAyS21uSjN3bWRZUzBXOUtpRDZNRXk3cmlZUkVjbTgyNTBuWW1jaUNlbVFvdldnYWp4Q2NzWUNvdHRtcldWZ2MwN1E3X3VJZEV2LTBhZXZZaUVPWDR6clZITVNR?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEE4b3JLc0tsUldVeDhYZnJhWnNQY0pnMWJrMjJTblNNX2pmeGo5c2oxTlVzYi1GUko1M0I3YmNYdElTdmp4Vjd6aEJzQnFNSVJQZ0JlRXhQVWlJa3ZxZW1qckdrQUs5UkgybS11elAyS21uSjN3bWRZUzBXOUtpRDZNRXk3cmlZUkVjbTgyNTBuWW1jaUNlbVFvdldnYWp4Q2NzWUNvdHRtcldWZ2MwN1E3X3VJZEV2LTBhZXZZaUVPWDR6clZITVNR?oc=5",
+  "created": "2026-11-28T20:11:06+00:00"
+ },
+ {
   "id": "07053bf12b0c",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\nUff, heute hat's leider nicht gereicht! 😤 Die Oilers verlieren zuhause gegen die Seattle Kraken mit 2:4. Kopf hoch, Jungs, das nächste Spiel kommt bestimmt! 💪 Wir stehen trotzdem hinter euch! 🏒\n\n#Oilers #LetsGoOilers #Kraken",
@@ -468,21 +484,5 @@
   "image": "img/ccb4cb73162c.png",
   "link": null,
   "created": "2026-11-22T09:52:40+00:00"
- },
- {
-  "id": "80f5deed9a3b",
-  "type": "News",
-  "text": "📰 NEWS\n\nWas für ein verrücktes Spiel! 😬 Leider hat es für unsere Oilers eine ordentliche Klatsche gesetzt. Das Edmonton Journal hat die Spieler benotet. Schaut rein, wer sich trotzdem hervorgetan hat und wo es gehakt hat. Kopf hoch, Oil Country, wir kommen zurück! 💙🧡 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2JhV2xHeFMzWU90WG5NTnUzbGdFU0Y2UFpBWEZlaHI3Tkd4WTlvc0tZbVJLMGVSQWJhSmVLU0tPUEhYaURtR3htblNKYXlSVEp3enFtS0JoZ3NuNWZLbHpmNG9jSFgzd3NTa1V3a3VmUmJlWDhhZDl0Qk1kYS1acko1X0Znb0VzdWl2NVA3YVJ2c01UTlpYWmY1cl9oZnlIOU1BZUJZMjNESmpVc19icmtVMi13cEU?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2JhV2xHeFMzWU90WG5NTnUzbGdFU0Y2UFpBWEZlaHI3Tkd4WTlvc0tZbVJLMGVSQWJhSmVLU0tPUEhYaURtR3htblNKYXlSVEp3enFtS0JoZ3NuNWZLbHpmNG9jSFgzd3NTa1V3a3VmUmJlWDhhZDl0Qk1kYS1acko1X0Znb0VzdWl2NVA3YVJ2c01UTlpYWmY1cl9oZnlIOU1BZUJZMjNESmpVc19icmtVMi13cEU?oc=5",
-  "created": "2026-11-22T09:52:49+00:00"
- },
- {
-  "id": "9fd534735ed9",
-  "type": "News",
-  "text": "📰 NEWS\n\nHarte Lektion für die Oilers 😬 Gegen den amtierenden Champion Hurricanes hat's eine Niederlage gegeben, die laut Sportsnet vor allem eins war: ein Reality-Check. Kopf hoch, Oilers-Familie, so lernt man auch! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0VhRDg3eHA1WmoyU2NJZGd6UnVnVHlDUEp3Yjh6cjlRdEF5bDF5WUZ4X1RGZW41TkhRSWpjbjRma1ZQSERQSjF4Nnhydm5RWXV6RnVGYS1nY1ZiT2FXYzV2bksxOXg1Y2gxWkNtaW0yaHRYMlNxbnVuMDBibmd2dVpYT3pfYy1PNWxUZDhVYkxvQnVRWmlrNWg2d280MGZ0NElfVHZn?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0VhRDg3eHA1WmoyU2NJZGd6UnVnVHlDUEp3Yjh6cjlRdEF5bDF5WUZ4X1RGZW41TkhRSWpjbjRma1ZQSERQSjF4Nnhydm5RWXV6RnVGYS1nY1ZiT2FXYzV2bksxOXg1Y2gxWkNtaW0yaHRYMlNxbnVuMDBibmd2dVpYT3pfYy1PNWxUZDhVYkxvQnVRWmlrNWg2d280MGZ0NElfVHZn?oc=5",
-  "created": "2026-11-22T09:52:49+00:00"
  }
 ]
