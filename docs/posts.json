@@ -1,5 +1,53 @@
 [
  {
+  "id": "2488cfdf10a3",
+  "type": "Spiel",
+  "text": "🏒 SPIELBERICHT\n\n🔥 OILERS SIEG AUSWÄRTS! 🏒 Bei den Seattle Kraken hat unser Team am 28.11. mit 3:2 gewonnen! Die Entscheidung fiel nach Verlängerung/Shootout, was für ein Krimi! 🙌 Let's go, Oilers! #Oilers #LetsGoOilers #NHL",
+  "image": null,
+  "link": null,
+  "created": "2026-11-29T10:30:34+00:00"
+ },
+ {
+  "id": "cc0f12869095",
+  "type": "Vorschau",
+  "text": "🔜 SPIELVORSCHAU\n\nLeute, aufgepasst! 🏒 Am 02.12.2026 um 02:00 Uhr (deutsche Zeit) geht's im Rogers Place los: Heimspiel gegen die Buffalo Sabres! 🔥 Stellt euch den Wecker, holt euch Kaffee und Snacks und fiebert mit uns mit. Die Halle wird brennen, also lasst uns den Lärm machen! 🧡💙 #Oilers #LetsGoOilers #Mitfiebern",
+  "image": null,
+  "link": null,
+  "created": "2026-11-29T10:30:36+00:00"
+ },
+ {
+  "id": "c75c90504f38",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact: Evan Bouchard hat diese Saison schon 45 Punkte in 29 Spielen gesammelt! 🔥 Dabei stehen 13 Tore und satte 32 Vorlagen auf seiner Liste. Der Mann ist eine echte Assist-Maschine! 🏒 #Oilers #LetsGoOilers #Bouchard",
+  "image": "img/ccb4cb73162c.png",
+  "link": null,
+  "created": "2026-11-29T10:30:38+00:00"
+ },
+ {
+  "id": "a6ccabcc822e",
+  "type": "Tabelle",
+  "text": "📊 TABELLE\n\n🏒 Tabellen-Update! Die Oilers haben 29 Spiele absolviert: 18 Siege, 7 Niederlagen und 4 OT-Niederlagen, das sind 40 Punkte! 🔥 Damit stehen wir auf Platz 1 in der Pacific Division und Platz 2 in der Western Conference. Zuletzt gab's einen Sieg, weiter so! #Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-11-29T10:30:40+00:00"
+ },
+ {
+  "id": "da6045986afa",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers mit einem Sieg in der Overtime! 🔥 Unsere Jungs haben die Kraken 3:2 besiegt, und das Spiel ging bis in die Verlängerung. Den Quick Recap gibt's auf NHL.com. 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiekFVX3lxTE5haTdVcUJGSllxX2xibFd2UmhfeHZjbF9uUHVfcUR1Q0lTNG44SzM5QmdlOE5uZ2Y0bFc5Zl8xcXpUekhnM1lOUC01WXNzQnZ4VTI2NU5oMUREVlFacVVCRl9HemhLMDBqZUNJaUhvamNIVVFVTGtCbE1B?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5haTdVcUJGSllxX2xibFd2UmhfeHZjbF9uUHVfcUR1Q0lTNG44SzM5QmdlOE5uZ2Y0bFc5Zl8xcXpUekhnM1lOUC01WXNzQnZ4VTI2NU5oMUREVlFacVVCRl9HemhLMDBqZUNJaUhvamNIVVFVTGtCbE1B?oc=5",
+  "created": "2026-11-29T10:30:48+00:00"
+ },
+ {
+  "id": "69c31bab2cdf",
+  "type": "News",
+  "text": "📰 NEWS\n\nDie Oilers haben die Blutung gestoppt! 🙌 Laut Edmonton Journal war es ein echtes „Hail Mary aller Hail Marys“, der den Abwärtstrend beendet hat. Mehr Details gibt's im Artikel. Wer hat den Moment live gesehen? 🏒\n\n#Oilers #LetsGoOilers #EdmontonOilers\n\nQuelle: https://news.google.com/rss/articles/CBMihgFBVV95cUxPdjlvNERBblRLdWJSUmpqdlJ2LTRPRk1CclloX1I2M1pUcTBDQnVLZ01IX0NvWEJ2TmJqblZBMmx3LXl1RUlOZmYzbDdka3oyakFwbTluV3ZiRG5mRzBkakE5SXcxZUI2ZmJiRnYzM2VseW15a0ozd1N5eVhVaFNpM1NNZUlBZw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdjlvNERBblRLdWJSUmpqdlJ2LTRPRk1CclloX1I2M1pUcTBDQnVLZ01IX0NvWEJ2TmJqblZBMmx3LXl1RUlOZmYzbDdka3oyakFwbTluV3ZiRG5mRzBkakE5SXcxZUI2ZmJiRnYzM2VseW15a0ozd1N5eVhVaFNpM1NNZUlBZw?oc=5",
+  "created": "2026-11-29T10:30:48+00:00"
+ },
+ {
   "id": "6e47ff83c8b4",
   "type": "Quiz",
   "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Vasily Podkolzin\nB) Kasperi Kapanen\nC) Mattias Ekholm\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
@@ -436,54 +484,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUF6VDZFWHdDMzBvamw5bkdSNlpObWxjQ0JMaXpqeEJhdFB0ajhWOVhwZUV1OF82ZEtGbWdBSFJ3RjFYRHNaYVpRckMxdXFtQkg5ZFJmYnpVNlVtd2RMaUVwNWFWRmlsV2dCQVFLNGhwNXlrRzFOWUZnZGdiNmhqNks1MXNOZnl5NjE4MlpaTjNReS15VVNFX09rc0J5N0psSGJvcXNhbDJGdw?oc=5",
   "created": "2026-11-23T20:16:05+00:00"
- },
- {
-  "id": "dfd265271cbd",
-  "type": "Spiel",
-  "text": "🏒 SPIELBERICHT\n\nSchade, Oilers! 🏒 Am 22.11. gab es auswärts bei den St. Louis Blues ein knappes 4:5 aus Oilers-Sicht. Die Entscheidung fiel erst nach Verlängerung/Shootout. Kopf hoch, Oilers Nation, das war ein Spiel bis zum Ende! 💪 #Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-11-23T07:41:03+00:00"
- },
- {
-  "id": "4f05b2551141",
-  "type": "Vorschau",
-  "text": "🔜 SPIELVORSCHAU\n\nLeute, aufgepasst! 🔥 Am 25.11. um 02:00 Uhr (deutsche Zeit) geht's im Rogers Place los: Heimspiel gegen die Vegas Golden Knights! Nachtschicht? Egal! Wir fiebern zusammen, schreien zusammen und pushen unsere Jungs nach vorne. Wer ist dabei? Schreibt's in den Chat! 🏒💛\n\n#Oilers #LetsGoOilers #Rogers",
-  "image": null,
-  "link": null,
-  "created": "2026-11-23T07:41:05+00:00"
- },
- {
-  "id": "2105820f0000",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Tore bei den Oilers in dieser Saison?\n\nA) Kasperi Kapanen\nB) Colton Dach\nC) Evan Bouchard\nD) Leon Draisaitl\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: D) Leon Draisaitl mit 23! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-11-23T07:41:05+00:00"
- },
- {
-  "id": "f1bc0a6df017",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Evan Bouchard hat in dieser Saison schon 39 Punkte nach 26 Spielen gesammelt! 12 Tore und 27 Vorlagen, und die Vorlagen sind fast doppelt so viele wie die Tore. Wer so auflegt, bringt die Offense richtig ins Rollen! 🏒\n\n#Oilers #LetsGoOilers #EvanBouchard",
-  "image": "img/ccb4cb73162c.png",
-  "link": null,
-  "created": "2026-11-23T07:41:07+00:00"
- },
- {
-  "id": "a045bf7edae8",
-  "type": "Tabelle",
-  "text": "📊 TABELLE\n\n🏒 Tabellen-Update! Die Oilers haben 26 Spiele absolviert: 17 Siege, 5 Niederlagen und 4 OT-Niederlagen, das ergibt 38 Punkte! 🔥 Damit stehen wir auf Platz 1 in der Pacific Division und auf Platz 2 in der Western Conference. Die aktuelle Serie: 1x OT. Let's go, Oilers! 💙🧡\n\n#Oilers #LetsGoOilers #NHL",
-  "image": null,
-  "link": null,
-  "created": "2026-11-23T07:41:09+00:00"
- },
- {
-  "id": "b2fcc769f155",
-  "type": "News",
-  "text": "📰 NEWS\n\nKnapp daneben! 😤 Die Oilers haben sich gegen die Blues im Penaltyschießen mit 4:5 geschlagen geben müssen. Kopf hoch, Oil Country, das nächste Spiel kommt bestimmt! 🛢️ #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMieEFVX3lxTE85bjFjUUJnUWJxbjJXNTl2cFBuMTFlMHB1S01lR3VVN3pQNU9YY185VF9vaktjLXZUUzFET2ZuWjNsVFhFR1gyVk5UbkVBTktKb2RmeUZzSkFzaTFDdnMzcnpEOXFaek1fNHJFZEliOVRDMHZlRF9XRw?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85bjFjUUJnUWJxbjJXNTl2cFBuMTFlMHB1S01lR3VVN3pQNU9YY185VF9vaktjLXZUUzFET2ZuWjNsVFhFR1gyVk5UbkVBTktKb2RmeUZzSkFzaTFDdnMzcnpEOXFaek1fNHJFZEliOVRDMHZlRF9XRw?oc=5",
-  "created": "2026-11-23T07:41:16+00:00"
  }
 ]
