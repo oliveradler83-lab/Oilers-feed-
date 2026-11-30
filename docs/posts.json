@@ -1,5 +1,38 @@
 [
  {
+  "id": "63118e7a71a4",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Vasily Podkolzin\nC) Leon Draisaitl\nD) Evan Bouchard\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: A) Connor McDavid mit 46! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-11-30T01:57:06+00:00"
+ },
+ {
+  "id": "69e9e6a01ed3",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🔥 Mathieu Joseph steht in dieser Saison bei 11 Punkten aus 29 Spielen, mit 4 Toren und 7 Vorlagen. Besonders stark: Seine 7 Assists zeigen, wie viel er fürs Team mitdenkt und andere in Szene setzt. Wer hat ihn schon gefeiert? 🙌\n\n#Oilers #LetsGoOilers #MathieuJoseph",
+  "image": "img/cd595bc1808a.png",
+  "link": null,
+  "created": "2026-11-30T01:57:07+00:00"
+ },
+ {
+  "id": "89afa005ead8",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers drehen das Spiel gegen die Kraken und holen sich den Comeback-Sieg! 🙌 Sportsnet sieht trotzdem ein Problem: Das Team verlässt sich weiterhin viel zu stark auf seine Stars. 🤔 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDRBWmlkblItYW1tQ0lQZUd2bVhzcG5pc3RjdVdkaDJUYmdJRWkxNHZvbWJ5RTk4WWlScE5yUHNHUHVVSXh6bUR0enhjQ0U4WlBzWW1fNzVNQWsxRlVPRGVDTDRqQjMzWHoxUmp6NDQ0cGROZV8wU0c1T0p1b09CUjNqRGtnVEFHaEhwcGtqY0k0TUxvZVBhRENHQW5KVk1yN0tLejBKWQ?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDRBWmlkblItYW1tQ0lQZUd2bVhzcG5pc3RjdVdkaDJUYmdJRWkxNHZvbWJ5RTk4WWlScE5yUHNHUHVVSXh6bUR0enhjQ0U4WlBzWW1fNzVNQWsxRlVPRGVDTDRqQjMzWHoxUmp6NDQ0cGROZV8wU0c1T0p1b09CUjNqRGtnVEFHaEhwcGtqY0k0TUxvZVBhRENHQW5KVk1yN0tLejBKWQ?oc=5",
+  "created": "2026-11-30T01:57:15+00:00"
+ },
+ {
+  "id": "a533e92691a4",
+  "type": "News",
+  "text": "📰 NEWS\n\n🔥 Was für ein Abend für einen Oilers-Prospect! Laut Inside The Rink hat er in einem Spiel vier Punkte gesammelt. Starke Leistung, die Lust auf mehr macht. Wer könnte das sein? Wir sind gespannt, wie es für ihn weitergeht! 🏒\n\n#Oilers #LetsGoOilers #Prospect\n\nQuelle: https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWN2OUs4WHIxVEoyMkNuS29jNVc5dXhKbDJOWjI0UGtjeUtYRnNjWDM0ZnNyaXM4MVp6Y1RhRElxQjRLVWdBT2FFblJrQlMwSTU4TlBFMkVQc1A0WWpqMkJubjlRamRBMUFKYVc4bFppX29BMGZVZlpZcW9xSUgwUUJ3?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMWN2OUs4WHIxVEoyMkNuS29jNVc5dXhKbDJOWjI0UGtjeUtYRnNjWDM0ZnNyaXM4MVp6Y1RhRElxQjRLVWdBT2FFblJrQlMwSTU4TlBFMkVQc1A0WWpqMkJubjlRamRBMUFKYVc4bFppX29BMGZVZlpZcW9xSUgwUUJ3?oc=5",
+  "created": "2026-11-30T01:57:15+00:00"
+ },
+ {
   "id": "c5911ea8c714",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact der Woche: Vasily Podkolzin hat in dieser Saison 29 Spiele absolviert und dabei 14 Tore und 10 Vorlagen gesammelt. Das sind starke 24 Punkte! 🏒 Jeder Treffer und jede Vorlage hilft dem Team. Wie zufrieden seid ihr mit seiner Saison? 💙\n\n#Oilers #LetsGoOilers #Podkolzin",
@@ -452,37 +485,5 @@
   "image": null,
   "link": null,
   "created": "2026-11-24T04:50:25+00:00"
- },
- {
-  "id": "460066384da5",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact über Mathieu Joseph! 🔥 In 26 Spielen hat er 4 Tore erzielt und 6 Vorlagen gegeben, macht starke 10 Punkte in dieser Saison. Mehr Assists als Tore: Er findet seine Mitspieler richtig gut! 🏒 #Oilers #LetsGoOilers",
-  "image": "img/cd595bc1808a.png",
-  "link": null,
-  "created": "2026-11-24T04:50:28+00:00"
- },
- {
-  "id": "8e4641f79d5b",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Die Oilers haben Austin Roest von den Nashville Predators geholt! Neuer Name im Kader, neue Chancen. Was er bringt und wie er ins Team passt, schauen wir uns an, sobald es mehr Infos gibt. Willkommen an Bord, Austin! 🔥\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0JwY1BwWHdNLW1GZGF6aEZySmRrc1c1SGlJR2llN0l3U1M3WldXd0ZHREFYbTdDNWNjS09KQXdRRzhzeFNGSzdHbnhPWnNtQXg5WVJPa1BFRjg1UVJQSnB1ZzVDeXUwS0hqcGZKR0J4NUVud1h2UGtaWEctT0NmVExQZHBOZFV4eHc?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0JwY1BwWHdNLW1GZGF6aEZySmRrc1c1SGlJR2llN0l3U1M3WldXd0ZHREFYbTdDNWNjS09KQXdRRzhzeFNGSzdHbnhPWnNtQXg5WVJPa1BFRjg1UVJQSnB1ZzVDeXUwS0hqcGZKR0J4NUVud1h2UGtaWEctT0NmVExQZHBOZFV4eHc?oc=5",
-  "created": "2026-11-24T04:50:35+00:00"
- },
- {
-  "id": "35bab90f5539",
-  "type": "News",
-  "text": "📰 NEWS\n\nAutsch, Oilers! 😬 Laut Oil On Whyte haben die Edmonton Oilers ihre Chance auf Dylan Larkin verpasst. Das tut weh, oder? 🏒 Wie es dazu kam, steht im Artikel. Was meint ihr: Hätte Larkin den Oilers gutgetan? 👇 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMingFBVV95cUxNaE9XRG56alBDU3B0UVBNS1VXaTM0emFESkh2bzhHTnpxMlcxX2lTS21fUWhmbUdSQnduTUVNV2R1VEFaZTFGc2w1V0tXbk9DY1JhTVpPTmtCUW1FRWJCMUZDalJFU1o4WmtOUVBPdXVjWHdqZVNyMDF0c25FVkVmbkpDc21JSGF0NU9relowZzA5T3Mzanl1cWZvRzhpdw?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaE9XRG56alBDU3B0UVBNS1VXaTM0emFESkh2bzhHTnpxMlcxX2lTS21fUWhmbUdSQnduTUVNV2R1VEFaZTFGc2w1V0tXbk9DY1JhTVpPTmtCUW1FRWJCMUZDalJFU1o4WmtOUVBPdXVjWHdqZVNyMDF0c25FVkVmbkpDc21JSGF0NU9relowZzA5T3Mzanl1cWZvRzhpdw?oc=5",
-  "created": "2026-11-24T04:50:35+00:00"
- },
- {
-  "id": "c83ba45126fa",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans: Vasily Podkolzin hat in dieser Saison 26 Spiele absolviert, dabei 13 Tore erzielt und 9 Vorlagen gegeben. Das macht zusammen 22 Punkte! 🔥 Ganz schön viel Torgefahr! 🏒\n\n#Oilers #LetsGoOilers #Podkolzin",
-  "image": "img/5c57d34b21cf.png",
-  "link": null,
-  "created": "2026-11-23T20:15:55+00:00"
  }
 ]
