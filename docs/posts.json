@@ -1,5 +1,62 @@
 [
  {
+  "id": "b4d73ee3ff9e",
+  "type": "Spiel",
+  "text": "🏒 SPIELBERICHT\n\nOilers-Fans, was für ein Abend! 🔥 Edmonton hat zuhause die Washington Capitals mit 4:2 geschlagen. Das ist ein Sieg, auf den wir stolz sein können! 🏒💙🧡 Weiter so, Jungs! \n\n#Oilers #LetsGoOilers #NHL",
+  "image": null,
+  "link": null,
+  "created": "2026-12-04T09:56:44+00:00"
+ },
+ {
+  "id": "bcdfe1dab1f9",
+  "type": "Vorschau",
+  "text": "🔜 SPIELVORSCHAU\n\nEs ist so weit! 🏒 Am 07.12. um 01:00 Uhr geht's auswärts gegen die Chicago Blackhawks im United Center. Ja, mitten in der Nacht, aber genau das macht's besonders! Stell den Wecker, hol die Snacks raus und fiebert mit uns mit! Let's go, Oilers! 🔥 ⏰\n\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-04T09:56:48+00:00"
+ },
+ {
+  "id": "54cfa398ef2c",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Mattias Ekholm\nB) Evan Bouchard\nC) Connor McDavid\nD) Ryan Nugent-Hopkins\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: C) Connor McDavid mit 49! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-04T09:56:48+00:00"
+ },
+ {
+  "id": "c4df97d6cf25",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact der Saison: Connor McDavid hat in nur 31 Spielen **49 Vorlagen** gesammelt, das sind mehr als doppelt so viele wie seine 18 Tore! Dazu kommen 67 Punkte insgesamt. Der Mann ist einfach eine Maschine! 🔥\n\n#Oilers #LetsGoOilers #McDavid",
+  "image": "img/a0ea9f702ee5.png",
+  "link": null,
+  "created": "2026-12-04T09:56:50+00:00"
+ },
+ {
+  "id": "1eb3b0b10b3b",
+  "type": "Tabelle",
+  "text": "📊 TABELLE\n\nDie Oilers sind stark unterwegs! 🔥 Nach 31 Spielen stehen 20 Siege, 7 Niederlagen und 4 OT-Niederlagen auf dem Konto, das macht 44 Punkte. Platz 1 in der Pacific Division und Platz 2 in der Western Conference! 🏒 Dazu kommt eine Serie von 3 Siegen in Folge. Let's go, Oilers! 💙🧡\n\n#Oilers #LetsGoOilers #NHL",
+  "image": null,
+  "link": null,
+  "created": "2026-12-04T09:56:52+00:00"
+ },
+ {
+  "id": "908d2cd98cd0",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers 4, Capitals 2! 🔥 Edmonton gewinnt gegen Washington mit 4:2. Die Kurzzusammenfassung gibt's auf NHL.com. Wer hat das Spiel live gesehen? 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMifEFVX3lxTE4xNHIwZ0gydlNzSEdVY0ZwTW1OdUYtaHpRZDE3RUFpY3pIdlMtSjV3b3JYWnVyZzY2cEVxVl9HazFYVUl5NXpMZmtpbXhsdVpsUXNndU1kT1VvWWlkWWpOYU9uOC1HbTFURkVreUNLUzJ0dFhiSnVMMGtqd0o?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xNHIwZ0gydlNzSEdVY0ZwTW1OdUYtaHpRZDE3RUFpY3pIdlMtSjV3b3JYWnVyZzY2cEVxVl9HazFYVUl5NXpMZmtpbXhsdVpsUXNndU1kT1VvWWlkWWpOYU9uOC1HbTFURkVreUNLUzJ0dFhiSnVMMGtqd0o?oc=5",
+  "created": "2026-12-04T09:56:58+00:00"
+ },
+ {
+  "id": "9c3fc27fe472",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Die Oilers haben die Washington Capitals geschlagen! Laut Edmonton Journal waren es neue und alte Helden, die das Spiel angeführt haben. Die Spielernoten sind online. Wer war euer Held des Abends? 🔥 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQUZGRVlwNUQ2b0NBUFBSU25YWmJPQTRxSUloSVFTMHVhY1dyZjVydEVUN201LWx4OUktVGJpZGRocmZqRVZJamxSSGVPY3doQm9HRld4V0ZCNEEzcEl3SWJYRE5uZEdjeGEyZGJEMzZPWnZOMWd1d25YMUxKWkZPbXV1TFRWaXM4Rjh3eThSZWtUbUF1MjR1VGJSblNMNnJ6bndFTG9SNk0wRHFSU19Vd2gtRnQySTIwdWRN?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQUZGRVlwNUQ2b0NBUFBSU25YWmJPQTRxSUloSVFTMHVhY1dyZjVydEVUN201LWx4OUktVGJpZGRocmZqRVZJamxSSGVPY3doQm9HRld4V0ZCNEEzcEl3SWJYRE5uZEdjeGEyZGJEMzZPWnZOMWd1d25YMUxKWkZPbXV1TFRWaXM4Rjh3eThSZWtUbUF1MjR1VGJSblNMNnJ6bndFTG9SNk0wRHFSU19Vd2gtRnQySTIwdWRN?oc=5",
+  "created": "2026-12-04T09:56:58+00:00"
+ },
+ {
   "id": "a8272748d80c",
   "type": "Quiz",
   "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Tore bei den Oilers in dieser Saison?\n\nA) Evan Bouchard\nB) Connor McDavid\nC) Leon Draisaitl\nD) Kasperi Kapanen\n\nAntwort in den Kanal-Reaktionen! 👇",
@@ -428,62 +485,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QYWdJaDFTQllQOU9oX1BPdTRJbHdfcWN2WkhfalE1YjhIWFE5SVYtVm9KUjk2ejdxZF9yZ3QwQzJoQ2pId2p2TlczdzhQcWtHWDA5eENFSXpoNGlsUXRvQUVpaDRGSDFWTG9KOFZldWJkSWc?oc=5",
   "created": "2026-11-27T10:59:56+00:00"
- },
- {
-  "id": "f1fcdee38cf5",
-  "type": "News",
-  "text": "📰 NEWS\n\nDie Oilers haben vielleicht eine neue zweite Reihe gefunden: Dach, Nugent-Hopkins und Kapanen! 🏒 Laut Oilers Nation könnte das Trio für mehr Schwung im Angriff sorgen. Mal schauen, ob die Kombi auf dem Eis hält, was sie verspricht. 🔥 Wir drücken die Daumen!\n\n#Oilers #LetsGoOilers #EdmontonOilers\n\nQuelle: https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1plQ3ZpWmVQaFNDYnQxYVdzNnhGM1NTTUF5bmRDSUdfYWd1cGhTZ2otcUxUd1d2RTZvbjlNbndpTW5NT1lsa25JMzl1TWh6SWJJMUFIaDZFaWRQY1F1c2g1Q2hsbW9WbkVORHpDcFlxNzF2VjliOERzWW15anB6azVtMjkyOXh5MWh5ZjVkZllnTkowMmVCWGNzWkQycVRULURZUl9LUVlyNWdaYnZrSXpaSVk?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1plQ3ZpWmVQaFNDYnQxYVdzNnhGM1NTTUF5bmRDSUdfYWd1cGhTZ2otcUxUd1d2RTZvbjlNbndpTW5NT1lsa25JMzl1TWh6SWJJMUFIaDZFaWRQY1F1c2g1Q2hsbW9WbkVORHpDcFlxNzF2VjliOERzWW15anB6azVtMjkyOXh5MWh5ZjVkZllnTkowMmVCWGNzWkQycVRULURZUl9LUVlyNWdaYnZrSXpaSVk?oc=5",
-  "created": "2026-11-27T10:59:56+00:00"
- },
- {
-  "id": "16eb9ed268d6",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Mattias Ekholm\nB) Evan Bouchard\nC) Kasperi Kapanen\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: D) Connor McDavid mit 59! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-11-27T02:14:44+00:00"
- },
- {
-  "id": "fb0cb88c8fe0",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact: Ryan Nugent-Hopkins hat in dieser Saison nach 13 Spielen schon 11 Punkte auf dem Konto, mit 4 Toren und 7 Vorlagen! 🔥 Mehr Assists als Tore, der Mann sieht das Spiel einfach perfekt. 🏒 #Oilers #LetsGoOilers #RNH",
-  "image": "img/fb6bcc196068.png",
-  "link": null,
-  "created": "2026-11-27T02:14:47+00:00"
- },
- {
-  "id": "2fd33f99a730",
-  "type": "News",
-  "text": "📰 NEWS\n\nNeu bei Oil On Whyte: Matt Savoie hat sich zum Druck bei den Oilers geäußert und dabei einen ziemlich aufschlussreichen Satz gesagt 👀 Was genau er meint, steht im Artikel. Lohnt sich auf jeden Fall! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMimwFBVV95cUxNUk1rLW1YcXRIR0t4cXQ0UF9aOFNULXYtazRhZGQyLWQyMmt2VUdwS0taUFMzeWZvNUJOTWJBeUktRkhwQ1dQYm52bzlOeGUyQm9Hc3EzaFozMHlQYzBRbnJNdFdEa1l5eDFMOWJjWmZjRDZJZlI4TWlLQUpsSGIteld2SnkwMlpHREd5RXBLLVB1Y0FtaEM5cTh3aw?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUk1rLW1YcXRIR0t4cXQ0UF9aOFNULXYtazRhZGQyLWQyMmt2VUdwS0taUFMzeWZvNUJOTWJBeUktRkhwQ1dQYm52bzlOeGUyQm9Hc3EzaFozMHlQYzBRbnJNdFdEa1l5eDFMOWJjWmZjRDZJZlI4TWlLQUpsSGIteld2SnkwMlpHREd5RXBLLVB1Y0FtaEM5cTh3aw?oc=5",
-  "created": "2026-11-27T02:14:56+00:00"
- },
- {
-  "id": "2cb7e5428852",
-  "type": "News",
-  "text": "📰 NEWS\n\n🛌 Gute Nachricht für unsere Jungs! Laut Global News hat Babcock den kampfmüden Oilers eine Pause verordnet. Kraft tanken und die Köpfe freibekommen, damit es danach wieder mit vollem Tempo weitergeht! 💪 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGlOWG1LYjlHSTduZTRrS09XWnhOZjFvbElic21FSm9GQS1ybjhQcXFKUWF0VTl2OG93bVY3YmdtYkd6ZGkyT0g4RTBjc2N1aVlFcjVfMlg3eV9iQ05KQXJxYUM4VTl5dTM2cTRpTFdzSzhuTFlkYmNQekYxOHlPVUh3LUdzSmhIbTM5Rg?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMGlOWG1LYjlHSTduZTRrS09XWnhOZjFvbElic21FSm9GQS1ybjhQcXFKUWF0VTl2OG93bVY3YmdtYkd6ZGkyT0g4RTBjc2N1aVlFcjVfMlg3eV9iQ05KQXJxYUM4VTl5dTM2cTRpTFdzSzhuTFlkYmNQekYxOHlPVUh3LUdzSmhIbTM5Rg?oc=5",
-  "created": "2026-11-27T02:14:56+00:00"
- },
- {
-  "id": "abf79948a702",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact: RNH hat in 13 Spielen schon 11 Punkte gesammelt! 🔥 Dabei stehen 7 Vorlagen auf seinem Konto, fast doppelt so viele wie Tore (4). Ein echter Vorlagengeber! 🏒 #Oilers #LetsGoOilers #RNH",
-  "image": "img/fb6bcc196068.png",
-  "link": null,
-  "created": "2026-11-26T19:04:43+00:00"
- },
- {
-  "id": "6ea3547e5817",
-  "type": "News",
-  "text": "📰 NEWS\n\nHeißes Gerücht: Laut einem Insider holen die Oilers wohl zwei neue Stürmer, aber keinen weiteren Verteidiger. Ob da was dran ist, wird sich zeigen! 🏒👀 Quelle: Edmonton Journal\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYmstZ3p4Z0dfWS00SE5IdVlvRmtOelZRS0dsdUJxWlJOTDdJWWJ4eVl5bjVtQm1ULVpmVG1IZWtHUEtQM2lxZDBfUFNRMjB1NHdHRmctVUZsaGxyOEhDbENOZ3RpbFpvVWlYR3I5NElIcDNIeHJhYXpxcWc1U0RQMDV4YkZCVFBSN0xYZ2JsLXZjQ0ZkS3NwTG9rajlmRlVTQTdGMUlrTzdoM0ZNNnVBdVQ3Yld2WDctSjRUTGNSTzZBb3o5eHBjMHdoM3hLQTRubzMxeQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYmstZ3p4Z0dfWS00SE5IdVlvRmtOelZRS0dsdUJxWlJOTDdJWWJ4eVl5bjVtQm1ULVpmVG1IZWtHUEtQM2lxZDBfUFNRMjB1NHdHRmctVUZsaGxyOEhDbENOZ3RpbFpvVWlYR3I5NElIcDNIeHJhYXpxcWc1U0RQMDV4YkZCVFBSN0xYZ2JsLXZjQ0ZkS3NwTG9rajlmRlVTQTdGMUlrTzdoM0ZNNnVBdVQ3Yld2WDctSjRUTGNSTzZBb3o5eHBjMHdoM3hLQTRubzMxeQ?oc=5",
-  "created": "2026-11-26T19:04:51+00:00"
  }
 ]
