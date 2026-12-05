@@ -1,5 +1,38 @@
 [
  {
+  "id": "4cece979e43c",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Leon Draisaitl\nB) Mattias Ekholm\nC) Connor McDavid\nD) Evan Bouchard\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: C) Connor McDavid mit 67! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-05T01:52:27+00:00"
+ },
+ {
+  "id": "ef5ecbc02eff",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact für alle Oilers-Fans: Vasily Podkolzin hat in dieser Saison 31 Spiele gemacht und dabei 16 Tore und 11 Vorlagen aufgelegt. Das macht zusammen 27 Punkte! 🔥 Er ist also eher der Vollstrecker als der Passgeber. Wie seht ihr ihn? 👀\n\n#Oilers #LetsGoOilers #Podkolzin",
+  "image": "img/5c57d34b21cf.png",
+  "link": null,
+  "created": "2026-12-05T01:52:30+00:00"
+ },
+ {
+  "id": "b453151c01da",
+  "type": "News",
+  "text": "📰 NEWS\n\nKurze News von der Edmonton Journal: Ein ehemaliger Top-Verteidiger der Oilers kämpft gerade bei seinem neuen Team. Er selbst sagt, dass er deutlich besser werden muss. 💪 Wir drücken ihm die Daumen, dass er schnell wieder in Fahrt kommt! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2VXZmYyNFR2d2JtU2hwazRwNkJVSzVLdlZ5QjVaSFdQZWpPTFRjeHkyMjhwVnpSZnRFTmhvMHBSUWxXa1pxRjVHZ1VJVjNuekxDWUI2QUJkdXh1SEtYRmxaTW53bFJ2d3BmamFzUHhScjFWb2JYbGU5Y29zcVlrNWpsYnlBaFhNRXJLMGxibDJjYWtTV1BaODQtc2tvZHFLUzZZakI0MW1aXzdvOUc3WkRxN20?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2VXZmYyNFR2d2JtU2hwazRwNkJVSzVLdlZ5QjVaSFdQZWpPTFRjeHkyMjhwVnpSZnRFTmhvMHBSUWxXa1pxRjVHZ1VJVjNuekxDWUI2QUJkdXh1SEtYRmxaTW53bFJ2d3BmamFzUHhScjFWb2JYbGU5Y29zcVlrNWpsYnlBaFhNRXJLMGxibDJjYWtTV1BaODQtc2tvZHFLUzZZakI0MW1aXzdvOUc3WkRxN20?oc=5",
+  "created": "2026-12-05T01:52:38+00:00"
+ },
+ {
+  "id": "9d69fe31403d",
+  "type": "News",
+  "text": "📰 NEWS\n\nKleiner Dämpfer für alle Oilers-Fans: Zach Hyman reist nicht mit dem Team auf die Auswärtstour 😕 Die Hintergründe und Details dazu gibt's im Sportsnet-Artikel. Wir bleiben dran! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEdhOVJBVkFUTDI4NXBKcGp3OU5RYlI3dzlWTHU2bklxNXU5UEtmcDVkYWlXaW9jYzVMdkg5WklrT3kzdHJkdW1zTHBVZnRDbkRVejRHYnBJVGhDam5WS2N4U0FQSm9OOTRQZWYyMzl4QWlrVzQ0azY2WkpucWtndENXV0V6M1AxaDdjZE4xSHlPTlhwLVkwMDZR?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEdhOVJBVkFUTDI4NXBKcGp3OU5RYlI3dzlWTHU2bklxNXU5UEtmcDVkYWlXaW9jYzVMdkg5WklrT3kzdHJkdW1zTHBVZnRDbkRVejRHYnBJVGhDam5WS2N4U0FQSm9OOTRQZWYyMzl4QWlrVzQ0azY2WkpucWtndENXV0V6M1AxaDdjZE4xSHlPTlhwLVkwMDZR?oc=5",
+  "created": "2026-12-05T01:52:38+00:00"
+ },
+ {
   "id": "1fa61271fa26",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\nFun-Fact-Time! 🧊 Kasperi Kapanen hat in dieser Saison bisher 31 Spiele absolviert und dabei 7 Tore und 9 Vorlagen aufgelegt. Das macht stolze 16 Punkte! Man merkt, dass er die Scheibe liebt und das Team immer wieder nach vorne bringt. Wie seht ihr seine Saison bisher? 💙🧡\n\n#Oilers #LetsGoOilers #Kapanen",
@@ -453,37 +486,5 @@
   "image": null,
   "link": null,
   "created": "2026-11-28T02:44:03+00:00"
- },
- {
-  "id": "d364e481d2b3",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Evan Bouchard hat in dieser Saison bereits 41 Punkte in 27 Spielen gesammelt! 12 Tore und 29 Vorlagen, das sind 29 Assists, die seine Mitspieler zum Jubeln gebracht haben. Er legt also deutlich mehr auf, als er selbst trifft. Wer hätte gedacht, dass ein Verteidiger so viel Offensivpower hat? 🏒\n\n#Oilers #LetsGoOilers #Bouchard",
-  "image": "img/ccb4cb73162c.png",
-  "link": null,
-  "created": "2026-11-28T02:44:06+00:00"
- },
- {
-  "id": "2a396f4dd4e6",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Live-Action heute: Oilers gegen die Kraken! Auf NHL.com gibt's die LIVE UPDATES zum Spiel. Schaut rein und verfolgt jeden Moment mit uns! 🔥\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMiekFVX3lxTE5GbnpPbGhpUnJSWFU2X0dVdU1DLXZfQzVxeFc4cXpxR0ljZGZKeW4zdDhTV3pBc3BuWXctUUZrWmhtTjNCc3o5Uk5iZjZjZWF2dHNsZWI5akxuRVBvcTZpbnhsQlh6aVowUkJwWTlqTE9SaXFxeDJETFJR?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GbnpPbGhpUnJSWFU2X0dVdU1DLXZfQzVxeFc4cXpxR0ljZGZKeW4zdDhTV3pBc3BuWXctUUZrWmhtTjNCc3o5Uk5iZjZjZWF2dHNsZWI5akxuRVBvcTZpbnhsQlh6aVowUkJwWTlqTE9SaXFxeDJETFJR?oc=5",
-  "created": "2026-11-28T02:44:14+00:00"
- },
- {
-  "id": "8bc733f5f10e",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Fan-Liebling Connor Clattenburg hat sich ganz offen gezeigt und über eines der schwersten Dinge gesprochen, mit denen man umgehen muss. Was genau er sagt, steht im Artikel von Oil On Whyte. Reinlesen lohnt sich! 💙🧡 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMixwFBVV95cUxPUkRsd1F3RmpvNml4N0FMTVdnSXVEUXV6emFpQnZQSHBaMUFMU3dPUXJuWEV5SWhUOFY4b3pIaDNSTXp1NHFGWHU1YlFfeEYzVkF4UU54TjdpdHVjaXhkMjdFOTNOaC1GQWpSUUowaHl3NWRsZmFaLW9yQk02ZHZTQlpPVTdpajRMb1RHb3M2TWwtZVM0QTNveVFJZWNmd25lR0NfSkEwa0lsOTFVcGtlbklwT1haUndKWEtTSjFTTENCYjRDY2d3?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUkRsd1F3RmpvNml4N0FMTVdnSXVEUXV6emFpQnZQSHBaMUFMU3dPUXJuWEV5SWhUOFY4b3pIaDNSTXp1NHFGWHU1YlFfeEYzVkF4UU54TjdpdHVjaXhkMjdFOTNOaC1GQWpSUUowaHl3NWRsZmFaLW9yQk02ZHZTQlpPVTdpajRMb1RHb3M2TWwtZVM0QTNveVFJZWNmd25lR0NfSkEwa0lsOTFVcGtlbklwT1haUndKWEtTSjFTTENCYjRDY2d3?oc=5",
-  "created": "2026-11-28T02:44:14+00:00"
- },
- {
-  "id": "36b2e9d1873b",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Leon Draisaitl hat in dieser Saison bisher 27 Spiele gespielt und dabei 23 Tore und 24 Vorlagen gesammelt. Das macht zusammen 47 Punkte, also knapp 1,7 pro Spiel! Wahnsinn, was der Mann liefert 🏒💙\n\n#Oilers #LetsGoOilers #Draisaitl",
-  "image": "img/16536e777c2d.png",
-  "link": null,
-  "created": "2026-11-27T19:59:53+00:00"
  }
 ]
