@@ -1,5 +1,21 @@
 [
  {
+  "id": "f0cb70018284",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für die Oilers-Fans! 🔥 Kasperi Kapanen steht in dieser Saison bei 31 Spielen, 7 Toren und 9 Vorlagen. Das macht starke 16 Punkte! Wer hätte gedacht, dass er so zum Scorer wird? 🏒\n\n#Oilers #LetsGoOilers #Kapanen",
+  "image": "img/19c80e79b691.png",
+  "link": null,
+  "created": "2026-12-05T19:19:28+00:00"
+ },
+ {
+  "id": "2c91d8e1701b",
+  "type": "News",
+  "text": "📰 NEWS\n\nKurze Meldung vom Oilers-Front: Hyman wandert auf die Injured Reserve. 🩹 Dafür kommt Marjala von den Condors hoch ins NHL-Team. 🏒 Drücken wir ihm die Daumen für seinen Einsatz! 💙🧡 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWlCMVhVSGFHelJuaUpOUVFzUEFTNl9yeTNGS0oxNGk1YWpxRlp2WVp5bzZVSXV5dXhZUGhhVEdLU3ZoZmFNZWxoZW1zNkZkNnNvM3FOX2pCdXhPUTc1WVkyVFdpMGFSQkxTeW83anFMQ2tTU2NlWXhIRzMyX1lsMXNZZVNDdU10bE9DbXZzMWVJOHFzSENN?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWlCMVhVSGFHelJuaUpOUVFzUEFTNl9yeTNGS0oxNGk1YWpxRlp2WVp5bzZVSXV5dXhZUGhhVEdLU3ZoZmFNZWxoZW1zNkZkNnNvM3FOX2pCdXhPUTc1WVkyVFdpMGFSQkxTeW83anFMQ2tTU2NlWXhIRzMyX1lsMXNZZVNDdU10bE9DbXZzMWVJOHFzSENN?oc=5",
+  "created": "2026-12-05T19:19:34+00:00"
+ },
+ {
   "id": "44544f3bb5f7",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\nFun Fact: Evan Bouchard hat in dieser Saison 35 Vorlagen gesammelt, mehr als doppelt so viele wie seine 13 Tore! 🔥 Nach 31 Spielen stehen schon 48 Punkte auf seinem Konto. Was sagt ihr dazu? 🏒\n\n#Oilers #LetsGoOilers #EvanBouchard",
@@ -469,21 +485,5 @@
   "image": "img/19c80e79b691.png",
   "link": null,
   "created": "2026-11-28T11:53:08+00:00"
- },
- {
-  "id": "e32ed2e56967",
-  "type": "Tabelle",
-  "text": "📊 TABELLE\n\n🏒 Tabellen-Update: Die Oilers stehen nach 28 Spielen bei 38 Punkten! 17 Siege, 7 Niederlagen und 4 OT-Niederlagen. Das bedeutet Platz 1 in der Pacific Division und Platz 2 in der Western Conference! 💙 Zuletzt gab es zwei Niederlagen in Folge, jetzt heißt es wieder angreifen! 🧡 #Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-11-28T11:53:11+00:00"
- },
- {
-  "id": "3acfa60c3b3c",
-  "type": "News",
-  "text": "📰 NEWS\n\nAutsch! 😬 Die Oilers waren ausgeruht, aber gegen die Seattle Kraken hat's trotzdem nicht gereicht. Die Kraken haben unsere Jungs quasi wieder in den Schlaf geschickt. Kopf hoch, das nächste Spiel kommt bestimmt! 💪 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUI0N0RfMW9QOE9HeVFpR3RfVTV1bVBzelFMZlpfcC1QWTUweUMzazE3YndnXzN0dzlBZUZPX0RlX1MzdTVmcWpHc0RtNjlkbzd2ZWdDYWpLVjdVdDJMOGJ6MHEtYnphNlZBRDV1WUNONkhqZmpRbWpUZEh0Yksxb3plRlBTWV83MXpZMHllUHRuQWI3eFVmUVZGTzFpazlMMmo4RDR2RlZSZw?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQUI0N0RfMW9QOE9HeVFpR3RfVTV1bVBzelFMZlpfcC1QWTUweUMzazE3YndnXzN0dzlBZUZPX0RlX1MzdTVmcWpHc0RtNjlkbzd2ZWdDYWpLVjdVdDJMOGJ6MHEtYnphNlZBRDV1WUNONkhqZmpRbWpUZEh0Yksxb3plRlBTWV83MXpZMHllUHRuQWI3eFVmUVZGTzFpazlMMmo4RDR2RlZSZw?oc=5",
-  "created": "2026-11-28T11:53:17+00:00"
  }
 ]
