@@ -1,5 +1,38 @@
 [
  {
+  "id": "24a42281e410",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Leon Draisaitl\nB) Mattias Ekholm\nC) Connor McDavid\nD) Kasperi Kapanen\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: C) Connor McDavid mit 67! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-06T01:44:21+00:00"
+ },
+ {
+  "id": "525da0154079",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact der Woche! 🔥 Mathieu Joseph hat in dieser Saison in 31 Spielen schon 11 Punkte gesammelt: 4 Tore und 7 Vorlagen! 🏒 Die Vorlagen zeigen, wie gut er das Spiel für seine Mitspieler macht. Weiter so, Mathieu! 💙🧡\n\n#Oilers #LetsGoOilers #MathieuJoseph",
+  "image": "img/cd595bc1808a.png",
+  "link": null,
+  "created": "2026-12-06T01:44:23+00:00"
+ },
+ {
+  "id": "0549e23323dd",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Kolumnist Matheson (Edmonton Journal) sagt es ganz offen: Die Oilers sind ein Ein-Reihen-Team, und das wissen sie selbst! Ob das reicht, um vorne mitzuspielen, darüber lässt sich bestimmt super diskutieren. Was denkt ihr? 🤔🔥\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMingFBVV95cUxNMzY3eV9DMlRBNmZRWTVQdDZOeE9sZkFWa2U1SEZLdzB6QV9wSko5cjdvQXRya2w2WlJaMGFTT0VEWWhxcXZGUGdaRlVxV1dXOUVWYUFNSmJOS3hUSUxUR250X1UwRVlObjV5UFE1YUk4ZnJJWTVvS29xMFp2dEx2cW01Q1VFU3ZXY2pTWjJacUlZMkFwZWJmMENla3V1QQ?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMzY3eV9DMlRBNmZRWTVQdDZOeE9sZkFWa2U1SEZLdzB6QV9wSko5cjdvQXRya2w2WlJaMGFTT0VEWWhxcXZGUGdaRlVxV1dXOUVWYUFNSmJOS3hUSUxUR250X1UwRVlObjV5UFE1YUk4ZnJJWTVvS29xMFp2dEx2cW01Q1VFU3ZXY2pTWjJacUlZMkFwZWJmMENla3V1QQ?oc=5",
+  "created": "2026-12-06T01:44:31+00:00"
+ },
+ {
+  "id": "f5bee29c2144",
+  "type": "News",
+  "text": "📰 NEWS\n\nAuf geht's auf die Auswärtstour! 🏒 Fünf Spiele in Folge stehen den Oilers bevor, und Oilers Nation hat dazu fünf spannende Fragen zusammengestellt. Lohnt sich auf jeden Fall, mal reinzulesen! 🔥 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVVUeU5CV0o5RU1JZngzMHpwSFVzZTluWlBqQ0RtSmZwQV93RUhKd24xbTBRVk81RWx3VVk2Und3eTFWWlh5Rmwwem5PWHJRZFRVM005Um9KcjZGcDA2eUdFRXh3Yzd0OXlnN21vcjNTTndCVUxIS244OHZkWHZYMkVWMzlQRUVVVjdsNmFHN0o2dw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWVVUeU5CV0o5RU1JZngzMHpwSFVzZTluWlBqQ0RtSmZwQV93RUhKd24xbTBRVk81RWx3VVk2Und3eTFWWlh5Rmwwem5PWHJRZFRVM005Um9KcjZGcDA2eUdFRXh3Yzd0OXlnN21vcjNTTndCVUxIS244OHZkWHZYMkVWMzlQRUVVVjdsNmFHN0o2dw?oc=5",
+  "created": "2026-12-06T01:44:31+00:00"
+ },
+ {
   "id": "f0cb70018284",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\nFun Fact für die Oilers-Fans! 🔥 Kasperi Kapanen steht in dieser Saison bei 31 Spielen, 7 Toren und 9 Vorlagen. Das macht starke 16 Punkte! Wer hätte gedacht, dass er so zum Scorer wird? 🏒\n\n#Oilers #LetsGoOilers #Kapanen",
@@ -453,37 +486,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN2VjTF8zMkw1QkJoWVVxczEyNlY4MnZNVVE2MzlDTzk0TlU2U0F5aVIwYkZ6SXYtXzBhek54VWEyc1RQZGNhdDFyVFFTM2g3N1VYVkpoWVZoSzljWGlocV9iX2REUnYwOTAwaXpsUENMaVdMQ2Q0NkJTaGktdXdJNS1mOUh3MFh0NEtQdW9pQjdrR1J5a1M1NHdna1JHU21FU1Zv?oc=5",
   "created": "2026-11-29T01:21:06+00:00"
- },
- {
-  "id": "6ec8cc4424b8",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Vasily Podkolzin hat in 28 Spielen 14 Tore und 10 Vorlagen gesammelt. Das macht zusammen 24 Punkte in dieser Saison! Mit so vielen Scorerpunkten zeigt er, wie wertvoll er für die Oilers ist. 🔥 Let's go, Vasily!\n\n#Oilers #LetsGoOilers #Podkolzin",
-  "image": "img/5c57d34b21cf.png",
-  "link": null,
-  "created": "2026-11-28T20:10:57+00:00"
- },
- {
-  "id": "d6f693159ff5",
-  "type": "News",
-  "text": "📰 NEWS\n\nAutsch! 😬 Die Oilers waren ausgeruht und trotzdem haben die Seattle Kraken sie richtig müde aussehen lassen. Laut Edmonton Journal war das ein echter Dämpfer. Kopf hoch, Oilers-Familie, weiter geht's! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEE4b3JLc0tsUldVeDhYZnJhWnNQY0pnMWJrMjJTblNNX2pmeGo5c2oxTlVzYi1GUko1M0I3YmNYdElTdmp4Vjd6aEJzQnFNSVJQZ0JlRXhQVWlJa3ZxZW1qckdrQUs5UkgybS11elAyS21uSjN3bWRZUzBXOUtpRDZNRXk3cmlZUkVjbTgyNTBuWW1jaUNlbVFvdldnYWp4Q2NzWUNvdHRtcldWZ2MwN1E3X3VJZEV2LTBhZXZZaUVPWDR6clZITVNR?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbEE4b3JLc0tsUldVeDhYZnJhWnNQY0pnMWJrMjJTblNNX2pmeGo5c2oxTlVzYi1GUko1M0I3YmNYdElTdmp4Vjd6aEJzQnFNSVJQZ0JlRXhQVWlJa3ZxZW1qckdrQUs5UkgybS11elAyS21uSjN3bWRZUzBXOUtpRDZNRXk3cmlZUkVjbTgyNTBuWW1jaUNlbVFvdldnYWp4Q2NzWUNvdHRtcldWZ2MwN1E3X3VJZEV2LTBhZXZZaUVPWDR6clZITVNR?oc=5",
-  "created": "2026-11-28T20:11:06+00:00"
- },
- {
-  "id": "07053bf12b0c",
-  "type": "Spiel",
-  "text": "🏒 SPIELBERICHT\n\nUff, heute hat's leider nicht gereicht! 😤 Die Oilers verlieren zuhause gegen die Seattle Kraken mit 2:4. Kopf hoch, Jungs, das nächste Spiel kommt bestimmt! 💪 Wir stehen trotzdem hinter euch! 🏒\n\n#Oilers #LetsGoOilers #Kraken",
-  "image": null,
-  "link": null,
-  "created": "2026-11-28T11:53:02+00:00"
- },
- {
-  "id": "711162df6c77",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans: Kasperi Kapanen hat in dieser Saison in 28 Spielen 16 Punkte gesammelt, davon 7 Tore und 9 Vorlagen! 🔥 Jeder Punkt zählt, und genau so wird ein Team stark. 🏒 Wer hat den Kapanen-Effekt bei euch am Bildschirm schon gesehen? 💙\n\n#Oilers #LetsGoOilers #Kapanen",
-  "image": "img/19c80e79b691.png",
-  "link": null,
-  "created": "2026-11-28T11:53:08+00:00"
  }
 ]
