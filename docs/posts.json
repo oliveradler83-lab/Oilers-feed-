@@ -1,5 +1,46 @@
 [
  {
+  "id": "3393bd741e83",
+  "type": "Vorschau",
+  "text": "🔜 SPIELVORSCHAU\n\nVorfreude pur! 🔥 Am 09.12.2026 um 02:00 Uhr (deutsche Zeit) geht's auswärts gegen die Minnesota Wild in der Grand Casino Arena. Ja, es ist mitten in der Nacht, aber wer echter Oilers-Fan ist, schläft heute eh nicht! 🧊 Stellt den Wecker, holt euch Snacks und fiebert mit uns mit! 🙌 #Oilers #LetsGoOilers #Mitfiebern",
+  "image": null,
+  "link": null,
+  "created": "2026-12-07T01:54:22+00:00"
+ },
+ {
+  "id": "0f3439b5a2f2",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Mattias Ekholm\nB) Evan Bouchard\nC) Leon Draisaitl\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: D) Connor McDavid mit 67! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-07T01:54:22+00:00"
+ },
+ {
+  "id": "490855d9bb33",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒🔥 Fun Fact: Evan Bouchard hat in 31 Spielen schon 35 Vorlagen gesammelt! Das sind mehr Assists als Spiele. Dazu kommen 13 Tore und insgesamt 48 Punkte. Was für eine Saison! 🙌\n\n#Oilers #LetsGoOilers #Bouchard",
+  "image": "img/ccb4cb73162c.png",
+  "link": null,
+  "created": "2026-12-07T01:54:24+00:00"
+ },
+ {
+  "id": "2cca1c03c295",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers-Zeit! 🏒 Die Oilers sind bei den Blackhawks unterwegs, und NHL.com hat einen Live-Ticker dazu. Wer gerade nicht vor dem Bildschirm sitzt, kann dort alle Updates verfolgen. Let's go, Oilers! 🔥 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSTlYVXM5T3ZBQkgxM0FqY1dNZ2drSW5qVDBQcG5VUzhER2NNcVhDMFJUY2NKdEZ3WnAyN1U0ZHdyM1N4NkgzWmc3RUlzRlRCck5fU1ZIdTdmTkFIb3docWNfR3FwdHRwdG14eUdtemwyTFhxakYtRmh5bHNxNms?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSTlYVXM5T3ZBQkgxM0FqY1dNZ2drSW5qVDBQcG5VUzhER2NNcVhDMFJUY2NKdEZ3WnAyN1U0ZHdyM1N4NkgzWmc3RUlzRlRCck5fU1ZIdTdmTkFIb3docWNfR3FwdHRwdG14eUdtemwyTFhxakYtRmh5bHNxNms?oc=5",
+  "created": "2026-12-07T01:54:31+00:00"
+ },
+ {
+  "id": "6c621a2927ae",
+  "type": "News",
+  "text": "📰 NEWS\n\nGute Nachricht für alle Oilers-Fans! 🙌 Einer unserer Playoff-Helden ist endlich wieder in Spielform, laut Edmonton Journal. Wir sind gespannt, was da noch kommt! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVNYd1Jsck1FWWd3cU5yOXNKNGIxcjZCb1hUTjBtQ2RITXBsbng4YmlobEc0N2Q4dlU1XzNxVkJGRkMydU8wSGJWak5ONnVNdlk4UkR6V2c1VEI0MEpKUkVDZXFXNG8yZ1BQOXJKZUFfX1RSYVNCQ3hDNlNHdS1fZkNiU204QXUwcHpGa3JiR0dURjNTTTVoczBPb2VscjVmMUlQaC1HUXc2cGhoeWFIMHpEdw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVNYd1Jsck1FWWd3cU5yOXNKNGIxcjZCb1hUTjBtQ2RITXBsbng4YmlobEc0N2Q4dlU1XzNxVkJGRkMydU8wSGJWak5ONnVNdlk4UkR6V2c1VEI0MEpKUkVDZXFXNG8yZ1BQOXJKZUFfX1RSYVNCQ3hDNlNHdS1fZkNiU204QXUwcHpGa3JiR0dURjNTTTVoczBPb2VscjVmMUlQaC1HUXc2cGhoeWFIMHpEdw?oc=5",
+  "created": "2026-12-07T01:54:31+00:00"
+ },
+ {
   "id": "2a5606e48c80",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Evan Bouchard hat in dieser Saison 35 Vorlagen gesammelt, mehr als doppelt so viele wie seine 13 Tore! In 31 Spielen steht er damit bei starken 48 Punkten. Der Mann ist ein echter Playmaker, Oilers-Fans, feiert ihn! 🏒\n\n#Oilers #LetsGoOilers #Bouchard",
@@ -445,45 +486,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNkx3R2l3UnFyaEZweWlla0hZeFVUR19aU3pINzdBd3l0UE1rZlFJRTExN3dGdXlDTUc2SWZxTW5fR3FJb0kxQ05XUWV5bDlKZ3ZLYXZKWi0teENCOUlTU0cwYUlxNFl5dDlRQVQ3NExBQnZWdmtxUVJBYWtvT2RKVGVxNGJZQXlCeE5SNFBRVlVhQndPcm1HTExQdm9EcFlCMHQtblZhN2k2M1JuWGxPX0hOMUdRMGY2MC0xUU5EeVhUbnljVHJtQnVXeUpOc2FUNG5lelVqemFhb2F3MDd0WVFYbk5zMU5E?oc=5",
   "created": "2026-11-29T19:19:48+00:00"
- },
- {
-  "id": "2488cfdf10a3",
-  "type": "Spiel",
-  "text": "🏒 SPIELBERICHT\n\n🔥 OILERS SIEG AUSWÄRTS! 🏒 Bei den Seattle Kraken hat unser Team am 28.11. mit 3:2 gewonnen! Die Entscheidung fiel nach Verlängerung/Shootout, was für ein Krimi! 🙌 Let's go, Oilers! #Oilers #LetsGoOilers #NHL",
-  "image": null,
-  "link": null,
-  "created": "2026-11-29T10:30:34+00:00"
- },
- {
-  "id": "cc0f12869095",
-  "type": "Vorschau",
-  "text": "🔜 SPIELVORSCHAU\n\nLeute, aufgepasst! 🏒 Am 02.12.2026 um 02:00 Uhr (deutsche Zeit) geht's im Rogers Place los: Heimspiel gegen die Buffalo Sabres! 🔥 Stellt euch den Wecker, holt euch Kaffee und Snacks und fiebert mit uns mit. Die Halle wird brennen, also lasst uns den Lärm machen! 🧡💙 #Oilers #LetsGoOilers #Mitfiebern",
-  "image": null,
-  "link": null,
-  "created": "2026-11-29T10:30:36+00:00"
- },
- {
-  "id": "c75c90504f38",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact: Evan Bouchard hat diese Saison schon 45 Punkte in 29 Spielen gesammelt! 🔥 Dabei stehen 13 Tore und satte 32 Vorlagen auf seiner Liste. Der Mann ist eine echte Assist-Maschine! 🏒 #Oilers #LetsGoOilers #Bouchard",
-  "image": "img/ccb4cb73162c.png",
-  "link": null,
-  "created": "2026-11-29T10:30:38+00:00"
- },
- {
-  "id": "a6ccabcc822e",
-  "type": "Tabelle",
-  "text": "📊 TABELLE\n\n🏒 Tabellen-Update! Die Oilers haben 29 Spiele absolviert: 18 Siege, 7 Niederlagen und 4 OT-Niederlagen, das sind 40 Punkte! 🔥 Damit stehen wir auf Platz 1 in der Pacific Division und Platz 2 in der Western Conference. Zuletzt gab's einen Sieg, weiter so! #Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-11-29T10:30:40+00:00"
- },
- {
-  "id": "da6045986afa",
-  "type": "News",
-  "text": "📰 NEWS\n\nOilers mit einem Sieg in der Overtime! 🔥 Unsere Jungs haben die Kraken 3:2 besiegt, und das Spiel ging bis in die Verlängerung. Den Quick Recap gibt's auf NHL.com. 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiekFVX3lxTE5haTdVcUJGSllxX2xibFd2UmhfeHZjbF9uUHVfcUR1Q0lTNG44SzM5QmdlOE5uZ2Y0bFc5Zl8xcXpUekhnM1lOUC01WXNzQnZ4VTI2NU5oMUREVlFacVVCRl9HemhLMDBqZUNJaUhvamNIVVFVTGtCbE1B?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5haTdVcUJGSllxX2xibFd2UmhfeHZjbF9uUHVfcUR1Q0lTNG44SzM5QmdlOE5uZ2Y0bFc5Zl8xcXpUekhnM1lOUC01WXNzQnZ4VTI2NU5oMUREVlFacVVCRl9HemhLMDBqZUNJaUhvamNIVVFVTGtCbE1B?oc=5",
-  "created": "2026-11-29T10:30:48+00:00"
  }
 ]
