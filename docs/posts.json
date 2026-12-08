@@ -1,5 +1,38 @@
 [
  {
+  "id": "9b017e2b905e",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Tore bei den Oilers in dieser Saison?\n\nA) Vasily Podkolzin\nB) Kasperi Kapanen\nC) Colton Dach\nD) Leon Draisaitl\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: D) Leon Draisaitl mit 28! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-08T02:08:07+00:00"
+ },
+ {
+  "id": "0927a0cb20e8",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact: Evan Bouchard hat in dieser Saison schon 36 Vorlagen gesammelt! Dazu kommen 13 Tore, macht zusammen 49 Punkte in 32 Spielen. Die Vorlagen-Maschine läuft! 🏒🔥\n#Oilers #LetsGoOilers #Bouchard",
+  "image": "img/ccb4cb73162c.png",
+  "link": null,
+  "created": "2026-12-08T02:08:10+00:00"
+ },
+ {
+  "id": "bc11bc02e98b",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Die Oilers sind am Montag in Minnesota beim Outdoor-3-on-3-Turnier dabei! Der Blog von NHL.com dazu ist schon online. Drückt uns die Daumen! 🧊🔥\n\n#Oilers #LetsGoOilers #3on3\n\nQuelle: https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJITGN4NUdzRE5GcktZSUhRUzd1d3RKMm5mQ0VQTUw3VmI2RTYtdEFjV0VndlpqbE9VdnZ1S3JkQ1NyN3l1cjBBVjdCTEpRQngwRS0xdkR6UFJYc3k1VEJadU5qSkRfLVJrRVNQLXcybmp2T244Q0tFdUwtTVVJZndDUlJaY184ZTBoc0hJT0FxQUYteVFoZnBZY2NMTHQ1Zk9fTThR?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJITGN4NUdzRE5GcktZSUhRUzd1d3RKMm5mQ0VQTUw3VmI2RTYtdEFjV0VndlpqbE9VdnZ1S3JkQ1NyN3l1cjBBVjdCTEpRQngwRS0xdkR6UFJYc3k1VEJadU5qSkRfLVJrRVNQLXcybmp2T244Q0tFdUwtTVVJZndDUlJaY184ZTBoc0hJT0FxQUYteVFoZnBZY2NMTHQ1Zk9fTThR?oc=5",
+  "created": "2026-12-08T02:08:17+00:00"
+ },
+ {
+  "id": "008649e1a741",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Monday Mailbag bei Oilers Nation: Sollten die Oilers Isaac Howard weiter in Bakersfield entwickeln lassen? Die Frage dreht sich darum, ob er dort noch mehr Zeit zum Wachsen bekommen sollte. Was meint ihr, Geduld oder bald mehr Einsatz bei den Oilers? 👀 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFg0SmNlWmtCc1V3Z25FQmIzZVRpbHROd0hfSjJ0S3k1T0xJQk5JUXZoenM3R21UTFFGZktPSDc4cjhSSUxkclVFenJXWHA5SS1xM1RnMnBkT1FCOF9RcElZNUhvRVVHYUg4THdTMnUxV0FQX1c4SDVxdlFBazdJM3I4MlFrMHdzc2JWbk9BbURHbmVGbWVHZE5sei1sWDFNUGNoMUlLZDc?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFg0SmNlWmtCc1V3Z25FQmIzZVRpbHROd0hfSjJ0S3k1T0xJQk5JUXZoenM3R21UTFFGZktPSDc4cjhSSUxkclVFenJXWHA5SS1xM1RnMnBkT1FCOF9RcElZNUhvRVVHYUg4THdTMnUxV0FQX1c4SDVxdlFBazdJM3I4MlFrMHdzc2JWbk9BbURHbmVGbWVHZE5sei1sWDFNUGNoMUlLZDc?oc=5",
+  "created": "2026-12-08T02:08:17+00:00"
+ },
+ {
   "id": "dbc89dc418b5",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\n🔥 Oilers mit dem Auswärtssieg! Am 6. Dezember setzt sich Edmonton bei den Chicago Blackhawks mit 4:2 durch. Was für ein Erfolg in der Fremde! 🏒 Weiter so, Jungs! 🙌\n\n#Oilers #LetsGoOilers #Ergebnis",
@@ -453,38 +486,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94aGNZeWNjSU9oV1hyQklGUmIwVS1NcVQ3b2s3aFR2eHlCUXplMDJvdU1HU3JBVExUWWVFcjFFS0tvNTZ3Z0p1aDFYME5qNDcyWDlsSmJmdEwtd0RnT2V4bVJMQm1OenFDd0FuUmg1OWM4M3NINThJeg?oc=5",
   "created": "2026-12-01T02:18:13+00:00"
- },
- {
-  "id": "e470ea40c283",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒🔥 Fun Fact: Connor McDavid hat in nur 29 Spielen schon 62 Punkte gesammelt! 16 Tore und 46 Vorlagen, das sind fast zwei Scorer-Punkte pro Spiel. Die Vorlagen-Maschine läuft! 🙌\n\n#Oilers #LetsGoOilers #McDavid",
-  "image": "img/a0ea9f702ee5.png",
-  "link": null,
-  "created": "2026-11-30T11:43:26+00:00"
- },
- {
-  "id": "e479998f6c48",
-  "type": "News",
-  "text": "📰 NEWS\n\n🥶 Krasse Nachricht aus der Oilers-Welt: Ein ehemaliger Oilers-Spieler ist laut Edmonton Journal buchstäblich in Sibirien gelandet! Mehr Details gibt's im Artikel. Wo es den Ex-Oiler wohl hinverschlagen hat? 🏒\n\n#Oilers #LetsGoOilers #EdmontonOilers\n\nQuelle: https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWl0aUFkdEZzZVVpcDI4eE4xbjRfNzdQT2xGRnFWS21DU1J6WFhiNjdMQ09tald5bmZwUTNFU3hRZkIzYlRHX1NfRW1SY0R1WXVGNkFsSktaQmdEVTlHdXIybkhBZ3lKZ3Zoa1dvQ1FXR3FKVnBJa1VkREVaRHN4bnJza280S1Fta1AzOU9lb3RBcXBBSldEX2kyUWFHNDQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWl0aUFkdEZzZVVpcDI4eE4xbjRfNzdQT2xGRnFWS21DU1J6WFhiNjdMQ09tald5bmZwUTNFU3hRZkIzYlRHX1NfRW1SY0R1WXVGNkFsSktaQmdEVTlHdXIybkhBZ3lKZ3Zoa1dvQ1FXR3FKVnBJa1VkREVaRHN4bnJza280S1Fta1AzOU9lb3RBcXBBSldEX2kyUWFHNDQ?oc=5",
-  "created": "2026-11-30T11:43:34+00:00"
- },
- {
-  "id": "d9c72f73255c",
-  "type": "News",
-  "text": "📰 NEWS\n\nOilers-Alarm! 🏒 Am 1. Dezember 2026 treffen unsere Jungs auf die Buffalo Sabres. Weitere Infos gibt's bei NHL.com. Wir halten euch auf dem Laufenden! 🔥 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMicEFVX3lxTE95amV1RFVqU2lCN2x5M3hILURITWlCZXVFeTdZendEdzktQm1yRy1xTVlmc3BXc2FZVW1PT3FqZ2pSWXQ4Y0RqN1FFaVE2VV9Gb2xzN1BTMThIbVM5alA3M3FUZmZLTDhqQloxVGZYNVU?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95amV1RFVqU2lCN2x5M3hILURITWlCZXVFeTdZendEdzktQm1yRy1xTVlmc3BXc2FZVW1PT3FqZ2pSWXQ4Y0RqN1FFaVE2VV9Gb2xzN1BTMThIbVM5alA3M3FUZmZLTDhqQloxVGZYNVU?oc=5",
-  "created": "2026-11-30T11:43:34+00:00"
- },
- {
-  "id": "63118e7a71a4",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Vasily Podkolzin\nC) Leon Draisaitl\nD) Evan Bouchard\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: A) Connor McDavid mit 46! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-11-30T01:57:06+00:00"
  }
 ]
