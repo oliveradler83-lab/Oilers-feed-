@@ -1,5 +1,38 @@
 [
  {
+  "id": "3bfaca281d60",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Evan Bouchard\nB) Leon Draisaitl\nC) Vasily Podkolzin\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: D) Connor McDavid mit 73! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-12T04:16:10+00:00"
+ },
+ {
+  "id": "7586dc1c8e1f",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🔥 Ryan Nugent-Hopkins hat in dieser Saison bisher 20 Spiele absolviert und dabei 4 Tore und 10 Vorlagen aufgelegt, macht zusammen 14 Punkte. Gerade die vielen Vorlagen zeigen, wie wichtig RNH für unser Offensivspiel ist! 🏒\n\n#Oilers #LetsGoOilers #RNH",
+  "image": "img/fb6bcc196068.png",
+  "link": null,
+  "created": "2026-12-12T04:16:11+00:00"
+ },
+ {
+  "id": "d4304ef13ced",
+  "type": "News",
+  "text": "📰 NEWS\n\n🚨 Oilers-Update: Laut Oil On Whyte könnte Edmonton noch einen Impact-Player holen! Ob und wer das genau ist, steht noch in den Sternen. Wir halten euch auf dem Laufenden! 🏒🧊 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmkxZDUzcUVoWmNUV0dGZDZ3ZGpJMks5aTNJVGMtc2pPNUlCdWp5bmpnbVpwdXhKdEVnQkEyMWhNMjBTS0JjX3M1T3U0QzNrUUpRM0Q2S28yZXhXWFhNX05TUGtXM0R6cS1acHd1eGx3WU4yVGVFamlkWVVFNzhVX0FYUDFOUEpaWnFheEMzT0tac2RGMVVj?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmkxZDUzcUVoWmNUV0dGZDZ3ZGpJMks5aTNJVGMtc2pPNUlCdWp5bmpnbVpwdXhKdEVnQkEyMWhNMjBTS0JjX3M1T3U0QzNrUUpRM0Q2S28yZXhXWFhNX05TUGtXM0R6cS1acHd1eGx3WU4yVGVFamlkWVVFNzhVX0FYUDFOUEpaWnFheEMzT0tac2RGMVVj?oc=5",
+  "created": "2026-12-12T04:16:19+00:00"
+ },
+ {
+  "id": "7da10a55a18e",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Kurze Oilers-News: Einen jungen Spieler stufen sie runter, einen anderen lassen sie diesmal nicht mitspielen. Mehr Details stehen im Artikel vom Edmonton Journal. Was denkt ihr dazu? 👀 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0ZsU2NKRkExSTAwbWdrLUJ1UXNmZ1hRQkh0NUlhSVpDb25iUmMzRW0ydXhxbkNOdlp6UWVHSEc2YVo0bS13YW43MFBaQ1NpZWRZekU3T2xqbU91T1pzdVJkcXg0dm1RLWlHbUNvY21Ua0NGWmdHMFgxelBKVVJUaTBLS2dEcVpLNVZLQS1BUmJYM0lTZEIwek1hSlgzZEsxMF9OaTVHd3g1LXJPcWZWWk1fdw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0ZsU2NKRkExSTAwbWdrLUJ1UXNmZ1hRQkh0NUlhSVpDb25iUmMzRW0ydXhxbkNOdlp6UWVHSEc2YVo0bS13YW43MFBaQ1NpZWRZekU3T2xqbU91T1pzdVJkcXg0dm1RLWlHbUNvY21Ua0NGWmdHMFgxelBKVVJUaTBLS2dEcVpLNVZLQS1BUmJYM0lTZEIwek1hSlgzZEsxMF9OaTVHd3g1LXJPcWZWWk1fdw?oc=5",
+  "created": "2026-12-12T04:16:19+00:00"
+ },
+ {
   "id": "f87ed2a7356a",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\nOilers-Fans, aufgepasst! 🔥 Am 10.12.2026 haben die Edmonton Oilers auswärts bei den Buffalo Sabres gewonnen, und zwar 3:1! 🏒 Was für ein Auftritt auf dem Eis! Der Sieg bringt uns richtig Schwung. Let's go, Oilers! 💙🧡\n\n#Oilers #LetsGoOilers #NHL",
@@ -453,37 +486,5 @@
   "image": null,
   "link": null,
   "created": "2026-12-05T01:52:27+00:00"
- },
- {
-  "id": "ef5ecbc02eff",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact für alle Oilers-Fans: Vasily Podkolzin hat in dieser Saison 31 Spiele gemacht und dabei 16 Tore und 11 Vorlagen aufgelegt. Das macht zusammen 27 Punkte! 🔥 Er ist also eher der Vollstrecker als der Passgeber. Wie seht ihr ihn? 👀\n\n#Oilers #LetsGoOilers #Podkolzin",
-  "image": "img/5c57d34b21cf.png",
-  "link": null,
-  "created": "2026-12-05T01:52:30+00:00"
- },
- {
-  "id": "b453151c01da",
-  "type": "News",
-  "text": "📰 NEWS\n\nKurze News von der Edmonton Journal: Ein ehemaliger Top-Verteidiger der Oilers kämpft gerade bei seinem neuen Team. Er selbst sagt, dass er deutlich besser werden muss. 💪 Wir drücken ihm die Daumen, dass er schnell wieder in Fahrt kommt! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2VXZmYyNFR2d2JtU2hwazRwNkJVSzVLdlZ5QjVaSFdQZWpPTFRjeHkyMjhwVnpSZnRFTmhvMHBSUWxXa1pxRjVHZ1VJVjNuekxDWUI2QUJkdXh1SEtYRmxaTW53bFJ2d3BmamFzUHhScjFWb2JYbGU5Y29zcVlrNWpsYnlBaFhNRXJLMGxibDJjYWtTV1BaODQtc2tvZHFLUzZZakI0MW1aXzdvOUc3WkRxN20?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2VXZmYyNFR2d2JtU2hwazRwNkJVSzVLdlZ5QjVaSFdQZWpPTFRjeHkyMjhwVnpSZnRFTmhvMHBSUWxXa1pxRjVHZ1VJVjNuekxDWUI2QUJkdXh1SEtYRmxaTW53bFJ2d3BmamFzUHhScjFWb2JYbGU5Y29zcVlrNWpsYnlBaFhNRXJLMGxibDJjYWtTV1BaODQtc2tvZHFLUzZZakI0MW1aXzdvOUc3WkRxN20?oc=5",
-  "created": "2026-12-05T01:52:38+00:00"
- },
- {
-  "id": "9d69fe31403d",
-  "type": "News",
-  "text": "📰 NEWS\n\nKleiner Dämpfer für alle Oilers-Fans: Zach Hyman reist nicht mit dem Team auf die Auswärtstour 😕 Die Hintergründe und Details dazu gibt's im Sportsnet-Artikel. Wir bleiben dran! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEdhOVJBVkFUTDI4NXBKcGp3OU5RYlI3dzlWTHU2bklxNXU5UEtmcDVkYWlXaW9jYzVMdkg5WklrT3kzdHJkdW1zTHBVZnRDbkRVejRHYnBJVGhDam5WS2N4U0FQSm9OOTRQZWYyMzl4QWlrVzQ0azY2WkpucWtndENXV0V6M1AxaDdjZE4xSHlPTlhwLVkwMDZR?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdEdhOVJBVkFUTDI4NXBKcGp3OU5RYlI3dzlWTHU2bklxNXU5UEtmcDVkYWlXaW9jYzVMdkg5WklrT3kzdHJkdW1zTHBVZnRDbkRVejRHYnBJVGhDam5WS2N4U0FQSm9OOTRQZWYyMzl4QWlrVzQ0azY2WkpucWtndENXV0V6M1AxaDdjZE4xSHlPTlhwLVkwMDZR?oc=5",
-  "created": "2026-12-05T01:52:38+00:00"
- },
- {
-  "id": "1fa61271fa26",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun-Fact-Time! 🧊 Kasperi Kapanen hat in dieser Saison bisher 31 Spiele absolviert und dabei 7 Tore und 9 Vorlagen aufgelegt. Das macht stolze 16 Punkte! Man merkt, dass er die Scheibe liebt und das Team immer wieder nach vorne bringt. Wie seht ihr seine Saison bisher? 💙🧡\n\n#Oilers #LetsGoOilers #Kapanen",
-  "image": "img/19c80e79b691.png",
-  "link": null,
-  "created": "2026-12-04T19:10:29+00:00"
  }
 ]
