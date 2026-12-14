@@ -1,5 +1,38 @@
 [
  {
+  "id": "da11ed3eeb03",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Evan Bouchard\nC) Vasily Podkolzin\nD) Mattias Ekholm\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: A) Connor McDavid mit 53! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-14T01:00:46+00:00"
+ },
+ {
+  "id": "fcbf9b93d38f",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🏒 Ryan Nugent-Hopkins steht in dieser Saison bei 21 Spielen schon bei 15 Punkten: 5 Tore und 10 Vorlagen! 🔥 Der RNH zeigt wieder, wie wertvoll er für unser Spiel ist. Let's go, Oilers!\n\n#Oilers #LetsGoOilers #RNH",
+  "image": "img/fb6bcc196068.png",
+  "link": null,
+  "created": "2026-12-14T01:00:47+00:00"
+ },
+ {
+  "id": "206c353b6367",
+  "type": "News",
+  "text": "📰 NEWS\n\nDie Oilers gewinnen gerade auf überraschende Art! 🏒 Der Edmonton Journal hat dazu 9 Punkte zusammengestellt. Schaut unbedingt rein, es lohnt sich! 🔥 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMitgFBVV95cUxQbjNWNTd2eWM3WmRYeFQ4ZnZfZDJLUWppVGZyZDlDQkNnRG82NTBoa3Z3aEpjaEIzTGRaSzFJYXEyM3dSdEo0RFZhQzN3TzRWSnB5dlFLLThZZ2djX2ZIR2dxWUpBdFQ3WVNZNkxHMktkVk4xNHFtSHFaem04aDc0aUFRYkpnVldzUGZEamFDRi0zdGdhZXk1Q0VBOVdPclYtZ2NmOGtJQ01BRW1aNTI2bS1nMmlpQQ?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbjNWNTd2eWM3WmRYeFQ4ZnZfZDJLUWppVGZyZDlDQkNnRG82NTBoa3Z3aEpjaEIzTGRaSzFJYXEyM3dSdEo0RFZhQzN3TzRWSnB5dlFLLThZZ2djX2ZIR2dxWUpBdFQ3WVNZNkxHMktkVk4xNHFtSHFaem04aDc0aUFRYkpnVldzUGZEamFDRi0zdGdhZXk1Q0VBOVdPclYtZ2NmOGtJQ01BRW1aNTI2bS1nMmlpQQ?oc=5",
+  "created": "2026-12-14T01:00:55+00:00"
+ },
+ {
+  "id": "3f3c371bb9aa",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Neues Video ist da! OILERS TODAY wirft nach dem Spiel in Ottawa einen Blick auf die Post-Game-Eindrücke. Schaut rein und sagt uns, was ihr davon haltet! 🔥 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiggFBVV95cUxPQW1KdnU3YlJkalc5ajFwN19UNE1qSm8tUFFpSlVvY0xZVmhUckx6Z1JjZmpGNjdLOTUzMDFXSW03amh6UGo0ODZvemxmbWpkQ3phTzFraXpGTFh6MW5nQmlsNUpQUk5WYkxnX3l6UGZEWDFOalVxYkp3czlERDU5RUln?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQW1KdnU3YlJkalc5ajFwN19UNE1qSm8tUFFpSlVvY0xZVmhUckx6Z1JjZmpGNjdLOTUzMDFXSW03amh6UGo0ODZvemxmbWpkQ3phTzFraXpGTFh6MW5nQmlsNUpQUk5WYkxnX3l6UGZEWDFOalVxYkp3czlERDU5RUln?oc=5",
+  "created": "2026-12-14T01:00:55+00:00"
+ },
+ {
   "id": "a700cea82edd",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\n🏒 Oilers gewinnen auswärts in Ottawa mit 1:0! 🔥 Die Entscheidung fiel erst nach Verlängerung bzw. Shootout, also richtig spannend bis zum Schluss. Starker Auswärtssieg am 12.12.2026! 💙🧡\n\n#Oilers #LetsGoOilers #Ottawa",
@@ -453,37 +486,5 @@
   "image": "img/ccb4cb73162c.png",
   "link": null,
   "created": "2026-12-06T19:19:44+00:00"
- },
- {
-  "id": "61d64140f923",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Heute Abend gibt's Neuzugang! Ein neuer Center der Oilers steht im Einsatz und könnte den beiden Neulingen Howard und Michaels, die gerade noch ein bisschen schwächeln, neuen Schwung geben. Wir drücken die Daumen! 🔥\n\n#Oilers #LetsGoOilers #Eishockey\n\nQuelle: https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHBZV21Ic3NYYXYxMnNFZUUxaTN5dHVIY3RWZGw0TGowRDB6WVJUVkstVDdsVGoyY1dRTnBDcDljZGlYN3ZNUXdXajVkcVU3TWpPcXNpWUFRc1lqNUhmRXNYLURHckNEUVF1UURTV21BUUFQWlhXYlktN0xwYUYtYmYzWQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVHBZV21Ic3NYYXYxMnNFZUUxaTN5dHVIY3RWZGw0TGowRDB6WVJUVkstVDdsVGoyY1dRTnBDcDljZGlYN3ZNUXdXajVkcVU3TWpPcXNpWUFRc1lqNUhmRXNYLURHckNEUVF1UURTV21BUUFQWlhXYlktN0xwYUYtYmYzWQ?oc=5",
-  "created": "2026-12-06T19:19:49+00:00"
- },
- {
-  "id": "494ad45be61b",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🔥 Ryan Nugent-Hopkins hat in dieser Saison bisher 13 Punkte in 17 Spielen gesammelt: 4 Tore und ganze 9 Vorlagen! Der Ass-König zeigt wieder, wie wertvoll er fürs Spiel ist. 🏒\n\n#Oilers #LetsGoOilers #RNH",
-  "image": "img/fb6bcc196068.png",
-  "link": null,
-  "created": "2026-12-06T10:28:09+00:00"
- },
- {
-  "id": "14b08d160132",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Vorschau zum Spiel der Oilers bei den Blackhawks ist online! Schau bei NHL.com vorbei, was die Experten vor dem Duell erwarten. Let's go, Oilers! 🔥\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMieEFVX3lxTE1xeTlrMjlOZXcwYjA0bkhucVJaWUJfQXFrcml2bkNaN3VTXzZsTll6U3VCalRSM3o1ZzB0em0zWE9iQlYzaUdtaF9RalZUVGM4S1Q2YUdIbktsMDhJTFVtNkFHeWhWdzBzMFZYUDRLZVFKWGFLV2pCdg?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xeTlrMjlOZXcwYjA0bkhucVJaWUJfQXFrcml2bkNaN3VTXzZsTll6U3VCalRSM3o1ZzB0em0zWE9iQlYzaUdtaF9RalZUVGM4S1Q2YUdIbktsMDhJTFVtNkFHeWhWdzBzMFZYUDRLZVFKWGFLV2pCdg?oc=5",
-  "created": "2026-12-06T10:28:18+00:00"
- },
- {
-  "id": "f90f76d44a9c",
-  "type": "News",
-  "text": "📰 NEWS\n\nDie Oilers setzen auf ihre Breite: Während die Topstars den Angriff tragen, halten sich die Depth-Spieler lieber zurück und konzentrieren sich aufs Verteidigen. Laut Sportsnet soll so alles stabil bleiben und die Offensive den Stars überlassen werden. Findet ihr diesen Plan gut? 🏒💙\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMioAFBVV95cUxNT25Nc3BiZFJMemlkWFN5N1c5NWJkN2xaOHpYbU5mZXFYclFrTDRCNjZkUVJ2aUd6OE9hWWFURzVFOVE2ZXllWWl3Rk5Nckt3QTVXZGxLdUZvNHQyRUNtMktrMXJybUNQc2RvejdaVS13MnBHd3FidVdXNnZKNXptZ1dVeEJxTktxcDkzZXd2cXplc3pnQTRnRV9BZ0gzckl6?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT25Nc3BiZFJMemlkWFN5N1c5NWJkN2xaOHpYbU5mZXFYclFrTDRCNjZkUVJ2aUd6OE9hWWFURzVFOVE2ZXllWWl3Rk5Nckt3QTVXZGxLdUZvNHQyRUNtMktrMXJybUNQc2RvejdaVS13MnBHd3FidVdXNnZKNXptZ1dVeEJxTktxcDkzZXd2cXplc3pnQTRnRV9BZ0gzckl6?oc=5",
-  "created": "2026-12-06T10:28:18+00:00"
  }
 ]
