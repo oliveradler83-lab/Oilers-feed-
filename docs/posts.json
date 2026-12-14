@@ -1,5 +1,29 @@
 [
  {
+  "id": "fa1ad6a1a08a",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact für alle Oilers-Fans: Leon Draisaitl hat in dieser Saison bisher 35 Spiele absolviert und dabei 29 Tore und 30 Vorlagen gesammelt. Das ergibt zusammen 59 Punkte! 🔥 Wer hätte gedacht, dass Tore plus Vorlagen so schön aufgehen? 🙌\n\n#Oilers #LetsGoOilers #Draisaitl",
+  "image": "img/16536e777c2d.png",
+  "link": null,
+  "created": "2026-12-14T15:44:24+00:00"
+ },
+ {
+  "id": "bf75308c3548",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Die Oilers sind auswärts bei den Canadiens am Start! NHL.com hat dazu eine Vorschau veröffentlicht. Wer wissen will, worauf es ankommt, sollte reinschauen. Wir drücken unseren Jungs die Daumen! 🔥 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMid0FVX3lxTE1yRVU0Rzd1NkJqUzdfb3JTNzM2VWV0M1pxdUVQckdRejZ2NFdKTktBejJwVkNNREItZEk0YlZ4RHQxNU9fX1FtQzczeVlkdkxDaUtUaWVQRENocUk1Nkd5TkoydGw3RVNkbC15MkdYRmxNMHZuYjZ3?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yRVU0Rzd1NkJqUzdfb3JTNzM2VWV0M1pxdUVQckdRejZ2NFdKTktBejJwVkNNREItZEk0YlZ4RHQxNU9fX1FtQzczeVlkdkxDaUtUaWVQRENocUk1Nkd5TkoydGw3RVNkbC15MkdYRmxNMHZuYjZ3?oc=5",
+  "created": "2026-12-14T15:44:32+00:00"
+ },
+ {
+  "id": "42827c4d59fd",
+  "type": "News",
+  "text": "📰 NEWS\n\nSieben Siege in Folge für die Oilers! 🔥 Trotzdem stellt die New York Times die Frage, warum die Tiefe im Sturm immer noch ein Thema ist. Hat die Offensive wirklich genug Breite? Wir sind gespannt, was ihr denkt! 🏒\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMinwFBVV95cUxPTk5ZaVYwMWNJbVlNV0s3MktPTmZTZkZRZWJKY0xDTzFpRTlBT1NDVU5YUmZHSnZ5QnNrYW1mMmFWX3pQYnh2REh4TmdjN2hucE15QVBXQTZnQXNESWxuOUdidm9UNDVYUUFZTFlBSy1yUjg3ZXpCa3ZqTUdiZElfWDJUaEZ0dVFxMTlReUEwREItYll6bVJycld6ZzlocG8?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTk5ZaVYwMWNJbVlNV0s3MktPTmZTZkZRZWJKY0xDTzFpRTlBT1NDVU5YUmZHSnZ5QnNrYW1mMmFWX3pQYnh2REh4TmdjN2hucE15QVBXQTZnQXNESWxuOUdidm9UNDVYUUFZTFlBSy1yUjg3ZXpCa3ZqTUdiZElfWDJUaEZ0dVFxMTlReUEwREItYll6bVJycld6ZzlocG8?oc=5",
+  "created": "2026-12-14T15:44:32+00:00"
+ },
+ {
   "id": "da11ed3eeb03",
   "type": "Quiz",
   "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Evan Bouchard\nC) Vasily Podkolzin\nD) Mattias Ekholm\n\nAntwort in den Kanal-Reaktionen! 👇",
@@ -462,29 +486,5 @@
   "image": "img/ccb4cb73162c.png",
   "link": null,
   "created": "2026-12-07T01:54:24+00:00"
- },
- {
-  "id": "2cca1c03c295",
-  "type": "News",
-  "text": "📰 NEWS\n\nOilers-Zeit! 🏒 Die Oilers sind bei den Blackhawks unterwegs, und NHL.com hat einen Live-Ticker dazu. Wer gerade nicht vor dem Bildschirm sitzt, kann dort alle Updates verfolgen. Let's go, Oilers! 🔥 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSTlYVXM5T3ZBQkgxM0FqY1dNZ2drSW5qVDBQcG5VUzhER2NNcVhDMFJUY2NKdEZ3WnAyN1U0ZHdyM1N4NkgzWmc3RUlzRlRCck5fU1ZIdTdmTkFIb3docWNfR3FwdHRwdG14eUdtemwyTFhxakYtRmh5bHNxNms?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hSTlYVXM5T3ZBQkgxM0FqY1dNZ2drSW5qVDBQcG5VUzhER2NNcVhDMFJUY2NKdEZ3WnAyN1U0ZHdyM1N4NkgzWmc3RUlzRlRCck5fU1ZIdTdmTkFIb3docWNfR3FwdHRwdG14eUdtemwyTFhxakYtRmh5bHNxNms?oc=5",
-  "created": "2026-12-07T01:54:31+00:00"
- },
- {
-  "id": "6c621a2927ae",
-  "type": "News",
-  "text": "📰 NEWS\n\nGute Nachricht für alle Oilers-Fans! 🙌 Einer unserer Playoff-Helden ist endlich wieder in Spielform, laut Edmonton Journal. Wir sind gespannt, was da noch kommt! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVNYd1Jsck1FWWd3cU5yOXNKNGIxcjZCb1hUTjBtQ2RITXBsbng4YmlobEc0N2Q4dlU1XzNxVkJGRkMydU8wSGJWak5ONnVNdlk4UkR6V2c1VEI0MEpKUkVDZXFXNG8yZ1BQOXJKZUFfX1RSYVNCQ3hDNlNHdS1fZkNiU204QXUwcHpGa3JiR0dURjNTTTVoczBPb2VscjVmMUlQaC1HUXc2cGhoeWFIMHpEdw?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVNYd1Jsck1FWWd3cU5yOXNKNGIxcjZCb1hUTjBtQ2RITXBsbng4YmlobEc0N2Q4dlU1XzNxVkJGRkMydU8wSGJWak5ONnVNdlk4UkR6V2c1VEI0MEpKUkVDZXFXNG8yZ1BQOXJKZUFfX1RSYVNCQ3hDNlNHdS1fZkNiU204QXUwcHpGa3JiR0dURjNTTTVoczBPb2VscjVmMUlQaC1HUXc2cGhoeWFIMHpEdw?oc=5",
-  "created": "2026-12-07T01:54:31+00:00"
- },
- {
-  "id": "2a5606e48c80",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Evan Bouchard hat in dieser Saison 35 Vorlagen gesammelt, mehr als doppelt so viele wie seine 13 Tore! In 31 Spielen steht er damit bei starken 48 Punkten. Der Mann ist ein echter Playmaker, Oilers-Fans, feiert ihn! 🏒\n\n#Oilers #LetsGoOilers #Bouchard",
-  "image": "img/ccb4cb73162c.png",
-  "link": null,
-  "created": "2026-12-06T19:19:44+00:00"
  }
 ]
