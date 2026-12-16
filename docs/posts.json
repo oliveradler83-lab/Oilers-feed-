@@ -1,5 +1,38 @@
 [
  {
+  "id": "935c7b5302e8",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Kasperi Kapanen\nC) Vasily Podkolzin\nD) Evan Bouchard\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: A) Connor McDavid mit 75! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-16T06:36:30+00:00"
+ },
+ {
+  "id": "99b0514c01c8",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nKasperi Kapanen mit 36 Spielen, 7 Toren und 10 Vorlagen – das sind schon 17 Punkte für unsere Oilers! 🔥 Wer hätte gedacht, dass er so stark mitspielt? Weiter so, Kasperi! 🏒\n\n#Oilers #LetsGoOilers #Kapanen",
+  "image": "img/19c80e79b691.png",
+  "link": null,
+  "created": "2026-12-16T06:36:31+00:00"
+ },
+ {
+  "id": "689f3917cc9a",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Gute Nachricht für alle Oilers-Fans: Matt Savoie ist zurück! Die Oilers holen ihn aus Bakersfield wieder ins NHL-Team. Mal schauen, was er im Edmonton-Trikot zeigt. Let's go! 🔥\n\n#Oilers #LetsGoOilers #MattSavoie\n\nQuelle: https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjE0VVdYMGVBSWFuZnpid0pJaWd0cWlvRmVyZVNlVTMxUnNGSEVzVGk5anluRFNnRDZCektVSVBaN0lUQjdKcEF5U3A5QVNhT0VLaDllWU5QenQ2Q3hMenlzbm9wNGNPQ2RNQkJ5VUVnUHFxX1RtSHljUXNOcTdmRU5BS1h4OTNQMU1rMWRKY1kzdGdXWXc?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjE0VVdYMGVBSWFuZnpid0pJaWd0cWlvRmVyZVNlVTMxUnNGSEVzVGk5anluRFNnRDZCektVSVBaN0lUQjdKcEF5U3A5QVNhT0VLaDllWU5QenQ2Q3hMenlzbm9wNGNPQ2RNQkJ5VUVnUHFxX1RtSHljUXNOcTdmRU5BS1h4OTNQMU1rMWRKY1kzdGdXWXc?oc=5",
+  "created": "2026-12-16T06:36:39+00:00"
+ },
+ {
+  "id": "c10755f1cee3",
+  "type": "News",
+  "text": "📰 NEWS\n\nAchtung, Oilers-Fans! 👀 Laut Edmonton Journal spekuliert man in Toronto, dass einer unserer Verteidiger zu den Maple Leafs wechseln könnte. Offiziell ist davon noch nichts bestätigt. Mal abwarten, was dran ist! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFdwWXRKaHBJY2NIbnphamI2SFBuNmkzanRBdlA0bzhfcHhJQjVkOHFvNnF1X0d4SHJNcWZNQXBOSnNtb00wU2pXYnl1T2hqVXZOcjI1TlNkRk1icHFnbGNhekVnSFRWYjRYNFZoY2ZYOW55M2h4d3BlZzdVSWpqeXRrSjJ2bkR0bkVkSlhTNmU2QzZjM0pCYXZwd2Y2YnlSbXVCRkY1ZnlFS1NjbVJhZHZnbU9qLWs0OGVsVUpEOFkxNi1QWm5R?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFdwWXRKaHBJY2NIbnphamI2SFBuNmkzanRBdlA0bzhfcHhJQjVkOHFvNnF1X0d4SHJNcWZNQXBOSnNtb00wU2pXYnl1T2hqVXZOcjI1TlNkRk1icHFnbGNhekVnSFRWYjRYNFZoY2ZYOW55M2h4d3BlZzdVSWpqeXRrSjJ2bkR0bkVkSlhTNmU2QzZjM0pCYXZwd2Y2YnlSbXVCRkY1ZnlFS1NjbVJhZHZnbU9qLWs0OGVsVUpEOFkxNi1QWm5R?oc=5",
+  "created": "2026-12-16T06:36:39+00:00"
+ },
+ {
   "id": "7fb6aaacd0fd",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\nSchade, Oilers-Fans! 🏒 Am 14.12. hat's auswärts gegen die Montréal Canadiens leider nicht gereicht: Endstand 1:4 aus Oilers-Sicht. Kopf hoch, die nächste Chance kommt bestimmt! Let's go Oilers! 💙🧡 #Oilers #LetsGoOilers #Canadiens",
@@ -454,37 +487,5 @@
   "image": null,
   "link": null,
   "created": "2026-12-08T02:08:07+00:00"
- },
- {
-  "id": "0927a0cb20e8",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact: Evan Bouchard hat in dieser Saison schon 36 Vorlagen gesammelt! Dazu kommen 13 Tore, macht zusammen 49 Punkte in 32 Spielen. Die Vorlagen-Maschine läuft! 🏒🔥\n#Oilers #LetsGoOilers #Bouchard",
-  "image": "img/ccb4cb73162c.png",
-  "link": null,
-  "created": "2026-12-08T02:08:10+00:00"
- },
- {
-  "id": "bc11bc02e98b",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Die Oilers sind am Montag in Minnesota beim Outdoor-3-on-3-Turnier dabei! Der Blog von NHL.com dazu ist schon online. Drückt uns die Daumen! 🧊🔥\n\n#Oilers #LetsGoOilers #3on3\n\nQuelle: https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJITGN4NUdzRE5GcktZSUhRUzd1d3RKMm5mQ0VQTUw3VmI2RTYtdEFjV0VndlpqbE9VdnZ1S3JkQ1NyN3l1cjBBVjdCTEpRQngwRS0xdkR6UFJYc3k1VEJadU5qSkRfLVJrRVNQLXcybmp2T244Q0tFdUwtTVVJZndDUlJaY184ZTBoc0hJT0FxQUYteVFoZnBZY2NMTHQ1Zk9fTThR?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJITGN4NUdzRE5GcktZSUhRUzd1d3RKMm5mQ0VQTUw3VmI2RTYtdEFjV0VndlpqbE9VdnZ1S3JkQ1NyN3l1cjBBVjdCTEpRQngwRS0xdkR6UFJYc3k1VEJadU5qSkRfLVJrRVNQLXcybmp2T244Q0tFdUwtTVVJZndDUlJaY184ZTBoc0hJT0FxQUYteVFoZnBZY2NMTHQ1Zk9fTThR?oc=5",
-  "created": "2026-12-08T02:08:17+00:00"
- },
- {
-  "id": "008649e1a741",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Monday Mailbag bei Oilers Nation: Sollten die Oilers Isaac Howard weiter in Bakersfield entwickeln lassen? Die Frage dreht sich darum, ob er dort noch mehr Zeit zum Wachsen bekommen sollte. Was meint ihr, Geduld oder bald mehr Einsatz bei den Oilers? 👀 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFg0SmNlWmtCc1V3Z25FQmIzZVRpbHROd0hfSjJ0S3k1T0xJQk5JUXZoenM3R21UTFFGZktPSDc4cjhSSUxkclVFenJXWHA5SS1xM1RnMnBkT1FCOF9RcElZNUhvRVVHYUg4THdTMnUxV0FQX1c4SDVxdlFBazdJM3I4MlFrMHdzc2JWbk9BbURHbmVGbWVHZE5sei1sWDFNUGNoMUlLZDc?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFg0SmNlWmtCc1V3Z25FQmIzZVRpbHROd0hfSjJ0S3k1T0xJQk5JUXZoenM3R21UTFFGZktPSDc4cjhSSUxkclVFenJXWHA5SS1xM1RnMnBkT1FCOF9RcElZNUhvRVVHYUg4THdTMnUxV0FQX1c4SDVxdlFBazdJM3I4MlFrMHdzc2JWbk9BbURHbmVGbWVHZE5sei1sWDFNUGNoMUlLZDc?oc=5",
-  "created": "2026-12-08T02:08:17+00:00"
- },
- {
-  "id": "dbc89dc418b5",
-  "type": "Spiel",
-  "text": "🏒 SPIELBERICHT\n\n🔥 Oilers mit dem Auswärtssieg! Am 6. Dezember setzt sich Edmonton bei den Chicago Blackhawks mit 4:2 durch. Was für ein Erfolg in der Fremde! 🏒 Weiter so, Jungs! 🙌\n\n#Oilers #LetsGoOilers #Ergebnis",
-  "image": null,
-  "link": null,
-  "created": "2026-12-07T11:40:28+00:00"
  }
 ]
