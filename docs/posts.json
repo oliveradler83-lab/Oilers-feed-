@@ -1,5 +1,45 @@
 [
  {
+  "id": "0ba820844ae9",
+  "type": "Spiel",
+  "text": "🏒 SPIELBERICHT\n\nOilers-Sieg! 🔥 Edmonton hat sich zuhause gegen die Dallas Stars mit 5:1 durchgesetzt. Was für ein Abend in Edmonton! Die Fans haben mächtig Stimmung gemacht und das Team hat es ihnen mit einem klaren Erfolg gedankt. 🏒💙 Weiter so, Jungs!\n\n#Oilers #LetsGoOilers #Stars",
+  "image": null,
+  "link": null,
+  "created": "2026-12-18T09:42:37+00:00"
+ },
+ {
+  "id": "face5d748f30",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Connor McDavid hat in dieser Saison schon 78 Punkte in 37 Spielen gesammelt! Dabei kommen 54 Vorlagen und 24 Tore zusammen. Das sind mehr als zwei Punkte pro Spiel. Wer sieht da noch Land? 🔥\n\n#Oilers #LetsGoOilers #McDavid",
+  "image": "img/a0ea9f702ee5.png",
+  "link": null,
+  "created": "2026-12-18T09:42:42+00:00"
+ },
+ {
+  "id": "1d2693e9da61",
+  "type": "Tabelle",
+  "text": "📊 TABELLE\n\n🏒 Tabellen-Update! Die Oilers sind nach 37 Spielen mit 25 Siegen, 8 Niederlagen und 4 OT-Niederlagen auf 54 Punkten. Das reicht für Platz 1 in der Pacific Division und Platz 1 in der Western Conference! 🔥 Dazu kommt der Sieg im letzten Spiel. Weiter so, Jungs! 🧡💙\n\n#Oilers #LetsGoOilers #Tabellenführer",
+  "image": null,
+  "link": null,
+  "created": "2026-12-18T09:42:44+00:00"
+ },
+ {
+  "id": "4c2a0a98abf2",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers mit einem klaren 5:1 gegen die Stars! 🔥 Der Recap auf NHL.com fasst das Spiel zusammen, lohnt sich also zum Nachlesen. Let's go, Oilers! 🏒\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMieEFVX3lxTE1QQTBMU3JpT1lSanNzRVUtZy14LWF0blZGSjBfTEdrc08zTGRGMEVBaEN3T2FRbXB1eVl6SzhIYkxhdEdDNVFINGFZSkdOSU1fT1UyNDRnN0tHNHlPWnp6elF4TnZYYllkVEJRTG43NUVUSVJIQVc2Mw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QQTBMU3JpT1lSanNzRVUtZy14LWF0blZGSjBfTEdrc08zTGRGMEVBaEN3T2FRbXB1eVl6SzhIYkxhdEdDNVFINGFZSkdOSU1fT1UyNDRnN0tHNHlPWnp6elF4TnZYYllkVEJRTG43NUVUSVJIQVc2Mw?oc=5",
+  "created": "2026-12-18T09:42:50+00:00"
+ },
+ {
+  "id": "bc4c6095fa37",
+  "type": "News",
+  "text": "📰 NEWS\n\n🔥 Draisaitl hat die Oilers mit einer starken Leistung zum Sieg gegen Dallas getragen! Das Edmonton Journal hat die Spielerbewertungen veröffentlicht. Schaut rein, wer sonst noch überzeugt hat! 🏒\n#Oilers #LetsGoOilers #Draisaitl\n\nQuelle: https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUJybDlFQ1NLUGJoSEdISTluYThvcXpjTW1oOHJKUFROblVwM3RnVFpmNTY0bTFEQ2dfWEhoYVgzT0ItNlJUU1lSZFQ1V1BPekxKWFJ1cVVFa0U1QmpsQkItelZiRWF5eTdKSzRlcEMwelVWc2JIdkMtWVZqdlQ3cFhZT294Mk9FYjNoOWp4LUE3S21ESWhLQ3E5QzFyZkFjQnozdmV2bVVhLUtmWEQ4M3hIZjNmUQ?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUJybDlFQ1NLUGJoSEdISTluYThvcXpjTW1oOHJKUFROblVwM3RnVFpmNTY0bTFEQ2dfWEhoYVgzT0ItNlJUU1lSZFQ1V1BPekxKWFJ1cVVFa0U1QmpsQkItelZiRWF5eTdKSzRlcEMwelVWc2JIdkMtWVZqdlQ3cFhZT294Mk9FYjNoOWp4LUE3S21ESWhLQ3E5QzFyZkFjQnozdmV2bVVhLUtmWEQ4M3hIZjNmUQ?oc=5",
+  "created": "2026-12-18T09:42:50+00:00"
+ },
+ {
   "id": "d36008946b38",
   "type": "Vorschau",
   "text": "🔜 SPIELVORSCHAU\n\nEs ist so weit, Oilers-Fans! 🔥 Am 19.12.2026 um 21:30 Uhr (deutsche Zeit) steigt das Heimspiel gegen die Utah Mammoth im Rogers Place. Schnappt euch Trikot und Schal, macht den Lärm und feuert unsere Jungs von der ersten bis zur letzten Minute an! Wer ist dabei? Schreibt es in den Kanal! 💙🧡 #Oilers #LetsGoOilers #Heimspiel",
@@ -446,46 +486,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zTTBBaW1iQWhLSWV5NFNlUnFFWXNzSWtEelAyM2YtN2Y0LVA0TFZyb2w1V3F5Ukt6Ql9KMC12RF83NmJFaEExWlZJTHpvb1NIT2ZvSHVRQkdDRHlYSDZISzl5c3VUcm1ZVlJuUUxfdDRWMHplai02a1VB?oc=5",
   "created": "2026-12-11T10:19:46+00:00"
- },
- {
-  "id": "824d9f9e1b35",
-  "type": "News",
-  "text": "📰 NEWS\n\nStarker Auftritt bei den Oilers! 🔥 Laut Edmonton Journal haben Tristan Jarry und Connor McDavid beim Sieg gegen die Buffalo Sabres absolut überzeugt. Die Noten für die Spieler zeigen, wer heute herausragte. Wer hat euch am meisten begeistert? 🏒\n\n#Oilers #LetsGoOilers #McDavid\n\nQuelle: https://news.google.com/rss/articles/CBMiywFBVV95cUxOcVp2RzZvWXEtSi14V3NOSkVGY0dhS3VRWXI0d25iU25VM3lMbjR4eGZCb1R6UWRZNko2M0VScHA3d1dwdXVnT2tIREpYMy11ZWp0N2tkc0QxdFNoZDV3d3ZnRl9DVnJ1RVBxZUR4Yk5sMlpwd2psSV9NOFRwWm5CWkQzbWpIYUJOaGN1YWF2MHBLdFpVSXAxV1JNNkxRZTNXS3FEaTllcU5OUVZlTU1ESUotNE1wcXRYRzl3R2pON012WFpmc08wWXNEaw?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcVp2RzZvWXEtSi14V3NOSkVGY0dhS3VRWXI0d25iU25VM3lMbjR4eGZCb1R6UWRZNko2M0VScHA3d1dwdXVnT2tIREpYMy11ZWp0N2tkc0QxdFNoZDV3d3ZnRl9DVnJ1RVBxZUR4Yk5sMlpwd2psSV9NOFRwWm5CWkQzbWpIYUJOaGN1YWF2MHBLdFpVSXAxV1JNNkxRZTNXS3FEaTllcU5OUVZlTU1ESUotNE1wcXRYRzl3R2pON012WFpmc08wWXNEaw?oc=5",
-  "created": "2026-12-11T10:19:46+00:00"
- },
- {
-  "id": "f74fca7ff0f7",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🤓 Mathieu Joseph hat in 33 Spielen 14 Punkte gesammelt, davon 8 Vorlagen. Mehr als die Hälfte seiner Punkte sind also Assists. Starker Playmaker-Job, Mathieu! 🔥 #Oilers #LetsGoOilers",
-  "image": "img/cd595bc1808a.png",
-  "link": null,
-  "created": "2026-12-10T19:50:20+00:00"
- },
- {
-  "id": "a050665b383c",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Achtung Oilers-Fans! Laut TSN steht Jarry am Donnerstag im Tor. Levi bekommt damit keine weitere Chance, den Sabres wehzutun. 🔥 Ob Jarry die Gelegenheit nutzt? Wir drücken die Daumen! 💙🧡\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMipwFBVV95cUxNWElwNlNVQkJMczRFQWRiQXd5Z1dLRUI3WFhCMF9HZWRmaWdoTGdKdjNKOU1KangxZGxuMWx0MlphZ0ZkSU15OHpfbW1QSkREWG84dGlTODFNa3FMNjg2Tks2WkpZZDZhdVB6Nk42X1NidlA4SVJyM21SWFhySzJ3VzVSWXdmSEltSllBc1ZKWEZhWGpiNDA4SHFqdV9qM2ZCazB5RTFEOA?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWElwNlNVQkJMczRFQWRiQXd5Z1dLRUI3WFhCMF9HZWRmaWdoTGdKdjNKOU1KangxZGxuMWx0MlphZ0ZkSU15OHpfbW1QSkREWG84dGlTODFNa3FMNjg2Tks2WkpZZDZhdVB6Nk42X1NidlA4SVJyM21SWFhySzJ3VzVSWXdmSEltSllBc1ZKWEZhWGpiNDA4SHFqdV9qM2ZCazB5RTFEOA?oc=5",
-  "created": "2026-12-10T19:50:31+00:00"
- },
- {
-  "id": "0da71cc8c18d",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Wie schlagen sich die Oilers im Vergleich zu den Erwartungen vor der Saison? Die New York Times hat genau das unter die Lupe genommen. Schaut rein und sagt uns in den Kommentaren, ob Edmonton die Prognosen übertrifft oder noch hinterherhinkt! 🔥\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMimgFBVV95cUxOalEzWmxpNlBVVGZXY00ySFhaRDNOUGJoZTB5T0V4T1NBUnBUUkZrZmZ2OVlfMVhqT05jQjVOMFlvczhwWEYtSHF5WldaQ0p4NmY4TFN0WHRNQVBKZXZ6S2Q0VnY5dUt1aF9pbFM2MmprZ0FWTFFWMU5XRTB3bEduWlVYTjlZbGxQdlBGbUZOZmUtLW9uX3M4a2lB?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalEzWmxpNlBVVGZXY00ySFhaRDNOUGJoZTB5T0V4T1NBUnBUUkZrZmZ2OVlfMVhqT05jQjVOMFlvczhwWEYtSHF5WldaQ0p4NmY4TFN0WHRNQVBKZXZ6S2Q0VnY5dUt1aF9pbFM2MmprZ0FWTFFWMU5XRTB3bEduWlVYTjlZbGxQdlBGbUZOZmUtLW9uX3M4a2lB?oc=5",
-  "created": "2026-12-10T19:50:31+00:00"
- },
- {
-  "id": "7e7d15a8eebe",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Evan Bouchard\nB) Kasperi Kapanen\nC) Mattias Ekholm\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: D) Connor McDavid mit 51! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-10T04:13:48+00:00"
  }
 ]
