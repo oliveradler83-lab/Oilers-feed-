@@ -1,5 +1,21 @@
 [
  {
+  "id": "6216a9e8668a",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🏒 Ryan Nugent-Hopkins steht in dieser Saison bei 16 Punkten aus 23 Spielen, mit 5 Toren und starken 11 Vorlagen. Die meisten Scorer-Punkte kommen bei RNH also von hinten raus. Wer macht da mit? 🔥\n\n#Oilers #LetsGoOilers #RNH",
+  "image": "img/fb6bcc196068.png",
+  "link": null,
+  "created": "2026-12-18T16:18:07+00:00"
+ },
+ {
+  "id": "980b6e6f910b",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Neuer Oilers-Trade und Stan Bowman verrät, was dahintersteckt! Laut Daily Hive erklärt er die Überlegungen hinter dem jüngsten Deal. Mehr Details gibt's im Artikel. Was haltet ihr davon? 👀\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMigAFBVV95cUxPWllZeGtUdi00QlRpTVJlRTFEeGtFWENkWVhWTnJRa2ZET2c0ajhiRXRiZ0FEbVQ3anlwSlZOWGN5bXR4bldIUDJ1ZFZKbDZ5cHlsdlZhSWxXdVRfRHVXRWQwYlQ3OFplOThHTnZMTENZMUJzOXBnOHhVMUw1cnFyOA?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWllZeGtUdi00QlRpTVJlRTFEeGtFWENkWVhWTnJRa2ZET2c0ajhiRXRiZ0FEbVQ3anlwSlZOWGN5bXR4bldIUDJ1ZFZKbDZ5cHlsdlZhSWxXdVRfRHVXRWQwYlQ3OFplOThHTnZMTENZMUJzOXBnOHhVMUw1cnFyOA?oc=5",
+  "created": "2026-12-18T16:18:12+00:00"
+ },
+ {
   "id": "0ba820844ae9",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\nOilers-Sieg! 🔥 Edmonton hat sich zuhause gegen die Dallas Stars mit 5:1 durchgesetzt. Was für ein Abend in Edmonton! Die Fans haben mächtig Stimmung gemacht und das Team hat es ihnen mit einem klaren Erfolg gedankt. 🏒💙 Weiter so, Jungs!\n\n#Oilers #LetsGoOilers #Stars",
@@ -470,21 +486,5 @@
   "image": "img/16536e777c2d.png",
   "link": null,
   "created": "2026-12-11T10:19:38+00:00"
- },
- {
-  "id": "9f300c3f3ace",
-  "type": "Tabelle",
-  "text": "📊 TABELLE\n\n🔥 Die Oilers rocken die Tabelle! 23 Siege, 7 Niederlagen und 4 OT-Niederlagen aus 34 Spielen, das sind 50 Punkte! 🏒 Platz 1 in der Pacific Division und Platz 1 in der Western Conference! Dazu kommt eine Serie von 6 Siegen in Folge. Einfach stark, Oilers-Familie! 🧡 #Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-11T10:19:41+00:00"
- },
- {
-  "id": "e0df2dfb8f6c",
-  "type": "News",
-  "text": "📰 NEWS\n\nOilers mit dem nächsten Sieg! 🙌 Edmonton gewinnt 3:1 gegen die Sabres. Den Spielverlauf gibt's im Quick Recap auf NHL.com. Let's go Oilers! 🔥\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMiekFVX3lxTE5zTTBBaW1iQWhLSWV5NFNlUnFFWXNzSWtEelAyM2YtN2Y0LVA0TFZyb2w1V3F5Ukt6Ql9KMC12RF83NmJFaEExWlZJTHpvb1NIT2ZvSHVRQkdDRHlYSDZISzl5c3VUcm1ZVlJuUUxfdDRWMHplai02a1VB?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zTTBBaW1iQWhLSWV5NFNlUnFFWXNzSWtEelAyM2YtN2Y0LVA0TFZyb2w1V3F5Ukt6Ql9KMC12RF83NmJFaEExWlZJTHpvb1NIT2ZvSHVRQkdDRHlYSDZISzl5c3VUcm1ZVlJuUUxfdDRWMHplai02a1VB?oc=5",
-  "created": "2026-12-11T10:19:46+00:00"
  }
 ]
