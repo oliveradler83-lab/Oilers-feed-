@@ -1,5 +1,54 @@
 [
  {
+  "id": "fc6f594cf315",
+  "type": "Spiel",
+  "text": "🏒 SPIELBERICHT\n\n🏒 Oilers gewinnen! Am 19.12. hat Edmonton zuhause die Utah Mammoth mit 3:2 besiegt! Die Entscheidung fiel nach Verlängerung bzw. Shootout, was für ein Krimi! 🔥 Was für ein Abend, Oilers-Fans, feiert mit uns! 💙🧡\n\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-20T01:02:01+00:00"
+ },
+ {
+  "id": "37c108b2cae9",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Tore bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Evan Bouchard\nC) Leon Draisaitl\nD) Mathieu Joseph\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: C) Leon Draisaitl mit 31! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-20T01:02:04+00:00"
+ },
+ {
+  "id": "f2fd9c5eadbc",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🔥 Mattias Ekholm hat in dieser Saison bisher 36 Spiele absolviert und dabei 17 Punkte gesammelt: 4 Tore und 13 Vorlagen. Die meisten davon kommen also über starke Zuspiele! 🏒 Wie zufrieden seid ihr mit Ekholms Saison? #Oilers #LetsGoOilers #Ekholm",
+  "image": "img/6b87cbb35a30.png",
+  "link": null,
+  "created": "2026-12-20T01:02:06+00:00"
+ },
+ {
+  "id": "6dab0020686d",
+  "type": "Tabelle",
+  "text": "📊 TABELLE\n\nTabellen-Update! 🏒 Die Oilers stehen nach 38 Spielen bei 56 Punkten (26 Siege, 8 Niederlagen, 4 OT-Niederlagen). Das bedeutet Platz 1 in der Pacific Division und Platz 1 in der Western Conference! 🔥 Dazu kommen zwei Siege in Folge. Let's go, Oilers!\n\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-20T01:02:09+00:00"
+ },
+ {
+  "id": "163e99e1582e",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers mit Sieg! 🙌 Nach Verlängerung setzt sich Edmonton 3:2 gegen die Mammoth durch. Was für ein Krimi in der Overtime! 🔥 Die Kurzzusammenfassung gibt's auf NHL.com, schaut unbedingt rein! #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUmNxUUZLcEtSVXNGRUt5SjRnMWFlRS1hSmh1M0ZfN1hfLWNsX3VSMnNlakU4MEw5Qm9vZDZzUzhZU3NabGQ5WW5rS0RXczRyZjFnbDM2WW12YUlKTG91aUZFNE55YXpkUU9xVGFhdXpVSmZCeGNaMENmYw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUmNxUUZLcEtSVXNGRUt5SjRnMWFlRS1hSmh1M0ZfN1hfLWNsX3VSMnNlakU4MEw5Qm9vZDZzUzhZU3NabGQ5WW5rS0RXczRyZjFnbDM2WW12YUlKTG91aUZFNE55YXpkUU9xVGFhdXpVSmZCeGNaMENmYw?oc=5",
+  "created": "2026-12-20T01:02:17+00:00"
+ },
+ {
+  "id": "e1e6f2ee61af",
+  "type": "News",
+  "text": "📰 NEWS\n\n🔥 Sieg für die Oilers! Edmonton hat die Mammoth mit 3:2 geschlagen. Besonders hervorzuheben ist Jarry mit einem starken Pass, der zu einem richtig sehenswerten Tor geführt hat! 🏒 Wie die Spieler benotet wurden, steht im Edmonton Journal. Let's go, Oilers! 💙🧡\n\n#Oilers #LetsGoOilers #EdmontonJournal\n\nQuelle: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVE9TaGZvbDVJUXBXMURpTmJSQ3RZOEpCU0NsVjU2eFhKOURleE5MaUVDWDdzY0ZwXzNhLUhId2FFMmhQUUVWWlBKU0lSV2hjN1RYSUJfcFpIMzQ1M256WDF2NkJZdzBPUEI0OFQ1MDlTbll2WGRnQzZJTWR6NE1qeWlQMWJQNk4wTHNSaUFLWF9nSy1jU0JOMlBaZ1RmeWN3eFJ0RFVUSHdhX2F6Z3hQMTB2UUFRZUo3VEJoMGtORktWWUd2UjFXag?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVE9TaGZvbDVJUXBXMURpTmJSQ3RZOEpCU0NsVjU2eFhKOURleE5MaUVDWDdzY0ZwXzNhLUhId2FFMmhQUUVWWlBKU0lSV2hjN1RYSUJfcFpIMzQ1M256WDF2NkJZdzBPUEI0OFQ1MDlTbll2WGRnQzZJTWR6NE1qeWlQMWJQNk4wTHNSaUFLWF9nSy1jU0JOMlBaZ1RmeWN3eFJ0RFVUSHdhX2F6Z3hQMTB2UUFRZUo3VEJoMGtORktWWUd2UjFXag?oc=5",
+  "created": "2026-12-20T01:02:17+00:00"
+ },
+ {
   "id": "70804a2c5731",
   "type": "Vorschau",
   "text": "🔜 SPIELVORSCHAU\n\nEs ist so weit! 🔥 Am 21.12.2026 um 01:00 Uhr (deutsche Zeit) steigt das Heimspiel gegen die Anaheim Ducks im Rogers Place! Stell den Wecker, mach dir einen Kaffee und zieh dein Oilers-Trikot an. Wir fiebern gemeinsam mit jeder Szene und pushen unsere Jungs bis zur Schlusssirene! Let's go Oilers! 🧡💙\n\n#Oilers #LetsGoOilers #RogersPlace",
@@ -436,54 +485,5 @@
   "image": null,
   "link": null,
   "created": "2026-12-13T08:39:32+00:00"
- },
- {
-  "id": "92b717e64d50",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Evan Bouchard\nB) Leon Draisaitl\nC) Connor McDavid\nD) Mattias Ekholm\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: C) Connor McDavid mit 53! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-13T08:39:32+00:00"
- },
- {
-  "id": "73328dad633a",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒🔥 Fun Fact: Leon Draisaitl hat in dieser Saison in 35 Spielen 29 Tore und 30 Vorlagen gesammelt. Das macht 59 Punkte, also fast zwei Scorerpunkte pro Spiel! Zwei Punkte pro Spiel wären der Wahnsinn. 🙌\n\n#Oilers #LetsGoOilers #Draisaitl",
-  "image": "img/16536e777c2d.png",
-  "link": null,
-  "created": "2026-12-13T08:39:34+00:00"
- },
- {
-  "id": "abe788888e5a",
-  "type": "Tabelle",
-  "text": "📊 TABELLE\n\nDie Oilers rocken die Liga! 🔥 Nach 35 Spielen stehen 24 Siege, 7 Niederlagen und 4 OT-Niederlagen zu Buche, macht 52 Punkte! 🏒 Platz 1 in der Pacific Division und Platz 1 in der Western Conference, dazu eine Serie von 7 Siegen in Folge. Let's go Oilers! 🧡 #Oilers #LetsGoOilers #WesternConference",
-  "image": null,
-  "link": null,
-  "created": "2026-12-13T08:39:37+00:00"
- },
- {
-  "id": "6841f0d98e59",
-  "type": "News",
-  "text": "📰 NEWS\n\nOvertime-Sieg für die Oilers! 🔥 Ottawa hat richtig dagegengehalten und sich einen Schlagabtausch auf Augenhöhe geliefert, aber in der Verlängerung ging's an unsere Jungs. Powerhouse eben! 💪 Stark gemacht, Oilers! 🏒\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEtNWFFBbjZaVk1GRjRFRFYxZ1F6Q0FSbHNVamFELTNiRGdxUlhUcTVxZllvM19zUDZweExuVDJvUlAzQ2otbW1nZUt2TkFuendOYXJhNEpLNHM3Nkttcl95elZJT1dtTno4TUNfelFoR3g4YW5HT0d3QWxrRHBERjFGMm96eGs?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEtNWFFBbjZaVk1GRjRFRFYxZ1F6Q0FSbHNVamFELTNiRGdxUlhUcTVxZllvM19zUDZweExuVDJvUlAzQ2otbW1nZUt2TkFuendOYXJhNEpLNHM3Nkttcl95elZJT1dtTno4TUNfelFoR3g4YW5HT0d3QWxrRHBERjFGMm96eGs?oc=5",
-  "created": "2026-12-13T08:39:43+00:00"
- },
- {
-  "id": "e493cf2f5dae",
-  "type": "News",
-  "text": "📰 NEWS\n\nOilers mit einem knappen Sieg! 🙌 Edmonton setzt sich mit 1:0 nach Overtime gegen die Ottawa Senators durch. Ein enges Spiel bis in die Verlängerung, die Nerven lagen blank! Mehr Details gibt's im Recap auf NHL.com. 🏒\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMifEFVX3lxTE43aXpDSmdHbjBXblRTbno2MDFfQTB2cGJ1SVI4QnFzRDVRZ1Z4ZnJ1ZVpSMDR1ZVZ0cmNfU05ldlNvVHhaX1o0X0dCWDZDLWJPSml2VXNKZFl0MmxWT1BQWHRtSlJueGNKMmktVnFEZkYxUGZXRkJTaGpoWXE?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43aXpDSmdHbjBXblRTbno2MDFfQTB2cGJ1SVI4QnFzRDVRZ1Z4ZnJ1ZVpSMDR1ZVZ0cmNfU05ldlNvVHhaX1o0X0dCWDZDLWJPSml2VXNKZFl0MmxWT1BQWHRtSlJueGNKMmktVnFEZkYxUGZXRkJTaGpoWXE?oc=5",
-  "created": "2026-12-13T08:39:43+00:00"
- },
- {
-  "id": "63b6c6fc28a3",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🔥 Leon Draisaitl ist wieder on fire! In 34 Spielen hat er 29 Tore erzielt und 30 Vorlagen gegeben. Das macht stolze 59 Punkte in dieser Saison. Jeder Punkt zählt, und Leon liefert, Spiel für Spiel! 🏒💙\n\n#Oilers #LetsGoOilers #Draisaitl",
-  "image": "img/16536e777c2d.png",
-  "link": null,
-  "created": "2026-12-12T19:50:44+00:00"
  }
 ]
