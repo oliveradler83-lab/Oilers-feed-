@@ -1,5 +1,21 @@
 [
  {
+  "id": "f45be891668c",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Vasily Podkolzin hat in dieser Saison bereits 39 Spiele absolviert und dabei 17 Tore und 12 Vorlagen aufgelegt. Das macht stolze 29 Punkte! 🏒 Weiter so, Vasily! 💙🧡 #Oilers #LetsGoOilers #Podkolzin",
+  "image": "img/5c57d34b21cf.png",
+  "link": null,
+  "created": "2026-12-21T19:04:02+00:00"
+ },
+ {
+  "id": "d7033c18ba62",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers-Fans aufgepasst! 🛢️ Laut dem Edmonton Journal soll die „Mike Babcock Experience“ die Oilers zu einer echten NHL-Macht umbauen. Klingt nach großen Plänen, wir sind gespannt! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm54VUtscjYwTXA0akZ2TFZMLTJySnJ2dnZOa09OV3NkbDVLVGpFSjU1YkZhR1BUcnlxbXZ2NDJuZjJaY0syald1LWpQWGJxblhTbUZlOEVMcWhFemxuSUhNdTRLUXFCU0E5MzcyN1RyUlZxUUpLTEVmMVVEbzBpY3dJS2hvYWhLSHlCNlNrNmptaTM3TEEtakxxVGdoMjh1?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYm54VUtscjYwTXA0akZ2TFZMLTJySnJ2dnZOa09OV3NkbDVLVGpFSjU1YkZhR1BUcnlxbXZ2NDJuZjJaY0syald1LWpQWGJxblhTbUZlOEVMcWhFemxuSUhNdTRLUXFCU0E5MzcyN1RyUlZxUUpLTEVmMVVEbzBpY3dJS2hvYWhLSHlCNlNrNmptaTM3TEEtakxxVGdoMjh1?oc=5",
+  "created": "2026-12-21T19:04:08+00:00"
+ },
+ {
   "id": "5872fbb2badb",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\nOilers gewinnen! 🔥 Zuhause in Edmonton haben wir die Anaheim Ducks mit 3:2 geschlagen. Was für ein Spiel am 20.12.2026! Stolz auf unsere Jungs, das war echter Einsatz bis zur letzten Sekunde. 🧡💙 #Oilers #LetsGoOilers #NHL",
@@ -468,21 +484,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjE0VVdYMGVBSWFuZnpid0pJaWd0cWlvRmVyZVNlVTMxUnNGSEVzVGk5anluRFNnRDZCektVSVBaN0lUQjdKcEF5U3A5QVNhT0VLaDllWU5QenQ2Q3hMenlzbm9wNGNPQ2RNQkJ5VUVnUHFxX1RtSHljUXNOcTdmRU5BS1h4OTNQMU1rMWRKY1kzdGdXWXc?oc=5",
   "created": "2026-12-16T06:36:39+00:00"
- },
- {
-  "id": "c10755f1cee3",
-  "type": "News",
-  "text": "📰 NEWS\n\nAchtung, Oilers-Fans! 👀 Laut Edmonton Journal spekuliert man in Toronto, dass einer unserer Verteidiger zu den Maple Leafs wechseln könnte. Offiziell ist davon noch nichts bestätigt. Mal abwarten, was dran ist! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFdwWXRKaHBJY2NIbnphamI2SFBuNmkzanRBdlA0bzhfcHhJQjVkOHFvNnF1X0d4SHJNcWZNQXBOSnNtb00wU2pXYnl1T2hqVXZOcjI1TlNkRk1icHFnbGNhekVnSFRWYjRYNFZoY2ZYOW55M2h4d3BlZzdVSWpqeXRrSjJ2bkR0bkVkSlhTNmU2QzZjM0pCYXZwd2Y2YnlSbXVCRkY1ZnlFS1NjbVJhZHZnbU9qLWs0OGVsVUpEOFkxNi1QWm5R?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVFdwWXRKaHBJY2NIbnphamI2SFBuNmkzanRBdlA0bzhfcHhJQjVkOHFvNnF1X0d4SHJNcWZNQXBOSnNtb00wU2pXYnl1T2hqVXZOcjI1TlNkRk1icHFnbGNhekVnSFRWYjRYNFZoY2ZYOW55M2h4d3BlZzdVSWpqeXRrSjJ2bkR0bkVkSlhTNmU2QzZjM0pCYXZwd2Y2YnlSbXVCRkY1ZnlFS1NjbVJhZHZnbU9qLWs0OGVsVUpEOFkxNi1QWm5R?oc=5",
-  "created": "2026-12-16T06:36:39+00:00"
- },
- {
-  "id": "7fb6aaacd0fd",
-  "type": "Spiel",
-  "text": "🏒 SPIELBERICHT\n\nSchade, Oilers-Fans! 🏒 Am 14.12. hat's auswärts gegen die Montréal Canadiens leider nicht gereicht: Endstand 1:4 aus Oilers-Sicht. Kopf hoch, die nächste Chance kommt bestimmt! Let's go Oilers! 💙🧡 #Oilers #LetsGoOilers #Canadiens",
-  "image": null,
-  "link": null,
-  "created": "2026-12-15T12:44:14+00:00"
  }
 ]
