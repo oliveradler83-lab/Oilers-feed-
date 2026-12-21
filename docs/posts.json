@@ -1,5 +1,45 @@
 [
  {
+  "id": "5872fbb2badb",
+  "type": "Spiel",
+  "text": "🏒 SPIELBERICHT\n\nOilers gewinnen! 🔥 Zuhause in Edmonton haben wir die Anaheim Ducks mit 3:2 geschlagen. Was für ein Spiel am 20.12.2026! Stolz auf unsere Jungs, das war echter Einsatz bis zur letzten Sekunde. 🧡💙 #Oilers #LetsGoOilers #NHL",
+  "image": null,
+  "link": null,
+  "created": "2026-12-21T09:00:47+00:00"
+ },
+ {
+  "id": "bf069040b9b1",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact der Saison: Mathieu Joseph steht nach 39 Spielen bei 16 Punkten, mit 7 Toren und 9 Vorlagen! 🏒 Er hat also mehr Tore vorbereitet als selbst erzielt. Assist-König! 🔥 #Oilers #LetsGoOilers #Hockey",
+  "image": "img/cd595bc1808a.png",
+  "link": null,
+  "created": "2026-12-21T09:00:55+00:00"
+ },
+ {
+  "id": "0b0d13804e9f",
+  "type": "Tabelle",
+  "text": "📊 TABELLE\n\n🏒🔥 Die Oilers sind an der Spitze! Nach 39 Spielen stehen 27 Siege, 8 Niederlagen und 4 OT-Niederlagen zu Buche, das sind 58 Punkte. Platz 1 in der Pacific Division und Platz 1 in der Western Conference! Dazu kommt eine Serie von 3 Siegen in Folge. Weiter so, Oilers! 🙌\n\n#Oilers #LetsGoOilers #Tabelle",
+  "image": null,
+  "link": null,
+  "created": "2026-12-21T09:00:57+00:00"
+ },
+ {
+  "id": "01cba87d89df",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers mit 3:2 gegen die Ducks! 🏒 Das NHL.com-Recap fasst das Spiel kurz zusammen, also schnell reinschauen. Let's go, Oilers! 🔥 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMieEFVX3lxTFBVRkxHdHphaDJFRUtyalhWUFJzaTk4WlBXOUtIeDVHUzhmU3BRai1XT3hyVFdRcFl6UEI4WUZ1Mk9SNndQUldKUFk2Rm9lMHUxQkVmdTlUbzBlcGI3bEl1elhGMkRVTHEwVHNWX1lSZTc0RVhDN2pSdQ?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVRkxHdHphaDJFRUtyalhWUFJzaTk4WlBXOUtIeDVHUzhmU3BRai1XT3hyVFdRcFl6UEI4WUZ1Mk9SNndQUldKUFk2Rm9lMHUxQkVmdTlUbzBlcGI3bEl1elhGMkRVTHEwVHNWX1lSZTc0RVhDN2pSdQ?oc=5",
+  "created": "2026-12-21T09:01:07+00:00"
+ },
+ {
+  "id": "3a55d824738a",
+  "type": "News",
+  "text": "📰 NEWS\n\nAutsch, das tat weh! 😤 Devon „The Grinch“ Levi hat den Oilers zwei Punkte geklaut. Laut Edmonton Journal haben unsere Jungs ziemlich schlampig gespielt. Kopf hoch, Oilers, das können wir besser! 💪 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHNOQmxJVWhHdEVwRzI1bFlXVnVDWGNfMkxiV05leGxBeVpQZHV3c1lWVnVtdHNoeC1IWEJ4bnpXZlg3emhpRmxYMjJUbkRLeGtIbExYMkFKOFgzM1lpMFJSTERWa1Nlb2Npc05vZEdLZjJ6N2UtZ1dsT0t3ZVczTGpn?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHNOQmxJVWhHdEVwRzI1bFlXVnVDWGNfMkxiV05leGxBeVpQZHV3c1lWVnVtdHNoeC1IWEJ4bnpXZlg3emhpRmxYMjJUbkRLeGtIbExYMkFKOFgzM1lpMFJSTERWa1Nlb2Npc05vZEdLZjJ6N2UtZ1dsT0t3ZVczTGpn?oc=5",
+  "created": "2026-12-21T09:01:07+00:00"
+ },
+ {
   "id": "f9f61878d91e",
   "type": "Vorschau",
   "text": "🔜 SPIELVORSCHAU\n\nEs ist so weit! 🔥 Am 28.12. geht's um 00:00 Uhr (deutscher Zeit) auswärts gegen die Columbus Blue Jackets in der Nationwide Arena. Mitternacht wird zur Pflicht: Decke holen, Snacks bereitlegen und ab auf die Couch! Wer ist dabei? Schreibt in den Chat, wer die Nachtschicht mitfiebert! 🏒 Let's go, Oilers! #Oilers #LetsGoOilers #Mitfiebern",
@@ -444,46 +484,5 @@
   "image": null,
   "link": null,
   "created": "2026-12-15T12:44:14+00:00"
- },
- {
-  "id": "7d242281b4c0",
-  "type": "Vorschau",
-  "text": "🔜 SPIELVORSCHAU\n\nLeute, aufgepasst! 🔥 Am 18.12. geht's um 02:00 Uhr (deutscher Zeit) im Rogers Place gegen die Dallas Stars los! Heimspiel, volle Hütte und wir sind mittendrin. Stellt den Wecker, holt euch Snacks und fiebert mit! Wer ist dabei? 🧡💙 🏒\n\n#Oilers #LetsGoOilers #Heimspiel",
-  "image": null,
-  "link": null,
-  "created": "2026-12-15T12:44:15+00:00"
- },
- {
-  "id": "b4b1abf3ebf0",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Ryan Nugent-Hopkins\nB) Leon Draisaitl\nC) Mattias Ekholm\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: D) Connor McDavid mit 53! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-15T12:44:16+00:00"
- },
- {
-  "id": "00c8d3efcfe6",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🔥 Kasperi Kapanen steht in dieser Saison bei 36 Spielen mit 7 Toren und 10 Vorlagen. Das macht starke 17 Punkte! Wer hätte gedacht, dass er so viel zum Scoring beiträgt? 🏒\n\n#Oilers #LetsGoOilers #Kapanen",
-  "image": "img/19c80e79b691.png",
-  "link": null,
-  "created": "2026-12-15T12:44:17+00:00"
- },
- {
-  "id": "c25537edd1a9",
-  "type": "Tabelle",
-  "text": "📊 TABELLE\n\nTabellen-Update aus Edmonton! 🏒 Die Oilers stehen nach 36 Spielen bei 24 Siegen, 8 Niederlagen und 4 OT-Niederlagen, das sind 52 Punkte! 🔥 Platz 1 in der Pacific Division und Platz 1 in der Western Conference, das ist richtig stark! Die aktuelle Serie: 1 Niederlage. Weiter so, Oilers! 💙🧡 #Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-15T12:44:20+00:00"
- },
- {
-  "id": "1c7ef3d9294d",
-  "type": "News",
-  "text": "📰 NEWS\n\nDiesmal hat's leider nicht gereicht 😤 Die Canadiens gewinnen 4:1 gegen unsere Oilers. Kopf hoch, der nächste Sieg kommt bestimmt! Die schnelle Zusammenfassung gibt's auf NHL.com 🏒\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMifkFVX3lxTFBzSEtVWmRlSllmQXdNMW9uZmNWRmxJNkZ5bExxTDhtSkZSUGZmbkZYU0lHTXM5MS0xTG5Rd09kaF95MVMxcmlWdldHY25uX0xYVFhKRVRlaFMtRkV3OU5iSkQ4RHI3eW5iYVczMy14czMtU0ZzZWd6NTlUTTVMUQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzSEtVWmRlSllmQXdNMW9uZmNWRmxJNkZ5bExxTDhtSkZSUGZmbkZYU0lHTXM5MS0xTG5Rd09kaF95MVMxcmlWdldHY25uX0xYVFhKRVRlaFMtRkV3OU5iSkQ4RHI3eW5iYVczMy14czMtU0ZzZWd6NTlUTTVMUQ?oc=5",
-  "created": "2026-12-15T12:44:26+00:00"
  }
 ]
