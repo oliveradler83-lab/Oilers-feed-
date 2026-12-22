@@ -1,5 +1,38 @@
 [
  {
+  "id": "8248b14abdc8",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Mattias Ekholm\nC) Evan Bouchard\nD) Leon Draisaitl\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: A) Connor McDavid mit 82! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-22T01:30:16+00:00"
+ },
+ {
+  "id": "e87c0d1b673e",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Connor McDavid hat in dieser Saison erst 39 Spiele gebraucht, um 82 Punkte zu sammeln! Dazu kommen 26 Tore und 56 Vorlagen. Das sind über zwei Punkte pro Spiel. Einfach unfassbar! 🔥\n\n#Oilers #LetsGoOilers #McDavid",
+  "image": "img/a0ea9f702ee5.png",
+  "link": null,
+  "created": "2026-12-22T01:30:18+00:00"
+ },
+ {
+  "id": "d0699aad3b9e",
+  "type": "News",
+  "text": "📰 NEWS\n\nGute Nachrichten aus Edmonton! 🙌 Janmark ist von der Langzeitverletztenliste zurück und wieder im Kader. Tomkins wird dafür an die Condors verliehen. 🏒 Mal sehen, wie sich das Lineup jetzt entwickelt! #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOV8tWjV0a3B1WXJPRWRYMTFqSi1IeUl3Q0FXSXpYTVFRZlJjbURXbHZlNXJYbVlEUGdxYWRmc2xoLURlVlNEaVVTeVlTRDNnWmhIQkVWRXd6b1dHem96ZmlkNk9FV0pUMDlQNGYtMjJlZDVLRzR2WGdZQU50Q2NrVS14MERxTGszMm8zaW5WNGJPZ0QwOWFwOXVRUmdLc0RWQ3JycFREd1g?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOV8tWjV0a3B1WXJPRWRYMTFqSi1IeUl3Q0FXSXpYTVFRZlJjbURXbHZlNXJYbVlEUGdxYWRmc2xoLURlVlNEaVVTeVlTRDNnWmhIQkVWRXd6b1dHem96ZmlkNk9FV0pUMDlQNGYtMjJlZDVLRzR2WGdZQU50Q2NrVS14MERxTGszMm8zaW5WNGJPZ0QwOWFwOXVRUmdLc0RWQ3JycFREd1g?oc=5",
+  "created": "2026-12-22T01:30:26+00:00"
+ },
+ {
+  "id": "e4e7d091ed7e",
+  "type": "News",
+  "text": "📰 NEWS\n\n🚨 Trade-Gerücht bei den Oilers! Ein NHL-Insider bringt Edmonton mit einem möglichen Deal für Erik Karlsson in Verbindung. Laut Daily Hive ist das gerade das heiße Thema. 🏒 Was meint ihr: Wäre Karlsson ein Gewinn für unsere Oilers? #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS011NDc4Y0E3ZUU4LVhzM0RheEVuZmxXMmJOY0d3eUxxUkRDOFhjdWU5MUV4U0c4R3BJcG4tNkxHLUtHR2RRaTduUzMxYjNPZkEzRW91NHg4bUR4blpuTUh5R0hpeWJPamZTRWpOT0s5TzdFYU5ZX2x1V1hzMGZma0hBNXZiNFc2WGxr?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS011NDc4Y0E3ZUU4LVhzM0RheEVuZmxXMmJOY0d3eUxxUkRDOFhjdWU5MUV4U0c4R3BJcG4tNkxHLUtHR2RRaTduUzMxYjNPZkEzRW91NHg4bUR4blpuTUh5R0hpeWJPamZTRWpOT0s5TzdFYU5ZX2x1V1hzMGZma0hBNXZiNFc2WGxr?oc=5",
+  "created": "2026-12-22T01:30:26+00:00"
+ },
+ {
   "id": "f45be891668c",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Vasily Podkolzin hat in dieser Saison bereits 39 Spiele absolviert und dabei 17 Tore und 12 Vorlagen aufgelegt. Das macht stolze 29 Punkte! 🏒 Weiter so, Vasily! 💙🧡 #Oilers #LetsGoOilers #Podkolzin",
@@ -451,38 +484,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlMzRWZDU3RTOVJacFo4VWRSMTVPdHFyWnUwd2ZtbVBFVWkzTXc0Nk9KNjJQQXl2TmtVaWpTbXdaOVNKRzcxa0pQYlRWb1g2SzdzQmlQY1FLVlFWRHM4TS1HTjgtVEtOMmViY0lJVFVNX0dSRHJ2bGF2VGRsczI3RkJ2VkxGUnp0RkE?oc=5",
   "created": "2026-12-16T18:00:13+00:00"
- },
- {
-  "id": "985863e25b06",
-  "type": "News",
-  "text": "📰 NEWS\n\n🛢️ Großartige Nachricht für alle Oilers-Fans in Ost-Alberta! Eine Stadt dort wird die offizielle **Oil Country Community** der Edmonton Oilers. Schaut euch die Meldung von CTV News an, dort gibt's die Details. 🏒🔥\n\n#Oilers #LetsGoOilers #OilCountry\n\nQuelle: https://news.google.com/rss/articles/CBMitwFBVV95cUxQS2RxN0ZYRXBKNk43QVVUYmphUG5Xd29nWGtvd1pwUlk1YjVNM0kyY2lnY1llZ1JleWR2NjIwRlhER0JLbWZ3SXB6czJFd0lMX21GV3Q5amlfRTNJSmhSX1lnTWFUNTFKeWk1aVI1dVhiWndPVHU1Z1E2NFpqT0dFZ3lDVGtYUHI2M1NUcnRNLUxQUzJJY0pLdlZUZ3B5V21jRGQwY25ISkhmclFEcE9Lc1BPZ2dpZTQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS2RxN0ZYRXBKNk43QVVUYmphUG5Xd29nWGtvd1pwUlk1YjVNM0kyY2lnY1llZ1JleWR2NjIwRlhER0JLbWZ3SXB6czJFd0lMX21GV3Q5amlfRTNJSmhSX1lnTWFUNTFKeWk1aVI1dVhiWndPVHU1Z1E2NFpqT0dFZ3lDVGtYUHI2M1NUcnRNLUxQUzJJY0pLdlZUZ3B5V21jRGQwY25ISkhmclFEcE9Lc1BPZ2dpZTQ?oc=5",
-  "created": "2026-12-16T18:00:13+00:00"
- },
- {
-  "id": "935c7b5302e8",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Kasperi Kapanen\nC) Vasily Podkolzin\nD) Evan Bouchard\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: A) Connor McDavid mit 75! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-16T06:36:30+00:00"
- },
- {
-  "id": "99b0514c01c8",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nKasperi Kapanen mit 36 Spielen, 7 Toren und 10 Vorlagen – das sind schon 17 Punkte für unsere Oilers! 🔥 Wer hätte gedacht, dass er so stark mitspielt? Weiter so, Kasperi! 🏒\n\n#Oilers #LetsGoOilers #Kapanen",
-  "image": "img/19c80e79b691.png",
-  "link": null,
-  "created": "2026-12-16T06:36:31+00:00"
- },
- {
-  "id": "689f3917cc9a",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Gute Nachricht für alle Oilers-Fans: Matt Savoie ist zurück! Die Oilers holen ihn aus Bakersfield wieder ins NHL-Team. Mal schauen, was er im Edmonton-Trikot zeigt. Let's go! 🔥\n\n#Oilers #LetsGoOilers #MattSavoie\n\nQuelle: https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjE0VVdYMGVBSWFuZnpid0pJaWd0cWlvRmVyZVNlVTMxUnNGSEVzVGk5anluRFNnRDZCektVSVBaN0lUQjdKcEF5U3A5QVNhT0VLaDllWU5QenQ2Q3hMenlzbm9wNGNPQ2RNQkJ5VUVnUHFxX1RtSHljUXNOcTdmRU5BS1h4OTNQMU1rMWRKY1kzdGdXWXc?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjE0VVdYMGVBSWFuZnpid0pJaWd0cWlvRmVyZVNlVTMxUnNGSEVzVGk5anluRFNnRDZCektVSVBaN0lUQjdKcEF5U3A5QVNhT0VLaDllWU5QenQ2Q3hMenlzbm9wNGNPQ2RNQkJ5VUVnUHFxX1RtSHljUXNOcTdmRU5BS1h4OTNQMU1rMWRKY1kzdGdXWXc?oc=5",
-  "created": "2026-12-16T06:36:39+00:00"
  }
 ]
