@@ -1,5 +1,21 @@
 [
  {
+  "id": "95838f4c8238",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans: Leon Draisaitl hat in dieser Saison erst 39 Spiele absolviert und dabei schon 68 Punkte gesammelt, davon 32 Tore und 36 Vorlagen! 🔥 Was für eine Quote, Leon, weiter so! 🏒 #Oilers #LetsGoOilers #Draisaitl",
+  "image": "img/16536e777c2d.png",
+  "link": null,
+  "created": "2026-12-22T16:51:49+00:00"
+ },
+ {
+  "id": "c05407228db0",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Neuer Artikel von der New York Times: Was läuft bei den Edmonton Oilers gerade richtig gut, und welche Baustellen sind noch ungelöst? Lohnt sich auf jeden Fall! Was siehst du als größte Stärke, und wo hakt es für dich noch? 👇 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2hqYVNRVURfUEwtZDY5aDJvQ0FDZ0VWX1dSM2Q5QTdYRnZtT1M5UEVQa2hnOTJjZFRyakJMZ0tWU0gwSHB2VDlyNHhkemNkXzhFRGtDcVFxVEZkUllSVFI5aW8tUlhtUEpYTnRvSHFyRzY1SnZzSzljWTVRQVNIUEZuTmJLVFhUa2hRZVJBWDhrWFRqSFBqWE5XcG5QRTg?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2hqYVNRVURfUEwtZDY5aDJvQ0FDZ0VWX1dSM2Q5QTdYRnZtT1M5UEVQa2hnOTJjZFRyakJMZ0tWU0gwSHB2VDlyNHhkemNkXzhFRGtDcVFxVEZkUllSVFI5aW8tUlhtUEpYTnRvSHFyRzY1SnZzSzljWTVRQVNIUEZuTmJLVFhUa2hRZVJBWDhrWFRqSFBqWE5XcG5QRTg?oc=5",
+  "created": "2026-12-22T16:51:55+00:00"
+ },
+ {
   "id": "abe1b83d8a1e",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact der Woche: Evan Bouchard hat in dieser Saison 42 Vorlagen gesammelt, aber \"nur\" 14 Tore erzielt. Das heißt: Für jedes seiner Tore hat er drei Vorlagen gegeben! 🤯 Insgesamt steht er bei 56 Punkten in 39 Spielen. Der Mann ist der Spielmacher, den wir lieben! 🔥\n\n#Oilers #LetsGoOilers #Bouchard",
@@ -468,21 +484,5 @@
   "image": null,
   "link": null,
   "created": "2026-12-17T00:11:34+00:00"
- },
- {
-  "id": "1ceafa39afe8",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🔥 Kasperi Kapanen hat diese Saison in 36 Spielen schon 17 Punkte gesammelt: 7 Tore und 10 Vorlagen. Das ist echt stark, wer hätte gedacht, dass er so zum Scoring beiträgt? 🏒 Weiter so, Kasperi!\n\n#Oilers #LetsGoOilers #Kapanen",
-  "image": "img/19c80e79b691.png",
-  "link": null,
-  "created": "2026-12-17T00:11:36+00:00"
- },
- {
-  "id": "25d906007dc5",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Neu auf NHL.com: Ein RAW-Beitrag mit Savoie, veröffentlicht am 16.12.26. Mehr Details gibt's direkt im Beitrag. Schaut rein und sagt uns, was ihr davon haltet! 🔥\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMie0FVX3lxTE05SDBYT2pKREZYY3l5ZXo5SjJweTlFM0ZKdWJkYnpnLXpHRWg4V1UzNFJ4ZXBZd1FsUlljcGhmdjVEZEZnVkRHbXZ1V0ZFRWRRSkF3Nll2Q2ZoVERRdksyN1NKVVdKQlhsZzI4WExqRWJWN0psc1VkM0JPVQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05SDBYT2pKREZYY3l5ZXo5SjJweTlFM0ZKdWJkYnpnLXpHRWg4V1UzNFJ4ZXBZd1FsUlljcGhmdjVEZEZnVkRHbXZ1V0ZFRWRRSkF3Nll2Q2ZoVERRdksyN1NKVVdKQlhsZzI4WExqRWJWN0psc1VkM0JPVQ?oc=5",
-  "created": "2026-12-17T00:11:45+00:00"
  }
 ]
