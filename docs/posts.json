@@ -1,5 +1,29 @@
 [
  {
+  "id": "1a4c6e14451b",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Evan Bouchard hat in dieser Saison 39 Spiele absolviert und dabei 14 Tore und 42 Vorlagen gesammelt. Das sind genau drei Vorlagen für jedes Tor! 🔥 Seine 56 Punkte zeigen, wie wertvoll er für unser Powerplay und unser Offensivspiel ist. 🙌\n\n#Oilers #LetsGoOilers #Bouchard",
+  "image": "img/ccb4cb73162c.png",
+  "link": null,
+  "created": "2026-12-23T17:24:57+00:00"
+ },
+ {
+  "id": "5caac4e88f58",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Neue Oilers-News sind da! Bei theScore gibt's aktuelle Team-Infos rund um die Edmonton Oilers. Schaut rein und bleibt auf dem Laufenden, was gerade bei unseren Jungs los ist! 🔥\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QZDZaa1hTOERRbVZja2V1THFKRnRhbXF1dGE0dGFpNmplOENURW1OamtseDZ3QU8xY2hnNGswMFNLVWZvbWJwVTNVVVJiZw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QZDZaa1hTOERRbVZja2V1THFKRnRhbXF1dGE0dGFpNmplOENURW1OamtseDZ3QU8xY2hnNGswMFNLVWZvbWJwVTNVVVJiZw?oc=5",
+  "created": "2026-12-23T17:25:03+00:00"
+ },
+ {
+  "id": "e246b9397feb",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Neue Gerüchte rund um die Oilers! Laut einem NHL-Insider gibt es Einblicke, welche Prioritäten Edmonton bei möglichen Trades hat. Details gibt's bei Daily Hive. Was denkt ihr, wo muss unser Team nachlegen? 👀\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMijAFBVV95cUxObUtDMktpNTZQeFpNTDNtZDVXbS1HMFMwRWxzWkt3QVNld2h6LWQ1WEswazhaVGQ4WVdlTmdOQ0o0cExuYWVmWkpSUTNGVEFhRzEzZXpITVk1RUJMTVBwTkxiU3FsTmxWZXVsUkpZb2pBNFRzYk94alFYWktYa084RUZkSjhDMU1qb1lTaA?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUtDMktpNTZQeFpNTDNtZDVXbS1HMFMwRWxzWkt3QVNld2h6LWQ1WEswazhaVGQ4WVdlTmdOQ0o0cExuYWVmWkpSUTNGVEFhRzEzZXpITVk1RUJMTVBwTkxiU3FsTmxWZXVsUkpZb2pBNFRzYk94alFYWktYa084RUZkSjhDMU1qb1lTaA?oc=5",
+  "created": "2026-12-23T17:25:03+00:00"
+ },
+ {
   "id": "0f193cf176b1",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🏒 Mathieu Joseph kommt in dieser Saison auf 39 Spiele, 7 Tore und 9 Vorlagen. Das sind zusammen 16 Punkte! Bemerkenswert: Er hat mehr Vorlagen gegeben als selbst Tore geschossen. Echter Teamplayer! 💙 #Oilers #LetsGoOilers",
@@ -460,29 +484,5 @@
   "image": "img/cd595bc1808a.png",
   "link": null,
   "created": "2026-12-18T02:24:14+00:00"
- },
- {
-  "id": "a992a1c84318",
-  "type": "News",
-  "text": "📰 NEWS\n\nFrische Trade-Gerüchte bei den Oilers 👀 Laut einem NHL-Insider gibt es großes Interesse an einem Verteidiger, der gerade schwächelt. Wenn der Preis stimmt, könnte sich da etwas bewegen. Wir behalten das im Auge! 🏒\n\n#Oilers #LetsGoOilers #NHLTrade\n\nQuelle: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeHVpOGJuRHltUlVlelNOZElPeElpYk5WbmJpWXl5cnJ1cnVJS1JlS0xCV2xQSVIwMEFaWkl2Yk43UzhtSjF5d3c0aVdsTGMyeHBNOWNBa0NPdUZsVmdnVnB1MGN3NlhCX1h3eHpLSUVlSmtNdk9ZcTRNbnEydDVVRmtRdUpiZVBHM21wZnQ0a1E5MHpmUDc1R19sQnQ0NVVPQzhSN1kyeWZkWk5weUp2anVTYU5kMW1OVG03b1VMSFd4QQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeHVpOGJuRHltUlVlelNOZElPeElpYk5WbmJpWXl5cnJ1cnVJS1JlS0xCV2xQSVIwMEFaWkl2Yk43UzhtSjF5d3c0aVdsTGMyeHBNOWNBa0NPdUZsVmdnVnB1MGN3NlhCX1h3eHpLSUVlSmtNdk9ZcTRNbnEydDVVRmtRdUpiZVBHM21wZnQ0a1E5MHpmUDc1R19sQnQ0NVVPQzhSN1kyeWZkWk5weUp2anVTYU5kMW1OVG03b1VMSFd4QQ?oc=5",
-  "created": "2026-12-18T02:24:22+00:00"
- },
- {
-  "id": "a93e91846aa8",
-  "type": "News",
-  "text": "📰 NEWS\n\nNeuer Zugang bei den Oilers! 🙌 Oilers Nation stellt Justin Brazeau vor, und wer wissen will, wer der Neue ist, sollte unbedingt reinschauen. Willkommen an Bord, Justin! 🏒 #Oilers #LetsGoOilers #Brazeau\n\nQuelle: https://news.google.com/rss/articles/CBMidkFVX3lxTE5zcUhXbEZibzdBQTFYdzlyVEp0akRWU2VTdnZIdFdtN2xaaGlNZmJKbmpRRG9wdzBFSEt2dExPY2IwVkNNQ0xzOEpScWFUV1pfbV9LT2N4MUw5REttQ2loNl91QnJnXzVUS0pnLTRqV1htN1J0dkE?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zcUhXbEZibzdBQTFYdzlyVEp0akRWU2VTdnZIdFdtN2xaaGlNZmJKbmpRRG9wdzBFSEt2dExPY2IwVkNNQ0xzOEpScWFUV1pfbV9LT2N4MUw5REttQ2loNl91QnJnXzVUS0pnLTRqV1htN1J0dkE?oc=5",
-  "created": "2026-12-18T02:24:22+00:00"
- },
- {
-  "id": "72f33271ae06",
-  "type": "News",
-  "text": "📰 NEWS\n\nDie voraussichtliche Aufstellung für Oilers gegen Stars ist da! 🏒 Wer laut NHL.com aufs Eis gehen könnte, seht ihr auf der Seite. Ob das am Ende so kommt, wird sich zeigen. Wir sind gespannt! 🔥 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMifkFVX3lxTE1kS0w3QVlvSkthaW54LWVaQ0tMb0dJUGNhNkVnNEpFaFBINkRocFZpM1JGemhtOUY0MDVWc1UxZVBnX1NGeElwYVVsSHVRUVlLT05iUGk5bDRHQXBlQTdxaGxlOU9VS2RMRGpiV2Nfc1JHZnhlZG9tRFY1cGxkZw?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kS0w3QVlvSkthaW54LWVaQ0tMb0dJUGNhNkVnNEpFaFBINkRocFZpM1JGemhtOUY0MDVWc1UxZVBnX1NGeElwYVVsSHVRUVlLT05iUGk5bDRHQXBlQTdxaGxlOU9VS2RMRGpiV2Nfc1JHZnhlZG9tRFY1cGxkZw?oc=5",
-  "created": "2026-12-17T18:30:06+00:00"
  }
 ]
