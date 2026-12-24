@@ -1,5 +1,21 @@
 [
  {
+  "id": "356bdcfa97e9",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒🔥 Fun Fact: Vasily Podkolzin hat in dieser Saison bisher 39 Spiele absolviert und dabei 17 Tore erzielt und 12 Vorlagen gegeben. Das macht zusammen 29 Punkte! Wer hätte gedacht, dass unser Vasily so eine starke Saison spielt? 🙌\n\n#Oilers #LetsGoOilers #Podkolzin",
+  "image": "img/5c57d34b21cf.png",
+  "link": null,
+  "created": "2026-12-24T18:49:13+00:00"
+ },
+ {
+  "id": "3e28741f545d",
+  "type": "News",
+  "text": "📰 NEWS\n\nOilers-Fans aufgepasst! 🏒 The Hockey Writers hat einen Artikel über 10 Promis, die Edmonton die Daumen drücken. Wer dabei ist, verrät der Link. Reinschauen lohnt sich! 🛢️ #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMifkFVX3lxTFB0bHpxQU1zSEpiWVluMnE1OGZ2WlJsc01BWGxNdXR6V01ZOGQ0ZGlPNGtRUFpzQ20yZGZxMmVCd3lLczBzdWhvUkVyVUxvMnlHTXdCZUczQ2NON0hZSHg0Q1VtQVNxOFdLZW5uZkZNXzJ4U1hDdEtST0NJYjMyUQ?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0bHpxQU1zSEpiWVluMnE1OGZ2WlJsc01BWGxNdXR6V01ZOGQ0ZGlPNGtRUFpzQ20yZGZxMmVCd3lLczBzdWhvUkVyVUxvMnlHTXdCZUczQ2NON0hZSHg0Q1VtQVNxOFdLZW5uZkZNXzJ4U1hDdEtST0NJYjMyUQ?oc=5",
+  "created": "2026-12-24T18:49:18+00:00"
+ },
+ {
   "id": "ad2a64c7d2a3",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact für alle Oilers-Fans: Evan Bouchard hat in dieser Saison bisher 42 Vorlagen gesammelt, das ist dreimal so viele wie seine 14 Tore! In 39 Spielen kommt er damit auf starke 56 Punkte. Er ist der Mann hinter so vielen Treffern. 🔥\n\n#Oilers #LetsGoOilers #Bouchard",
@@ -468,21 +484,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94cEpnM3dNVUVTREt0ZDg5U0VTUm9ubGt6Z1ZuYzhOaks0MER6RUJPakhvaTZXakNGSEIxWHl6Wm9MNU53bjBCc3QxWFdaVU1BaFA4cFlwazJnaUZGX0tkMEdzNkYteTJJODZNZnpYZk9JeldTb0liTzR0bw?oc=5",
   "created": "2026-12-19T00:34:51+00:00"
- },
- {
-  "id": "6216a9e8668a",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🏒 Ryan Nugent-Hopkins steht in dieser Saison bei 16 Punkten aus 23 Spielen, mit 5 Toren und starken 11 Vorlagen. Die meisten Scorer-Punkte kommen bei RNH also von hinten raus. Wer macht da mit? 🔥\n\n#Oilers #LetsGoOilers #RNH",
-  "image": "img/fb6bcc196068.png",
-  "link": null,
-  "created": "2026-12-18T16:18:07+00:00"
- },
- {
-  "id": "980b6e6f910b",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Neuer Oilers-Trade und Stan Bowman verrät, was dahintersteckt! Laut Daily Hive erklärt er die Überlegungen hinter dem jüngsten Deal. Mehr Details gibt's im Artikel. Was haltet ihr davon? 👀\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMigAFBVV95cUxPWllZeGtUdi00QlRpTVJlRTFEeGtFWENkWVhWTnJRa2ZET2c0ajhiRXRiZ0FEbVQ3anlwSlZOWGN5bXR4bldIUDJ1ZFZKbDZ5cHlsdlZhSWxXdVRfRHVXRWQwYlQ3OFplOThHTnZMTENZMUJzOXBnOHhVMUw1cnFyOA?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWllZeGtUdi00QlRpTVJlRTFEeGtFWENkWVhWTnJRa2ZET2c0ajhiRXRiZ0FEbVQ3anlwSlZOWGN5bXR4bldIUDJ1ZFZKbDZ5cHlsdlZhSWxXdVRfRHVXRWQwYlQ3OFplOThHTnZMTENZMUJzOXBnOHhVMUw1cnFyOA?oc=5",
-  "created": "2026-12-18T16:18:12+00:00"
  }
 ]
