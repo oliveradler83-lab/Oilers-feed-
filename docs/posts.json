@@ -1,5 +1,21 @@
 [
  {
+  "id": "642357779b7e",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact der Saison: Vasily Podkolzin hat in 39 Spielen 17 Tore erzielt und 12 Vorlagen gegeben. Das macht zusammen 29 Punkte! 🔥 Wer hätte gedacht, dass der Mann so viel Torgefahr und Spielwitz hat? Wir sind richtig stolz! 🙌\n\n#Oilers #LetsGoOilers #Podkolzin",
+  "image": "img/5c57d34b21cf.png",
+  "link": null,
+  "created": "2026-12-25T19:54:06+00:00"
+ },
+ {
+  "id": "ef6831c1695c",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Heiße Neuigkeiten für alle Oilers-Fans! Insider Pierre LeBrun bestätigt: Stan Bowman plant bei den Oilers einen aggressiven Trade. Mehr Details gibt's laut Markerzone.com im Artikel. Was haltet ihr davon? 🔥\n\n#Oilers #LetsGoOilers #Trade\n\nQuelle: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OWGFLbHNIdExqd0VFb1NrN0NNNjZrc3cxMEdoanFRYjVXYU1wSUN1NkFRQy1NS2tjaDBVaHJubWNYQ054TlZhVFhCdzBFWEJXemtRcXNfTUl0bVZXNE5WQg?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OWGFLbHNIdExqd0VFb1NrN0NNNjZrc3cxMEdoanFRYjVXYU1wSUN1NkFRQy1NS2tjaDBVaHJubWNYQ054TlZhVFhCdzBFWEJXemtRcXNfTUl0bVZXNE5WQg?oc=5",
+  "created": "2026-12-25T19:54:11+00:00"
+ },
+ {
   "id": "19f50c1f665b",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\nLeon Draisaitl ist einfach unglaublich! 🔥 In nur 39 Spielen dieser Saison hat er 32 Tore geschossen und 36 Vorlagen gegeben, macht zusammen 68 Punkte! 🏒 Let's go, Leon! #Oilers #LetsGoOilers #Draisaitl",
@@ -468,21 +484,5 @@
   "image": null,
   "link": null,
   "created": "2026-12-19T21:24:35+00:00"
- },
- {
-  "id": "275ea5c99e4e",
-  "type": "News",
-  "text": "📰 NEWS\n\n🥅 Die Frage beschäftigt gerade alle Oilers-Fans: Zahlt sich das neue Torhüter-Setup wirklich aus? Und ist unser Team bereit für einen Stanley-Cup-Run? The Hockey News geht dem nach. Was meint ihr, Oilers-Familie? 🏆\n\n#Oilers #LetsGoOilers #StanleyCup\n\nQuelle: https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEd5OWk1cFA0cXRFcU1kWGhwVndsbnZwMlhTaUw1Sjgtem1admVXREdrTVZpY0dOdkV4a01HMW5Fb1Y0OVhldVBFVTRNVnpXbV84ZExzUVNERWpKczZlSXFqZVB2YjhNd3VOOTdRM0ozSm5xN1M3NkpWYjYtNGtjR3BaU2NzV3IwczlUaTJ0YkRLWXhtQkROcFJJRk5WeHVwODVQUHMxOEFLRGQ0VDJXLVh4QVdNVXljc3JjTzhVbXNBSUI0SllF?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEd5OWk1cFA0cXRFcU1kWGhwVndsbnZwMlhTaUw1Sjgtem1admVXREdrTVZpY0dOdkV4a01HMW5Fb1Y0OVhldVBFVTRNVnpXbV84ZExzUVNERWpKczZlSXFqZVB2YjhNd3VOOTdRM0ozSm5xN1M3NkpWYjYtNGtjR3BaU2NzV3IwczlUaTJ0YkRLWXhtQkROcFJJRk5WeHVwODVQUHMxOEFLRGQ0VDJXLVh4QVdNVXljc3JjTzhVbXNBSUI0SllF?oc=5",
-  "created": "2026-12-19T17:43:09+00:00"
- },
- {
-  "id": "5fb6600b6a32",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun-Fact Time! 🏒 Ryan Nugent-Hopkins hat in dieser Saison in 23 Spielen schon 16 Punkte gesammelt: 5 Tore und 11 Vorlagen! Der Mann ist eine echte Assist-Maschine. 🔥 Wer glaubt, RNH sei nur ein Stille-Post-Spieler, wird gerade eines Besseren belehrt! 🙌\n\n#Oilers #LetsGoOilers #RNH",
-  "image": "img/fb6bcc196068.png",
-  "link": null,
-  "created": "2026-12-19T13:16:55+00:00"
  }
 ]
