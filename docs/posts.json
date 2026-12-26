@@ -1,5 +1,38 @@
 [
  {
+  "id": "7e5dc5138dcc",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Vasily Podkolzin\nB) Kasperi Kapanen\nC) Mattias Ekholm\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: D) Connor McDavid mit 82! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-26T00:05:59+00:00"
+ },
+ {
+  "id": "058704f87eb8",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact der Woche: Vasily Podkolzin hat in dieser Saison in 39 Spielen 17 Tore und 12 Vorlagen aufgelegt. Das macht zusammen 29 Punkte! Wer hätte gedacht, dass er so viel Offensive mitbringt? 🔥 Wie seht ihr seine Saison bisher?\n\n#Oilers #LetsGoOilers #Podkolzin",
+  "image": "img/5c57d34b21cf.png",
+  "link": null,
+  "created": "2026-12-26T00:06:01+00:00"
+ },
+ {
+  "id": "6b97b14187a4",
+  "type": "News",
+  "text": "📰 NEWS\n\nWeihnachtszeit heißt Zeugnistag! 🎄 Oilers Nation hat die Stürmer der Oilers zur Halbzeit der Saison benotet. Drei Spieler haben sich ein glattes A+ verdient, während Trent Frederic leider durchgefallen ist. Wer hat deiner Meinung nach die Bestnote verdient? Ab in den Artikel! 🏒\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMinAFBVV95cUxNbzVLWUJ2RmYwOHRxWlc4ejEwajhsN0M3d1ZIVkJuN1dCQU5jbkY4UHJGRzR5VUtCa3NVUlFOT2pEWUpGYVRCSk9pdEppZFZ5MU10SURTU2NySWlTYjNMbi0tSGtUMzRDRnI0ZGl0dzFCeTVmWTJPc2l6N1ppck1YMEd4czdqdDhFOHRGMkdaSzFBZzYxUTdheXpEUEg?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbzVLWUJ2RmYwOHRxWlc4ejEwajhsN0M3d1ZIVkJuN1dCQU5jbkY4UHJGRzR5VUtCa3NVUlFOT2pEWUpGYVRCSk9pdEppZFZ5MU10SURTU2NySWlTYjNMbi0tSGtUMzRDRnI0ZGl0dzFCeTVmWTJPc2l6N1ppck1YMEd4czdqdDhFOHRGMkdaSzFBZzYxUTdheXpEUEg?oc=5",
+  "created": "2026-12-26T00:06:09+00:00"
+ },
+ {
+  "id": "0028aada54a3",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Heute geht's gegen die Columbus Blue Jackets! Wer das Spiel live verfolgen will, findet bei Yahoo Sports Live-Updates, Statistiken und den Play-by-Play-Verlauf. Einfach reinschauen und mitfiebern! 🔥\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
+  "created": "2026-12-26T00:06:09+00:00"
+ },
+ {
   "id": "642357779b7e",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact der Saison: Vasily Podkolzin hat in 39 Spielen 17 Tore erzielt und 12 Vorlagen gegeben. Das macht zusammen 29 Punkte! 🔥 Wer hätte gedacht, dass der Mann so viel Torgefahr und Spielwitz hat? Wir sind richtig stolz! 🙌\n\n#Oilers #LetsGoOilers #Podkolzin",
@@ -452,37 +485,5 @@
   "image": "img/6b87cbb35a30.png",
   "link": null,
   "created": "2026-12-20T01:02:06+00:00"
- },
- {
-  "id": "6dab0020686d",
-  "type": "Tabelle",
-  "text": "📊 TABELLE\n\nTabellen-Update! 🏒 Die Oilers stehen nach 38 Spielen bei 56 Punkten (26 Siege, 8 Niederlagen, 4 OT-Niederlagen). Das bedeutet Platz 1 in der Pacific Division und Platz 1 in der Western Conference! 🔥 Dazu kommen zwei Siege in Folge. Let's go, Oilers!\n\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-20T01:02:09+00:00"
- },
- {
-  "id": "163e99e1582e",
-  "type": "News",
-  "text": "📰 NEWS\n\nOilers mit Sieg! 🙌 Nach Verlängerung setzt sich Edmonton 3:2 gegen die Mammoth durch. Was für ein Krimi in der Overtime! 🔥 Die Kurzzusammenfassung gibt's auf NHL.com, schaut unbedingt rein! #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUmNxUUZLcEtSVXNGRUt5SjRnMWFlRS1hSmh1M0ZfN1hfLWNsX3VSMnNlakU4MEw5Qm9vZDZzUzhZU3NabGQ5WW5rS0RXczRyZjFnbDM2WW12YUlKTG91aUZFNE55YXpkUU9xVGFhdXpVSmZCeGNaMENmYw?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KUmNxUUZLcEtSVXNGRUt5SjRnMWFlRS1hSmh1M0ZfN1hfLWNsX3VSMnNlakU4MEw5Qm9vZDZzUzhZU3NabGQ5WW5rS0RXczRyZjFnbDM2WW12YUlKTG91aUZFNE55YXpkUU9xVGFhdXpVSmZCeGNaMENmYw?oc=5",
-  "created": "2026-12-20T01:02:17+00:00"
- },
- {
-  "id": "e1e6f2ee61af",
-  "type": "News",
-  "text": "📰 NEWS\n\n🔥 Sieg für die Oilers! Edmonton hat die Mammoth mit 3:2 geschlagen. Besonders hervorzuheben ist Jarry mit einem starken Pass, der zu einem richtig sehenswerten Tor geführt hat! 🏒 Wie die Spieler benotet wurden, steht im Edmonton Journal. Let's go, Oilers! 💙🧡\n\n#Oilers #LetsGoOilers #EdmontonJournal\n\nQuelle: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVE9TaGZvbDVJUXBXMURpTmJSQ3RZOEpCU0NsVjU2eFhKOURleE5MaUVDWDdzY0ZwXzNhLUhId2FFMmhQUUVWWlBKU0lSV2hjN1RYSUJfcFpIMzQ1M256WDF2NkJZdzBPUEI0OFQ1MDlTbll2WGRnQzZJTWR6NE1qeWlQMWJQNk4wTHNSaUFLWF9nSy1jU0JOMlBaZ1RmeWN3eFJ0RFVUSHdhX2F6Z3hQMTB2UUFRZUo3VEJoMGtORktWWUd2UjFXag?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVE9TaGZvbDVJUXBXMURpTmJSQ3RZOEpCU0NsVjU2eFhKOURleE5MaUVDWDdzY0ZwXzNhLUhId2FFMmhQUUVWWlBKU0lSV2hjN1RYSUJfcFpIMzQ1M256WDF2NkJZdzBPUEI0OFQ1MDlTbll2WGRnQzZJTWR6NE1qeWlQMWJQNk4wTHNSaUFLWF9nSy1jU0JOMlBaZ1RmeWN3eFJ0RFVUSHdhX2F6Z3hQMTB2UUFRZUo3VEJoMGtORktWWUd2UjFXag?oc=5",
-  "created": "2026-12-20T01:02:17+00:00"
- },
- {
-  "id": "70804a2c5731",
-  "type": "Vorschau",
-  "text": "🔜 SPIELVORSCHAU\n\nEs ist so weit! 🔥 Am 21.12.2026 um 01:00 Uhr (deutsche Zeit) steigt das Heimspiel gegen die Anaheim Ducks im Rogers Place! Stell den Wecker, mach dir einen Kaffee und zieh dein Oilers-Trikot an. Wir fiebern gemeinsam mit jeder Szene und pushen unsere Jungs bis zur Schlusssirene! Let's go Oilers! 🧡💙\n\n#Oilers #LetsGoOilers #RogersPlace",
-  "image": null,
-  "link": null,
-  "created": "2026-12-19T21:24:35+00:00"
  }
 ]
