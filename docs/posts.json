@@ -1,5 +1,38 @@
 [
  {
+  "id": "bd9b79d9c748",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Leon Draisaitl\nC) Vasily Podkolzin\nD) Evan Bouchard\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: A) Connor McDavid mit 56! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-27T01:35:12+00:00"
+ },
+ {
+  "id": "7bffbaeda71a",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun-Fact-Time! 🏒 Ryan Nugent-Hopkins steht diese Saison bei 16 Punkten aus 25 Spielen: 5 Tore und starke 11 Vorlagen! 🔥 Der Mann spielt uns die Dinger auf, das ist Oilers-Magie pur. Wer hat RNH heute schon gefeiert? 🙌\n\n#Oilers #LetsGoOilers #RNH",
+  "image": "img/fb6bcc196068.png",
+  "link": null,
+  "created": "2026-12-27T01:35:13+00:00"
+ },
+ {
+  "id": "d86409ca6ef7",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Neues Video auf NHL.com: Mike Babcock ist in der RAW-Folge zu sehen! Schaut rein und sagt uns, was ihr davon haltet. 👀\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYVpyUmZ0ZEFnUVRTX3NZLWFpZmlEdHo5ZV95Z0VNaWlFV0Z3bkVLV0lPM2pYQjVfbDZDTkY0UTR1cVB3WnItbHdBZ09Vb3NhTllTR1RaVjlUREZ1eDh6RWxEZ2FWOE1QVHN3QTdjT1Y2U1VvSG1MN3FmS2Y?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYVpyUmZ0ZEFnUVRTX3NZLWFpZmlEdHo5ZV95Z0VNaWlFV0Z3bkVLV0lPM2pYQjVfbDZDTkY0UTR1cVB3WnItbHdBZ09Vb3NhTllTR1RaVjlUREZ1eDh6RWxEZ2FWOE1QVHN3QTdjT1Y2U1VvSG1MN3FmS2Y?oc=5",
+  "created": "2026-12-27T01:35:20+00:00"
+ },
+ {
+  "id": "2f98ccf36402",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Der Trade Deadline rückt näher, und Inside The Rink hat fünf Center ausgemacht, auf die die Oilers ein Auge werfen sollten! Welche Namen dabei fallen, steht im Artikel. Was meint ihr, braucht unser Team noch einen Center? 👀 Schreibt's in die Kommentare! #Oilers #LetsGoOilers #TradeDeadline\n\nQuelle: https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzByQnNfRm55anRUakNBemJNaTY3VlFmNE5HazBiWTlkVkRRUUpLMHFUdmxvMEN2NFk5d1ptU3d1bWFhYVFodVBydUROLUdNVXBXenZKamYtaVM4NHNJYW82NWFRMHNhb2JiRlZoNmdDSXcxNGc3OWdpVTBjM01jYW1UQ0pzUnFVTlAyeTlQUER0MlVkZ3hwbFV1NA?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzByQnNfRm55anRUakNBemJNaTY3VlFmNE5HazBiWTlkVkRRUUpLMHFUdmxvMEN2NFk5d1ptU3d1bWFhYVFodVBydUROLUdNVXBXenZKamYtaVM4NHNJYW82NWFRMHNhb2JiRlZoNmdDSXcxNGc3OWdpVTBjM01jYW1UQ0pzUnFVTlAyeTlQUER0MlVkZ3hwbFV1NA?oc=5",
+  "created": "2026-12-27T01:35:20+00:00"
+ },
+ {
   "id": "fc6f594cf315",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\n🔥 Oilers zuhause! Am 19.12.2026 holen sich Edmonton drei Punkte gegen die Utah Mammoth, 3:2! Entschieden wurde das Ding erst nach Verlängerung/Shootout, was für eine Nervenschlacht! Danke an alle, die mitgefiebert haben! 💙 #Oilers #LetsGoOilers #NHL",
@@ -452,37 +485,5 @@
   "image": "img/19c80e79b691.png",
   "link": null,
   "created": "2026-12-21T02:12:52+00:00"
- },
- {
-  "id": "2ac463ddeda9",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Die voraussichtliche Aufstellung für das Spiel der Oilers gegen die Ducks ist da! Wer spielt, schaut ihr am besten direkt auf NHL.com nach. Wir sind gespannt, wie unsere Jungs ins Spiel gehen! 🔥\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMifkFVX3lxTFB1QmRnVXNraTNCUERGN0NXbFhod29nRzZBNGNIdU5rZVJtYkxGM3A2Tjg5WmZaUXpfaUFVZ1lJclFCbkZtaTRfWExCMktvbXdaSGY4RDdveThzbVRKMXoyMVZDNlRLS2RRZDE2UUoza2hKWU55WFhWN0xVQlZCQQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1QmRnVXNraTNCUERGN0NXbFhod29nRzZBNGNIdU5rZVJtYkxGM3A2Tjg5WmZaUXpfaUFVZ1lJclFCbkZtaTRfWExCMktvbXdaSGY4RDdveThzbVRKMXoyMVZDNlRLS2RRZDE2UUoza2hKWU55WFhWN0xVQlZCQQ?oc=5",
-  "created": "2026-12-21T02:12:58+00:00"
- },
- {
-  "id": "0d52a5f707fc",
-  "type": "News",
-  "text": "📰 NEWS\n\nGute Nachrichten für die Oilers! 🙌 Laut Edmonton Journal gibt es echt positive Neuigkeiten zu einem verletzten Stürmer aus der Top-Reihe. Mehr Details stehen im Artikel, wir halten euch auf dem Laufenden! 🏒\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMixwFBVV95cUxNVm1OeVd5ZlVJbHEzbk9QWGt0SGo4MlM5MTVXNG12X2ZrcklfWmpZRzljZ3ZRTXhKSkF5SFZXQzJFV2RacklqT2twZDNfSGpBYXdpNG5FYUttQUJHVWtCbVJDVV95VnoyV1FzVkloUHVQcmhiVGRmU2ZwZVVZT2JpREpoMEczWTNuQ2EtQXlwT2hWTnpRaDNNQWxZQVRNZkdicUdmNmt4MHUwWFliR1EwLVdNT2duMEVibUxaNEZRNmpBQ1dFZWV3?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVm1OeVd5ZlVJbHEzbk9QWGt0SGo4MlM5MTVXNG12X2ZrcklfWmpZRzljZ3ZRTXhKSkF5SFZXQzJFV2RacklqT2twZDNfSGpBYXdpNG5FYUttQUJHVWtCbVJDVV95VnoyV1FzVkloUHVQcmhiVGRmU2ZwZVVZT2JpREpoMEczWTNuQ2EtQXlwT2hWTnpRaDNNQWxZQVRNZkdicUdmNmt4MHUwWFliR1EwLVdNT2duMEVibUxaNEZRNmpBQ1dFZWV3?oc=5",
-  "created": "2026-12-21T02:12:58+00:00"
- },
- {
-  "id": "2cdeefc14142",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact für alle Oilers-Fans: RNH ist in dieser Saison mehr Passgeber als Torschütze! In 24 Spielen stehen 5 Tore und 11 Vorlagen auf dem Konto, also 16 Punkte. 🏒 Die Scheibe findet ihn, und der Rest vom Team profitiert davon. Wer ist euer Lieblingsassist-König? 👇\n\n#Oilers #LetsGoOilers #RNH",
-  "image": "img/fb6bcc196068.png",
-  "link": null,
-  "created": "2026-12-20T13:26:38+00:00"
- },
- {
-  "id": "47a0763c630a",
-  "type": "News",
-  "text": "📰 NEWS\n\nConnor McDavid hat an einem weiteren Meilensteinabend gezeigt, dass er immer besser wird! 🔥 Sein Fortschritt war wieder klar zu sehen. Wer mehr wissen will, findet die ganze Story bei Sportsnet.ca. 🙌\n\n#Oilers #LetsGoOilers #McDavid\n\nQuelle: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVRTTHc0N0tlNXFyTVlic1pKQ0ZScHd0dmUzWVBIZlhEUlFSdDd4Z2thZDB5andDSjJoMVVGNnFZcHRFbkZtWG1wem1XT01NczVsQXNRT1JWNjB6blF5MXdDczd5THd1cWdvX0o2YkI3c2N3VlUwQ1hUWHhtWmZlSjRzS1N5OUdidHY0ZzBOa01neUlmOF93OHU0TkhZZzREX3FlZDRaMVhzQQ?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVRTTHc0N0tlNXFyTVlic1pKQ0ZScHd0dmUzWVBIZlhEUlFSdDd4Z2thZDB5andDSjJoMVVGNnFZcHRFbkZtWG1wem1XT01NczVsQXNRT1JWNjB6blF5MXdDczd5THd1cWdvX0o2YkI3c2N3VlUwQ1hUWHhtWmZlSjRzS1N5OUdidHY0ZzBOa01neUlmOF93OHU0TkhZZzREX3FlZDRaMVhzQQ?oc=5",
-  "created": "2026-12-20T13:26:42+00:00"
  }
 ]
