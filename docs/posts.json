@@ -1,5 +1,13 @@
 [
  {
+  "id": "0b0d13804e9f",
+  "type": "Tabelle",
+  "text": "📊 TABELLE\n\nTabellen-Update! 🏒 Die Oilers stehen bei 27 Siegen, 8 Niederlagen und 4 OT-Niederlagen aus 39 Spielen, das sind 58 Punkte! Dazu Platz 1 in der Pacific Division und Platz 1 in der Western Conference. 🔥 Die Serie stimmt auch: 3 Siege in Folge! Let's go, Oilers! 🧡 #Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-27T20:48:10+00:00"
+ },
+ {
   "id": "f9f61878d91e",
   "type": "Vorschau",
   "text": "🔜 SPIELVORSCHAU\n\nOilers-Familie, aufgepasst! 🔥 Am 28.12. um 00:00 Uhr (deutsche Zeit) geht's auswärts gegen die Columbus Blue Jackets in der Nationwide Arena. Nachtschicht? Egal! Stellt den Wecker, holt euch Snacks und fiebert mit uns mit. Jeder Schrei zählt, Oilers-Power auch vom Sofa aus! 🏒💙\n\n#Oilers #LetsGoOilers #MitFiebern",
@@ -476,13 +484,5 @@
   "image": null,
   "link": null,
   "created": "2026-12-21T09:00:47+00:00"
- },
- {
-  "id": "bf069040b9b1",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact der Saison: Mathieu Joseph steht nach 39 Spielen bei 16 Punkten, mit 7 Toren und 9 Vorlagen! 🏒 Er hat also mehr Tore vorbereitet als selbst erzielt. Assist-König! 🔥 #Oilers #LetsGoOilers #Hockey",
-  "image": "img/cd595bc1808a.png",
-  "link": null,
-  "created": "2026-12-21T09:00:55+00:00"
  }
 ]
