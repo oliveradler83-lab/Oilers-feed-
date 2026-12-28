@@ -1,5 +1,53 @@
 [
  {
+  "id": "5872fbb2badb",
+  "type": "Spiel",
+  "text": "🏒 SPIELBERICHT\n\nOilers feiern! 🔥 Am 20.12.2026 hat Edmonton zuhause die Anaheim Ducks mit 3:2 geschlagen. Knapper Sieg, aber die drei Punkte sind da! 🏒 Was für ein Spiel für die Fans in Edmonton! 💙🧡\n\n#Oilers #LetsGoOilers #NHL",
+  "image": null,
+  "link": null,
+  "created": "2026-12-28T08:18:29+00:00"
+ },
+ {
+  "id": "badbfceff79e",
+  "type": "Spiel",
+  "text": "🏒 SPIELBERICHT\n\n🏒 Was für ein Krimi! Die Oilers gewinnen auswärts bei den Columbus Blue Jackets mit 4:3, und die Entscheidung fiel erst nach Verlängerung oder Shootout! Am 27.12.2026 hat das Team Nervenstärke pur gezeigt. Die Herzen schlagen hoch, Let's go Oilers! 🔥\n\n#Oilers #LetsGoOilers #NHL",
+  "image": null,
+  "link": null,
+  "created": "2026-12-28T08:18:29+00:00"
+ },
+ {
+  "id": "75f0369a7e76",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🔥 Vasily Podkolzin steht in dieser Saison bei 40 Spielen, 19 Toren und 12 Vorlagen, das macht starke 31 Punkte! 🏒 Wer hätte gedacht, dass unser Russe so viel Scheibe ins Netz bringt? Weiter so, Vasily! 💙🧡\n\n#Oilers #LetsGoOilers #Podkolzin",
+  "image": "img/5c57d34b21cf.png",
+  "link": null,
+  "created": "2026-12-28T08:18:32+00:00"
+ },
+ {
+  "id": "bd109f887a08",
+  "type": "Tabelle",
+  "text": "📊 TABELLE\n\n🏒 Tabellen-Update! Die Oilers haben 28 Siege, 8 Niederlagen und 4 OT-Niederlagen aus 40 Spielen, macht 60 Punkte! 🔥 Das bedeutet Platz 1 in der Pacific Division und Platz 1 in der Western Conference. Dazu kommt eine Serie von 4 Siegen in Folge. Let's go, Oilers!\n\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-28T08:18:34+00:00"
+ },
+ {
+  "id": "9cc081697cb9",
+  "type": "News",
+  "text": "📰 NEWS\n\nDie Oilers gewinnen weiter! 🔥 Gegen die CBJ stach vor allem McDavid heraus. Wie die Spieler abgeschnitten haben, steht in den Player Grades des Edmonton Journal. Schaut unbedingt rein! 🏒\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXNNek9BUU04MzkxOHozMnpiZnNsSG1ETlN1aHEyeHowdkloMHVfNmVnSFF4WG1nVTRfTXUzYjQ0TFpaRTVJZ25sWDduRFV5OWwzM1h6dF9IMkRlYnNWVEhBakw4RlNiWm1yQmNjRTZyc0xNamNNckZ6d2tzQ1ZISGpVSG1Yb1JMS3lvSTJUcmh2R05URG82NmtubGtnVWNa?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOXNNek9BUU04MzkxOHozMnpiZnNsSG1ETlN1aHEyeHowdkloMHVfNmVnSFF4WG1nVTRfTXUzYjQ0TFpaRTVJZ25sWDduRFV5OWwzM1h6dF9IMkRlYnNWVEhBakw4RlNiWm1yQmNjRTZyc0xNamNNckZ6d2tzQ1ZISGpVSG1Yb1JMS3lvSTJUcmh2R05URG82NmtubGtnVWNa?oc=5",
+  "created": "2026-12-28T08:18:42+00:00"
+ },
+ {
+  "id": "3dab4ffb1620",
+  "type": "News",
+  "text": "📰 NEWS\n\nMcDavid mit dem Overtime-Siegtreffer! 🔥 Die Oilers haben die Blue Jackets bezwungen, und McDavid hat dabei auch seine Punkteserie weiter ausgebaut. Was für ein Abend für Edmonton! 🏒\n\n#Oilers #LetsGoOilers #McDavid\n\nQuelle: https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzZzbDQ1dnpFejBHbEliVHplRUJoYXhsMmVKeGpMX29XN2YyQWRpQm9jMUZ0d2VXanNmVnZzbjZ6bWVOUmtnVGN6WmNZbEFXblN6MTJEQ1VZUTNMRmZHeVo0bUFSXzZmS0d0ZHFYUFFzSS0waG9ucDI4U09KTFEwajl3bENRX0FiRktzMFJQc0x3UGVESUVSdXlPVGpPSzl2QWR6aHNEbFBYNTJTNGZvdS1n?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzZzbDQ1dnpFejBHbEliVHplRUJoYXhsMmVKeGpMX29XN2YyQWRpQm9jMUZ0d2VXanNmVnZzbjZ6bWVOUmtnVGN6WmNZbEFXblN6MTJEQ1VZUTNMRmZHeVo0bUFSXzZmS0d0ZHFYUFFzSS0waG9ucDI4U09KTFEwajl3bENRX0FiRktzMFJQc0x3UGVESUVSdXlPVGpPSzl2QWR6aHNEbFBYNTJTNGZvdS1n?oc=5",
+  "created": "2026-12-28T08:18:42+00:00"
+ },
+ {
   "id": "af6f6f407c84",
   "type": "Vorschau",
   "text": "🔜 SPIELVORSCHAU\n\nLeute, aufgepasst! 🔥 Am 29.12. um 01:00 Uhr deutscher Zeit geht's auswärts gegen die Washington Capitals in die Capital One Arena! Ja, das wird eine späte Nacht, aber genau dafür sind wir Oilers-Fans da. Stellt den Wecker, holt euch Snacks und dreht die Lautstärke hoch. Wer schaut mit? Schreibt's in die Gruppe! 🏒💙\n\n#Oilers #LetsGoOilers #GoOilersGo",
@@ -436,54 +484,5 @@
   "image": "img/16536e777c2d.png",
   "link": null,
   "created": "2026-12-22T16:51:49+00:00"
- },
- {
-  "id": "c05407228db0",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Neuer Artikel von der New York Times: Was läuft bei den Edmonton Oilers gerade richtig gut, und welche Baustellen sind noch ungelöst? Lohnt sich auf jeden Fall! Was siehst du als größte Stärke, und wo hakt es für dich noch? 👇 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2hqYVNRVURfUEwtZDY5aDJvQ0FDZ0VWX1dSM2Q5QTdYRnZtT1M5UEVQa2hnOTJjZFRyakJMZ0tWU0gwSHB2VDlyNHhkemNkXzhFRGtDcVFxVEZkUllSVFI5aW8tUlhtUEpYTnRvSHFyRzY1SnZzSzljWTVRQVNIUEZuTmJLVFhUa2hRZVJBWDhrWFRqSFBqWE5XcG5QRTg?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2hqYVNRVURfUEwtZDY5aDJvQ0FDZ0VWX1dSM2Q5QTdYRnZtT1M5UEVQa2hnOTJjZFRyakJMZ0tWU0gwSHB2VDlyNHhkemNkXzhFRGtDcVFxVEZkUllSVFI5aW8tUlhtUEpYTnRvSHFyRzY1SnZzSzljWTVRQVNIUEZuTmJLVFhUa2hRZVJBWDhrWFRqSFBqWE5XcG5QRTg?oc=5",
-  "created": "2026-12-22T16:51:55+00:00"
- },
- {
-  "id": "abe1b83d8a1e",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact der Woche: Evan Bouchard hat in dieser Saison 42 Vorlagen gesammelt, aber \"nur\" 14 Tore erzielt. Das heißt: Für jedes seiner Tore hat er drei Vorlagen gegeben! 🤯 Insgesamt steht er bei 56 Punkten in 39 Spielen. Der Mann ist der Spielmacher, den wir lieben! 🔥\n\n#Oilers #LetsGoOilers #Bouchard",
-  "image": "img/ccb4cb73162c.png",
-  "link": null,
-  "created": "2026-12-22T08:59:53+00:00"
- },
- {
-  "id": "b4c9bd85736f",
-  "type": "News",
-  "text": "📰 NEWS\n\nGute Nachrichten, Oilers-Fans! 🙌 Janmark ist von der Verletztenliste (LTIR) aktiviert worden. Nach der Pause steht sein Saisondebüt bevor. Wir sind richtig gespannt! 🔥 #Oilers #LetsGoOilers #Janmark\n\nQuelle: https://news.google.com/rss/articles/CBMiowFBVV95cUxOck8tcklvRlp2bnJTUzFXT0g2SlJfSEFsMGE2c0VybldOT0ZSOFVqMFZxYU50dHJFN1NvaC1qRjdTQ25XYWFWeW5TWWtVc3poMnZCTFZxMU1iQWhTYzZRYzZQNUtrZF9jMTBhenJFa25QVDJGeEJzZzhkQ0R5Um8wZ1cyUUtYcTNYbUU4WExfNjlLeFU0bmpzTENDRVAzX1RpOWhz?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOck8tcklvRlp2bnJTUzFXT0g2SlJfSEFsMGE2c0VybldOT0ZSOFVqMFZxYU50dHJFN1NvaC1qRjdTQ25XYWFWeW5TWWtVc3poMnZCTFZxMU1iQWhTYzZRYzZQNUtrZF9jMTBhenJFa25QVDJGeEJzZzhkQ0R5Um8wZ1cyUUtYcTNYbUU4WExfNjlLeFU0bmpzTENDRVAzX1RpOWhz?oc=5",
-  "created": "2026-12-22T09:00:00+00:00"
- },
- {
-  "id": "6deedec81e8b",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Gute Nachricht für alle Oilers-Fans: Laut Oil On Whyte haben unsere Oilers wieder zu ihrer Form aus der Saison 1984/85 gefunden! Das weckt Erinnerungen an glorreiche Zeiten. Mal sehen, ob das Team diesen Schwung mitnehmen kann. 🔥\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMijgFBVV95cUxQcktKSHJtNlN3NzRMY2tyUlh2WlRYcFpURDA0Rk9ZNklwS2J2S0ZnZ0d5TXFSY1M5UVRlSHNrbFRndlhuS3dnRDJVOTZ2b1hKYkZKWWh6ZHJ0MDduQkptaEhNWWZaazctR1lwdXF1R1dlbUJGNXdYR3VnbFlCVEJENE5FYVN3N0VIU1k4Q3JR?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcktKSHJtNlN3NzRMY2tyUlh2WlRYcFpURDA0Rk9ZNklwS2J2S0ZnZ0d5TXFSY1M5UVRlSHNrbFRndlhuS3dnRDJVOTZ2b1hKYkZKWWh6ZHJ0MDduQkptaEhNWWZaazctR1lwdXF1R1dlbUJGNXdYR3VnbFlCVEJENE5FYVN3N0VIU1k4Q3JR?oc=5",
-  "created": "2026-12-22T09:00:00+00:00"
- },
- {
-  "id": "8248b14abdc8",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Connor McDavid\nB) Mattias Ekholm\nC) Evan Bouchard\nD) Leon Draisaitl\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: A) Connor McDavid mit 82! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-22T01:30:16+00:00"
- },
- {
-  "id": "e87c0d1b673e",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Connor McDavid hat in dieser Saison erst 39 Spiele gebraucht, um 82 Punkte zu sammeln! Dazu kommen 26 Tore und 56 Vorlagen. Das sind über zwei Punkte pro Spiel. Einfach unfassbar! 🔥\n\n#Oilers #LetsGoOilers #McDavid",
-  "image": "img/a0ea9f702ee5.png",
-  "link": null,
-  "created": "2026-12-22T01:30:18+00:00"
  }
 ]
