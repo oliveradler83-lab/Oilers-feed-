@@ -1,5 +1,21 @@
 [
  {
+  "id": "ee5b44dbbf40",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact der Woche! 🏒 Mattias Ekholm hat in dieser Saison bisher 38 Spiele absolviert und dabei 18 Punkte gesammelt: 4 Tore und 14 Vorlagen! 🔥 Ein echter Playmaker auf der Verteidigung, der seine Mitspieler immer wieder perfekt bedient. Wer hat sein bestes Assist dieser Saison gesehen? 👀\n\n#Oilers #LetsGoOilers #Ekholm",
+  "image": "img/6b87cbb35a30.png",
+  "link": null,
+  "created": "2026-12-28T20:04:58+00:00"
+ },
+ {
+  "id": "1f2f04ef91c6",
+  "type": "News",
+  "text": "📰 NEWS\n\nDer Athletic sieht drei Edmonton Oilers, die in der zweiten Saisonhälfte richtig aufdrehen könnten! 🔥 Welche Spieler das sind, steht im Artikel, also unbedingt reinlesen! 🏒 Wer tippt ihr als Gamechanger? 👀\n\n#Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDBLLUJyaGxpRU56Sm42c2tCd0IwZkRoVUxCOEl0VGxpNmNxT1dzbGxwTk1IOWtZa1dZQVVUVDliRkJSdTRJNjdoOU1SWHNnLW8tclJoQXJteDJzczZ6U25UMGtNaTVOWFZheGduSTRBZm5oTnhfS3BaRjJzVjlmMG1vdWh1Ui1JVDdsakR4Rkk?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDBLLUJyaGxpRU56Sm42c2tCd0IwZkRoVUxCOEl0VGxpNmNxT1dzbGxwTk1IOWtZa1dZQVVUVDliRkJSdTRJNjdoOU1SWHNnLW8tclJoQXJteDJzczZ6U25UMGtNaTVOWFZheGduSTRBZm5oTnhfS3BaRjJzVjlmMG1vdWh1Ui1JVDdsakR4Rkk?oc=5",
+  "created": "2026-12-28T20:05:03+00:00"
+ },
+ {
   "id": "5872fbb2badb",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\nOilers feiern! 🔥 Am 20.12.2026 hat Edmonton zuhause die Anaheim Ducks mit 3:2 geschlagen. Knapper Sieg, aber die drei Punkte sind da! 🏒 Was für ein Spiel für die Fans in Edmonton! 💙🧡\n\n#Oilers #LetsGoOilers #NHL",
@@ -468,21 +484,5 @@
   "image": null,
   "link": null,
   "created": "2026-12-23T02:28:12+00:00"
- },
- {
-  "id": "a816ddfe8394",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans! 🏒 Ryan Nugent-Hopkins hat in dieser Saison schon 25 Spiele absolviert und dabei 5 Tore und 11 Vorlagen gesammelt. Das macht stolze 16 Punkte! 🔥 Wer hätte gedacht, dass RNH so stark vor dem Tor steht? Let's go, RNH! 💙🧡\n\n#Oilers #LetsGoOilers #RNH",
-  "image": "img/fb6bcc196068.png",
-  "link": null,
-  "created": "2026-12-23T02:28:14+00:00"
- },
- {
-  "id": "95838f4c8238",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact für alle Oilers-Fans: Leon Draisaitl hat in dieser Saison erst 39 Spiele absolviert und dabei schon 68 Punkte gesammelt, davon 32 Tore und 36 Vorlagen! 🔥 Was für eine Quote, Leon, weiter so! 🏒 #Oilers #LetsGoOilers #Draisaitl",
-  "image": "img/16536e777c2d.png",
-  "link": null,
-  "created": "2026-12-22T16:51:49+00:00"
  }
 ]
