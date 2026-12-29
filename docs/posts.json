@@ -1,5 +1,29 @@
 [
  {
+  "id": "4d446aeafecc",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Connor McDavid hat in dieser Saison nach 41 Spielen schon 87 Punkte auf dem Konto! 28 Tore und 59 Vorlagen, das ist einfach Wahnsinn. Mit über zwei Punkten pro Spiel ist er die Maschine, die wir alle lieben! 🔥\n\n#Oilers #LetsGoOilers #McDavid",
+  "image": "img/a0ea9f702ee5.png",
+  "link": null,
+  "created": "2026-12-29T11:09:02+00:00"
+ },
+ {
+  "id": "33fb3af0cf6e",
+  "type": "News",
+  "text": "📰 NEWS\n\nAutsch, das tut weh 😤 Die Washington Capitals waren den Oilers körperlich überlegen, und Babcock sagt klipp und klar: „Something we gotta address“. Es müssen also Veränderungen her. Mal sehen, wie die Jungs drauf reagieren 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMinwFBVV95cUxORVNjd1EwR0Fjejlibmd2X3lhSDQ5YUxFMjFjMTdubVBXMUJHUWxVTTRtTGxMa2pzTlBEZ050TlNybkltZTNkVnE1OXAyNC1zeU9oZTNxM3RqQ0oxVTRfYk5Fc2d5MkU4UTM0bzk2eGVqcGdqeklzblhYZUY3LWlOODFHVzc4WFlKcmVJNkh2RGwycTRyRTZYRmZseGE1Y3c?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVNjd1EwR0Fjejlibmd2X3lhSDQ5YUxFMjFjMTdubVBXMUJHUWxVTTRtTGxMa2pzTlBEZ050TlNybkltZTNkVnE1OXAyNC1zeU9oZTNxM3RqQ0oxVTRfYk5Fc2d5MkU4UTM0bzk2eGVqcGdqeklzblhYZUY3LWlOODFHVzc4WFlKcmVJNkh2RGwycTRyRTZYRmZseGE1Y3c?oc=5",
+  "created": "2026-12-29T11:09:13+00:00"
+ },
+ {
+  "id": "2da2096d9c1e",
+  "type": "News",
+  "text": "📰 NEWS\n\nAutsch, Oilers! 😬 Gegen die Capitals ist klar geworden, wo es hakt: Der Mannschaft fehlte die Physis. Laut Sportsnet wurde genau diese Schwachstelle in der Niederlage knallhart aufgedeckt. Jetzt heißt es: Köpfe hoch, mehr Körpereinsatz zeigen und zurückkommen! 💪 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMilwFBVV95cUxNeF9NZGFJSTdyVDVpdEVkN19uY2VFVTFwTGVJS3BCRVZOMnNqbWxLV3ZlRFFzUHk4eFdvSEgyd1dqcU9zVVlKbDNYSkowTzdHVVhzaGlPZkJDRkZtTV8xMy1qX1gzbVBvdHZKVWlEZVlPMEJnbXBRaVBQZHhValBldzdXRzJUT0VLcC1HQXBIN1NJYUc3N3Yw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeF9NZGFJSTdyVDVpdEVkN19uY2VFVTFwTGVJS3BCRVZOMnNqbWxLV3ZlRFFzUHk4eFdvSEgyd1dqcU9zVVlKbDNYSkowTzdHVVhzaGlPZkJDRkZtTV8xMy1qX1gzbVBvdHZKVWlEZVlPMEJnbXBRaVBQZHhValBldzdXRzJUT0VLcC1HQXBIN1NJYUc3N3Yw?oc=5",
+  "created": "2026-12-29T11:09:13+00:00"
+ },
+ {
   "id": "33d5a3631aa2",
   "type": "Spiel",
   "text": "🏒 SPIELBERICHT\n\nSchade, Oilers! 😤 Auswärts bei den Washington Capitals hat es am 28.12.2026 leider nicht gereicht, Endstand 2:4 aus Oilers-Sicht. Kopf hoch, Jungs, das nächste Spiel kommt bestimmt! 💙 #Oilers #LetsGoOilers",
@@ -460,29 +484,5 @@
   "image": "img/19c80e79b691.png",
   "link": null,
   "created": "2026-12-24T03:20:52+00:00"
- },
- {
-  "id": "35d722ee3c62",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Die Oilers suchen anscheinend wieder nach Verstärkung! Laut einem Insider im Edmonton Journal ist ein weiterer Center bei den Trade-Plänen eine klare Priorität. Was meint ihr, wer könnte da passen? 👀 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcWZ3WnhfT091V2xHWGFnY19pWTlHVHZfeTVqVm5ZSTFpU241ZDFCVDduT0JGOWlJZENqWHdhazI2QU9jT0JpaGFqeW03d1FNamg4NTRENmhSMnVlMHVGelhiaUdYX2xhRi13UE42T29aVDhDLTZoTkEzMDhCdWYtcmdiMXVwNXZ0aEFxbkxQbEQxODV0RUFnaG1zSHRwS1pkMlYxblU1NkpsRktoa1V5YUpVdWxhSW1FM0ZIQ29PRTlWRU5manY4NG5SWmIteGc2OFI5U1JGRkZWcDg?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcWZ3WnhfT091V2xHWGFnY19pWTlHVHZfeTVqVm5ZSTFpU241ZDFCVDduT0JGOWlJZENqWHdhazI2QU9jT0JpaGFqeW03d1FNamg4NTRENmhSMnVlMHVGelhiaUdYX2xhRi13UE42T29aVDhDLTZoTkEzMDhCdWYtcmdiMXVwNXZ0aEFxbkxQbEQxODV0RUFnaG1zSHRwS1pkMlYxblU1NkpsRktoa1V5YUpVdWxhSW1FM0ZIQ29PRTlWRU5manY4NG5SWmIteGc2OFI5U1JGRkZWcDg?oc=5",
-  "created": "2026-12-24T03:21:01+00:00"
- },
- {
-  "id": "c2a176c583dd",
-  "type": "News",
-  "text": "📰 NEWS\n\nHeiße Gerüchte aus der Trade-Küche! 🔥 Laut einem Insider von NHL Trade Rumors hat bei den Oilers ein Trade-Ziel oberste Priorität. Details nennt die Meldung bisher leider noch nicht, aber sobald es neue Infos gibt, sind wir dabei! 👀 #Oilers #LetsGoOilers #NHLTradeRumors\n\nQuelle: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNk9IN1RxWmc5ZFlDWVVDa3VpTTNLSmNmMWVkVkpSUVEtTWllN25PVE13cEFzNlpBRmhWWmhtaU5xeU1WbF9Fc284M3BaYTZxOTlKTDQ4QldvSUVlRkZiRGtYd2lHYk5NUTRzT3ByenRVaVFMOGplUnJsSlNodTUwSFViTW1jcDJi?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNk9IN1RxWmc5ZFlDWVVDa3VpTTNLSmNmMWVkVkpSUVEtTWllN25PVE13cEFzNlpBRmhWWmhtaU5xeU1WbF9Fc284M3BaYTZxOTlKTDQ4QldvSUVlRkZiRGtYd2lHYk5NUTRzT3ByenRVaVFMOGplUnJsSlNodTUwSFViTW1jcDJi?oc=5",
-  "created": "2026-12-24T03:21:01+00:00"
- },
- {
-  "id": "09cf251f599f",
-  "type": "News",
-  "text": "📰 NEWS\n\n🎅 Oilers Nation fragt: Was muss der Weihnachtsmann den Edmonton Oilers unter den Baum legen? 🏒 Schreibt uns eure Wunschliste in die Kommentare, wir sind gespannt! 🎁 #Oilers #LetsGoOilers #Weihnachten\n\nQuelle: https://news.google.com/rss/articles/CBMif0FVX3lxTE9Sd2NWaEozb05Sdnd1anFoR01UTnFXMWlOeHVKWVhXb1o3aWZXLU5rd1lmY3pOTDRjWHo2SE41aFNKYnkzTVZqT3lFRjN1MmlZQ0I4ZkJpLWRjbVd2dnQ4Nk1saE5LWFgxV0cxRmthdnMzaWl5MFB0akQ3Unh2NVk?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Sd2NWaEozb05Sdnd1anFoR01UTnFXMWlOeHVKWVhXb1o3aWZXLU5rd1lmY3pOTDRjWHo2SE41aFNKYnkzTVZqT3lFRjN1MmlZQ0I4ZkJpLWRjbVd2dnQ4Nk1saE5LWFgxV0cxRmthdnMzaWl5MFB0akQ3Unh2NVk?oc=5",
-  "created": "2026-12-23T23:03:14+00:00"
  }
 ]
