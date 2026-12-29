@@ -1,5 +1,21 @@
 [
  {
+  "id": "4e94428388a1",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für Oilers-Fans! 🏒 Ryan Nugent-Hopkins steht in dieser Saison nach 27 Spielen bei 16 Punkten: 5 Tore und starke 11 Vorlagen! 🔥 Wer ist eure Nummer-1-Vorlagengeber? Schreibt's in die Kommentare! 👇\n\n#Oilers #LetsGoOilers #RNH",
+  "image": "img/fb6bcc196068.png",
+  "link": null,
+  "created": "2026-12-29T18:53:36+00:00"
+ },
+ {
+  "id": "b26d6b2ddd00",
+  "type": "News",
+  "text": "📰 NEWS\n\nAutsch, Oilers! 😤 Gegen die Washington Capitals ist den Jungs die Puste ausgegangen, und das Spiel ging verloren. Wie die einzelnen Spieler abgeschnitten haben, steht in den Player Grades vom Edmonton Journal. Schaut rein und sagt uns, wer eurer Meinung nach geliefert hat! 🏒\n\n#Oilers #LetsGoOilers #Capitals\n\nQuelle: https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnRTLVA5UkJ2NTVxU2NSWk5GTDAxYUk3YUhER2J1QXM2MmpyS2U0RkFYXzkwcWtTUW1fb1Bod2FJRXlHMDJLcTZySWVvU1BYTThMOTN0WEJ5TFBUUHA5SHVHaVJ5NVRqTTFyWXZlLXdPQVYybDAwMDlTWWo3a1F2UDFMTjRvSGswZ3FzRnNObVBSYXpCaDVrNTFXd3ZZWHpXNHFuV1BfRHFqcFFm?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRnRTLVA5UkJ2NTVxU2NSWk5GTDAxYUk3YUhER2J1QXM2MmpyS2U0RkFYXzkwcWtTUW1fb1Bod2FJRXlHMDJLcTZySWVvU1BYTThMOTN0WEJ5TFBUUHA5SHVHaVJ5NVRqTTFyWXZlLXdPQVYybDAwMDlTWWo3a1F2UDFMTjRvSGswZ3FzRnNObVBSYXpCaDVrNTFXd3ZZWHpXNHFuV1BfRHFqcFFm?oc=5",
+  "created": "2026-12-29T18:53:42+00:00"
+ },
+ {
   "id": "4d446aeafecc",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Connor McDavid hat in dieser Saison nach 41 Spielen schon 87 Punkte auf dem Konto! 28 Tore und 59 Vorlagen, das ist einfach Wahnsinn. Mit über zwei Punkten pro Spiel ist er die Maschine, die wir alle lieben! 🔥\n\n#Oilers #LetsGoOilers #McDavid",
@@ -467,22 +483,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ua210SFo0ZDFhUGI1eVBaOEhWaFdCMWNMcUcweHFIa1ZKUjlmUWRWNVI5VWNRZmpoZFo0Y0toS3pvYUdRRFUxYkpkN0gzQ01tT1ZlTnZlUU1JTnVzRVg5d3RiVXBzMDlDSDZfOFlDbFRqU0o4bjFQY2JFOWw?oc=5",
   "created": "2026-12-24T11:34:40+00:00"
- },
- {
-  "id": "2ee7c2989afe",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Leon Draisaitl\nB) Mattias Ekholm\nC) Vasily Podkolzin\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: D) Connor McDavid mit 82! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-24T03:20:51+00:00"
- },
- {
-  "id": "969dcd97da94",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Kasperi Kapanen steht in dieser Saison bei 19 Punkten aus 39 Spielen! Dazu kommen 8 Tore und 11 Vorlagen. Macht richtig Spaß, ihm zuzusehen! 🔥\n\n#Oilers #LetsGoOilers #Kapanen",
-  "image": "img/19c80e79b691.png",
-  "link": null,
-  "created": "2026-12-24T03:20:52+00:00"
  }
 ]
