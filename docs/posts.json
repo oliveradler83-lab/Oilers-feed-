@@ -1,5 +1,21 @@
 [
  {
+  "id": "26034a1b7bd4",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Leon Draisaitl steht in dieser Saison nach 41 Spielen bei 73 Punkten! Das sind 32 Tore und 41 Vorlagen. Jeder Punkt zählt also entweder als Tor oder als Assist 😍 Wer bringt so eine Bilanz? #Oilers #LetsGoOilers #Draisaitl",
+  "image": "img/16536e777c2d.png",
+  "link": null,
+  "created": "2026-12-30T16:12:49+00:00"
+ },
+ {
+  "id": "c00e64b00ba3",
+  "type": "News",
+  "text": "📰 NEWS\n\nWelche Spieler könnten die Oilers noch weiterbringen? 🤔 The Athletic bzw. die NYT beschäftigen sich mit möglichen Trade-Targets und fragen, ob Mike Babcock die Liste wohl abnicken würde. Lest rein und sagt uns, wen ihr auf der Wunschliste seht! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMipAFBVV95cUxOVm5LdXJKVnhsMHVTVkp1X1VsRGV2S0RxZ3ZQTG8wZ0Y5OHgyc2VJVFRFbV9HVjAzZTdNQ1VyaHhSVl9ZMDdmSmZZbzVxX3lrQ3FiSFlxQ1pPYlFaS0g1eVZoOEZKMWpuZlFzZWZxY3dvYnFMQ1ZiMzdYaTV5WGVGS2dRd294QlBpU2h3YjhjNDZGYks2NzVQOHFXbzFCUzBTTzVUeQ?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVm5LdXJKVnhsMHVTVkp1X1VsRGV2S0RxZ3ZQTG8wZ0Y5OHgyc2VJVFRFbV9HVjAzZTdNQ1VyaHhSVl9ZMDdmSmZZbzVxX3lrQ3FiSFlxQ1pPYlFaS0g1eVZoOEZKMWpuZlFzZWZxY3dvYnFMQ1ZiMzdYaTV5WGVGS2dRd294QlBpU2h3YjhjNDZGYks2NzVQOHFXbzFCUzBTTzVUeQ?oc=5",
+  "created": "2026-12-30T16:12:55+00:00"
+ },
+ {
   "id": "93cbdbacfde8",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Evan Bouchard hat in dieser Saison bisher 44 Vorlagen gesammelt, das sind fast dreimal so viele wie seine 15 Tore! 🔥 Mit 59 Punkten aus 41 Spielen ist er eine echte Offensivwaffe. Wer hat ihn heute im Blick? 👀\n\n#Oilers #LetsGoOilers #EvanBouchard",
@@ -467,22 +483,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NdWpnODlGLVFjMV9MR2h6UEZWQnJ2Z2RZcFA3WDNjMmdyM2ZES18tZHQtaV9hRzd3MThYMTJfY2F2MTlwRzJlUm5TUEZ5aHNkbnR5R2NCRmctSXZXdnVQbG1HX2o3c3dSNE5QMmpNYkstcHQ4TTBNM3hiRU0?oc=5",
   "created": "2026-12-25T13:55:58+00:00"
- },
- {
-  "id": "0e92cd5b5136",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Vorlagen bei den Oilers in dieser Saison?\n\nA) Mattias Ekholm\nB) Connor McDavid\nC) Ryan Nugent-Hopkins\nD) Evan Bouchard\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: B) Connor McDavid mit 56! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-25T06:11:41+00:00"
- },
- {
-  "id": "067a8bdc0695",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact: Kasperi Kapanen hat in dieser Saison mehr Vorlagen (11) als Tore (8) gesammelt! In 39 Spielen kommt er so auf 19 Punkte. Ein echter Teamplayer, der lieber den Pass spielt, als selbst abzuschließen. 🔥 Wer hat ihn heute im Spiel als Vorlagengeber gesehen? 👀\n\n#Oilers #LetsGoOilers #Kapanen",
-  "image": "img/19c80e79b691.png",
-  "link": null,
-  "created": "2026-12-25T06:11:43+00:00"
  }
 ]
