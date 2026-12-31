@@ -1,5 +1,45 @@
 [
  {
+  "id": "7885c85bcb9b",
+  "type": "Spiel",
+  "text": "🏒 SPIELBERICHT\n\n🔥 OILERS SIEG! 🏒 Auswärts bei den Boston Bruins hat Edmonton am 30.12. mit 4:1 gewonnen! Was für eine Leistung, Oilers-Fans, da kann man nur jubeln! 🙌 #Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-31T11:06:05+00:00"
+ },
+ {
+  "id": "38125e65e4e0",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun Fact für Oilers-Fans! 🏒 Mathieu Joseph steht in dieser Saison bei 42 Spielen mit 7 Toren und 9 Vorlagen, also 16 Punkten auf dem Konto. Und die 9 Assists zeigen, dass er nicht nur selbst trifft, sondern seine Mitspieler perfekt in Szene setzt! 🔥\n\n#Oilers #LetsGoOilers #MathieuJoseph",
+  "image": "img/cd595bc1808a.png",
+  "link": null,
+  "created": "2026-12-31T11:06:09+00:00"
+ },
+ {
+  "id": "04c2ad8d595b",
+  "type": "Tabelle",
+  "text": "📊 TABELLE\n\nDie Tabelle sieht richtig stark aus, Oilers-Fans! 🔥 Nach 42 Spielen stehen 29 Siege, 9 Niederlagen und 4 OT-Niederlagen zu Buche, das sind 62 Punkte. Platz 1 in der Pacific Division und Platz 1 in der Western Conference! Dazu kommt die aktuelle Serie: 1 Sieg in Folge. 🏒 #Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-31T11:06:12+00:00"
+ },
+ {
+  "id": "d15b0d53f0dd",
+  "type": "News",
+  "text": "📰 NEWS\n\nDie Oilers sind wieder in Topform! 🔥 Laut Edmonton Journal haben sie die Boston Bruins mit starker Defensive ausgebremst und dabei richtig Killerinstinkt gezeigt. Genau so wollen wir unsere Jungs sehen! 🧡 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWNsSFVuZVVjSzg3akF2VllpOXZrc0ltR1BZWEs1QWZlNWdzeXRIWlBCaUU0aURBSnAzRFo4MFhRRmQtWHF0RG5ZdG9UTG5oYTFOX180QURXU2ktRmV4MzNPc2xCMEtKR1JWcWhfajRkZUZDdXY3dUZfZmk0VG1qeA?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQWNsSFVuZVVjSzg3akF2VllpOXZrc0ltR1BZWEs1QWZlNWdzeXRIWlBCaUU0aURBSnAzRFo4MFhRRmQtWHF0RG5ZdG9UTG5oYTFOX180QURXU2ktRmV4MzNPc2xCMEtKR1JWcWhfajRkZUZDdXY3dUZfZmk0VG1qeA?oc=5",
+  "created": "2026-12-31T11:06:17+00:00"
+ },
+ {
+  "id": "67b1f4d8109d",
+  "type": "News",
+  "text": "📰 NEWS\n\nDie Oilers haben in Boston zugeschlagen und die Bruins mit viel Ausdauer niedergerungen! 🔥 Das ist der siebte Sieg in Folge. Die Serie läuft richtig stark, und man spürt die Energie. Weiter so, Jungs! 🧡\n\n#Oilers #LetsGoOilers #Bruins\n\nQuelle: https://news.google.com/rss/articles/CBMingFBVV95cUxNY1VmSGFyRHZLZmgyaURtNUszZ3B3dWs0bWZZa3hUWGwxdTRWQXV2RzRiRWRUY1RRa0FiNVZWeElNd29xLXpUR0VZa0lnLWNuLWpsQkJMU1JDV2lLcUY3VFFYb3ZWMXBOVjB6MTA4OF9fcXhDNGJNeVFmU2FZVEt0VlRqUGlnOGVkZTQ2RjczTzB4THhoZU9yS2JOWDRRQQ?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY1VmSGFyRHZLZmgyaURtNUszZ3B3dWs0bWZZa3hUWGwxdTRWQXV2RzRiRWRUY1RRa0FiNVZWeElNd29xLXpUR0VZa0lnLWNuLWpsQkJMU1JDV2lLcUY3VFFYb3ZWMXBOVjB6MTA4OF9fcXhDNGJNeVFmU2FZVEt0VlRqUGlnOGVkZTQ2RjczTzB4THhoZU9yS2JOWDRRQQ?oc=5",
+  "created": "2026-12-31T11:06:17+00:00"
+ },
+ {
   "id": "4bf331f14571",
   "type": "Vorschau",
   "text": "🔜 SPIELVORSCHAU\n\nAuswärts bei den Detroit Red Wings! 🔥 Am 02.01.2027 um 21:30 Uhr geht's in der Little Caesars Arena los. Schnappt euch eure Oilers-Trikots, dreht die Lautstärke hoch und fiebert mit, jeder Schuss und jeder Check zählt! Let's go Oilers! 🏒\n#Oilers #LetsGoOilers",
@@ -443,46 +483,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUWF0X0I1dTg1WGxnTzZiODZDLUd1LVlOelZsNmZ3c1RvTGZfbGdqdUtRSzFnSkdPbUJHcjFtOUp4WXBBNlMzSEV6T0JWX2RQU2g0NXVJUDM4ai10MUF0QzBud2V5MG5LU2VVU3ZLZWJqMlctNmZVLWVHM2hvNXdmQlpmSXNHVWVFTWNuWllDQmNtUFpFTDV5cjA1WmZMdDNJMmVnT0FWQ1JKdTJrX2lsU25ZZlFMNGI1aXY2b054Yw?oc=5",
   "created": "2026-12-26T06:00:07+00:00"
- },
- {
-  "id": "516240b7963c",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Die Edmonton Oilers und der Spengler Cup: eine lange Geschichte! Oilers Nation wirft einen Blick auf die Verbindung zwischen Edmonton und diesem traditionsreichen Turnier. Lohnt sich auf jeden Fall, mal reinzulesen! 🔥 #Oilers #LetsGoOilers #SpenglerCup\n\nQuelle: https://news.google.com/rss/articles/CBMidEFVX3lxTFBFS05fcUJrWEtNU0lVU1NOeWxWMjJQTjV6ODAyTVdSRmYzRGxkWGI5dUJvMWRjb3B4UklpNy1tZTVaZ3VGZHFlZkFwOG5nTElMb0xidXlROEhvajhVTVYxRHVDeXBPS1pwNVNaRVMzN2UtRjB3?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFS05fcUJrWEtNU0lVU1NOeWxWMjJQTjV6ODAyTVdSRmYzRGxkWGI5dUJvMWRjb3B4UklpNy1tZTVaZ3VGZHFlZkFwOG5nTElMb0xidXlROEhvajhVTVYxRHVDeXBPS1pwNVNaRVMzN2UtRjB3?oc=5",
-  "created": "2026-12-26T06:00:07+00:00"
- },
- {
-  "id": "7e5dc5138dcc",
-  "type": "Quiz",
-  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Vasily Podkolzin\nB) Kasperi Kapanen\nC) Mattias Ekholm\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
-  "answer": "✅ Auflösung: D) Connor McDavid mit 82! 🔥\n#Oilers #LetsGoOilers",
-  "image": null,
-  "link": null,
-  "created": "2026-12-26T00:05:59+00:00"
- },
- {
-  "id": "058704f87eb8",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact der Woche: Vasily Podkolzin hat in dieser Saison in 39 Spielen 17 Tore und 12 Vorlagen aufgelegt. Das macht zusammen 29 Punkte! Wer hätte gedacht, dass er so viel Offensive mitbringt? 🔥 Wie seht ihr seine Saison bisher?\n\n#Oilers #LetsGoOilers #Podkolzin",
-  "image": "img/5c57d34b21cf.png",
-  "link": null,
-  "created": "2026-12-26T00:06:01+00:00"
- },
- {
-  "id": "6b97b14187a4",
-  "type": "News",
-  "text": "📰 NEWS\n\nWeihnachtszeit heißt Zeugnistag! 🎄 Oilers Nation hat die Stürmer der Oilers zur Halbzeit der Saison benotet. Drei Spieler haben sich ein glattes A+ verdient, während Trent Frederic leider durchgefallen ist. Wer hat deiner Meinung nach die Bestnote verdient? Ab in den Artikel! 🏒\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMinAFBVV95cUxNbzVLWUJ2RmYwOHRxWlc4ejEwajhsN0M3d1ZIVkJuN1dCQU5jbkY4UHJGRzR5VUtCa3NVUlFOT2pEWUpGYVRCSk9pdEppZFZ5MU10SURTU2NySWlTYjNMbi0tSGtUMzRDRnI0ZGl0dzFCeTVmWTJPc2l6N1ppck1YMEd4czdqdDhFOHRGMkdaSzFBZzYxUTdheXpEUEg?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbzVLWUJ2RmYwOHRxWlc4ejEwajhsN0M3d1ZIVkJuN1dCQU5jbkY4UHJGRzR5VUtCa3NVUlFOT2pEWUpGYVRCSk9pdEppZFZ5MU10SURTU2NySWlTYjNMbi0tSGtUMzRDRnI0ZGl0dzFCeTVmWTJPc2l6N1ppck1YMEd4czdqdDhFOHRGMkdaSzFBZzYxUTdheXpEUEg?oc=5",
-  "created": "2026-12-26T00:06:09+00:00"
- },
- {
-  "id": "0028aada54a3",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Heute geht's gegen die Columbus Blue Jackets! Wer das Spiel live verfolgen will, findet bei Yahoo Sports Live-Updates, Statistiken und den Play-by-Play-Verlauf. Einfach reinschauen und mitfiebern! 🔥\n\n#Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
-  "created": "2026-12-26T00:06:09+00:00"
  }
 ]
