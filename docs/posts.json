@@ -1,5 +1,46 @@
 [
  {
+  "id": "4bf331f14571",
+  "type": "Vorschau",
+  "text": "🔜 SPIELVORSCHAU\n\nAuswärts bei den Detroit Red Wings! 🔥 Am 02.01.2027 um 21:30 Uhr geht's in der Little Caesars Arena los. Schnappt euch eure Oilers-Trikots, dreht die Lautstärke hoch und fiebert mit, jeder Schuss und jeder Check zählt! Let's go Oilers! 🏒\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-31T02:47:12+00:00"
+ },
+ {
+  "id": "242184dd4baf",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Mattias Ekholm\nB) Leon Draisaitl\nC) Evan Bouchard\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: D) Connor McDavid mit 87! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2026-12-31T02:47:12+00:00"
+ },
+ {
+  "id": "2864a4432f6c",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Leon Draisaitl hat in dieser Saison genauso viele Vorlagen wie Spiele, nämlich 41! Dazu kommen 32 Tore, also 73 Punkte in 41 Spielen. Einfach unfassbar, was Leon da abliefert! 🏒\n\n#Oilers #LetsGoOilers #Draisaitl",
+  "image": "img/16536e777c2d.png",
+  "link": null,
+  "created": "2026-12-31T02:47:15+00:00"
+ },
+ {
+  "id": "cd68a019b35a",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Die Oilers sind auswärts bei den Bruins! NHL.com hat dazu einen Live-Ticker gestartet, also könnt ihr das Spiel verfolgen, auch wenn ihr gerade nicht vor dem Bildschirm sitzt. Schaut rein und drückt die Daumen! 🔥 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMiekFVX3lxTE9Nckpwa0dDSGRqaS1mbFRoME9LUDBNVTQwMGVfR3NEZHRLZko2aUJWUWZyNVI0QWNyNFhYQ25RdEVkM2Y5VFZuVElILWU4em80bXp5d1BWYzlhaEM5U3c5Zkk3WUZCb0REbTFPV3AxWVhOYVUzbVFTVDN3?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Nckpwa0dDSGRqaS1mbFRoME9LUDBNVTQwMGVfR3NEZHRLZko2aUJWUWZyNVI0QWNyNFhYQ25RdEVkM2Y5VFZuVElILWU4em80bXp5d1BWYzlhaEM5U3c5Zkk3WUZCb0REbTFPV3AxWVhOYVUzbVFTVDN3?oc=5",
+  "created": "2026-12-31T02:47:24+00:00"
+ },
+ {
+  "id": "a191ccd0258e",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒 Oilers Nation stellt die Frage: Sind die Edmonton Oilers hart genug? Mike Babcock hat sich zu dem Thema geäußert, und jetzt diskutieren alle, ob unsere Jungs körperlich und mental mithalten. Was meint ihr? Schreibt's in die Kommentare! 🔥 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3dpNkk4Vk1GMlk4bVUxU3dVWXVGV2xIRURCQmdJbUpZdFVMWUV1M1Nxdkl0MWVBUW9tbnpnczNmWXQwQWE1dEQwcEdtN2p2UkVIYjJYdnNoYnNPcENBbkotLUxSRTdEbkVfSWs1S3JldFdMZ1c2TVo3RmV3R0tYa0dNVkh2VDR6?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3dpNkk4Vk1GMlk4bVUxU3dVWXVGV2xIRURCQmdJbUpZdFVMWUV1M1Nxdkl0MWVBUW9tbnpnczNmWXQwQWE1dEQwcEdtN2p2UkVIYjJYdnNoYnNPcENBbkotLUxSRTdEbkVfSWs1S3JldFdMZ1c2TVo3RmV3R0tYa0dNVkh2VDR6?oc=5",
+  "created": "2026-12-31T02:47:24+00:00"
+ },
+ {
   "id": "26034a1b7bd4",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact: Leon Draisaitl steht in dieser Saison nach 41 Spielen bei 73 Punkten! Das sind 32 Tore und 41 Vorlagen. Jeder Punkt zählt also entweder als Tor oder als Assist 😍 Wer bringt so eine Bilanz? #Oilers #LetsGoOilers #Draisaitl",
@@ -443,45 +484,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOHkyanJ6ZTV3RFhueUhGaDBZQVVtRFBTOGU5dGNxZ2lnVUZpX2N0cG1EeThjYVRYQ1JHYmZlbFRVay1zMHllWFhjSTR6S3kzNEZkTWNvdUMyQWo5Q09FSHlQUVc5bEtweHRBdldqcGtJMjJ5WUQ2QldiZlN3Z0dMRTBpSFk?oc=5",
   "created": "2026-12-26T00:06:09+00:00"
- },
- {
-  "id": "642357779b7e",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact der Saison: Vasily Podkolzin hat in 39 Spielen 17 Tore erzielt und 12 Vorlagen gegeben. Das macht zusammen 29 Punkte! 🔥 Wer hätte gedacht, dass der Mann so viel Torgefahr und Spielwitz hat? Wir sind richtig stolz! 🙌\n\n#Oilers #LetsGoOilers #Podkolzin",
-  "image": "img/5c57d34b21cf.png",
-  "link": null,
-  "created": "2026-12-25T19:54:06+00:00"
- },
- {
-  "id": "ef6831c1695c",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Heiße Neuigkeiten für alle Oilers-Fans! Insider Pierre LeBrun bestätigt: Stan Bowman plant bei den Oilers einen aggressiven Trade. Mehr Details gibt's laut Markerzone.com im Artikel. Was haltet ihr davon? 🔥\n\n#Oilers #LetsGoOilers #Trade\n\nQuelle: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OWGFLbHNIdExqd0VFb1NrN0NNNjZrc3cxMEdoanFRYjVXYU1wSUN1NkFRQy1NS2tjaDBVaHJubWNYQ054TlZhVFhCdzBFWEJXemtRcXNfTUl0bVZXNE5WQg?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OWGFLbHNIdExqd0VFb1NrN0NNNjZrc3cxMEdoanFRYjVXYU1wSUN1NkFRQy1NS2tjaDBVaHJubWNYQ054TlZhVFhCdzBFWEJXemtRcXNfTUl0bVZXNE5WQg?oc=5",
-  "created": "2026-12-25T19:54:11+00:00"
- },
- {
-  "id": "19f50c1f665b",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nLeon Draisaitl ist einfach unglaublich! 🔥 In nur 39 Spielen dieser Saison hat er 32 Tore geschossen und 36 Vorlagen gegeben, macht zusammen 68 Punkte! 🏒 Let's go, Leon! #Oilers #LetsGoOilers #Draisaitl",
-  "image": "img/16536e777c2d.png",
-  "link": null,
-  "created": "2026-12-25T13:55:49+00:00"
- },
- {
-  "id": "c0ab075ab642",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Spieltag! Die Edmonton Oilers treffen am 27. Dezember 2026 auf die Columbus Blue Jackets. Wir sind gespannt, was uns erwartet! 🔥 Ab auf die Couch oder ins Stadion, Oilers-Familie! 💙🧡 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMicEFVX3lxTE9vOXFYT2FObFB6eGV0V0duT01jVnRYazR3TEFHWEkyeERkU0l2aWtwWUNGSmpBNFo1UXVmeXVfWVdZeEJBbHFWQVZQTnFoZlQ4Y3FETlR4cldSbExOYWNNc0FPSUU2UUdoNzBydEFCS28?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vOXFYT2FObFB6eGV0V0duT01jVnRYazR3TEFHWEkyeERkU0l2aWtwWUNGSmpBNFo1UXVmeXVfWVdZeEJBbHFWQVZQTnFoZlQ4Y3FETlR4cldSbExOYWNNc0FPSUU2UUdoNzBydEFCS28?oc=5",
-  "created": "2026-12-25T13:55:58+00:00"
- },
- {
-  "id": "a0228d551bbd",
-  "type": "News",
-  "text": "📰 NEWS\n\nDas Unterzahlspiel der Oilers sieht jetzt ganz anders aus und zahlt sich schon richtig aus! 🔥 Dazu gibt's im Substack die neuesten News und Gerüchte rund um unsere Jungs. Wer wissen will, was genau sich geändert hat, schaut am besten direkt rein. 👀 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMifEFVX3lxTE5NdWpnODlGLVFjMV9MR2h6UEZWQnJ2Z2RZcFA3WDNjMmdyM2ZES18tZHQtaV9hRzd3MThYMTJfY2F2MTlwRzJlUm5TUEZ5aHNkbnR5R2NCRmctSXZXdnVQbG1HX2o3c3dSNE5QMmpNYkstcHQ4TTBNM3hiRU0?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NdWpnODlGLVFjMV9MR2h6UEZWQnJ2Z2RZcFA3WDNjMmdyM2ZES18tZHQtaV9hRzd3MThYMTJfY2F2MTlwRzJlUm5TUEZ5aHNkbnR5R2NCRmctSXZXdnVQbG1HX2o3c3dSNE5QMmpNYkstcHQ4TTBNM3hiRU0?oc=5",
-  "created": "2026-12-25T13:55:58+00:00"
  }
 ]
