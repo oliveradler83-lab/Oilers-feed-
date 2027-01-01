@@ -1,5 +1,38 @@
 [
  {
+  "id": "18f8ee83eda2",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Vasily Podkolzin\nB) Connor McDavid\nC) Leon Draisaitl\nD) Mattias Ekholm\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: B) Connor McDavid mit 89! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2027-01-01T00:44:01+00:00"
+ },
+ {
+  "id": "eea66bcb977d",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\nFun-Fact-Time! 🏒 Ryan Nugent-Hopkins steht diese Saison nach 28 Spielen bei 18 Punkten: 5 Tore und starke 13 Vorlagen! Der Mann sorgt dafür, dass die Scheibe läuft. Wer hätte gedacht, dass \"RNH\" so zuverlässig die Fäden zieht? 🔥\n\n#Oilers #LetsGoOilers #RNH",
+  "image": "img/fb6bcc196068.png",
+  "link": null,
+  "created": "2027-01-01T00:44:02+00:00"
+ },
+ {
+  "id": "a64e4aaf71e3",
+  "type": "News",
+  "text": "📰 NEWS\n\nKann Edmonton Nikita Kucherov wirklich bezahlen? Laut Oil On Whyte: Ja, die Oilers können die Finanzen so hinbekommen, dass es passt! 🏒 Was meint ihr, wäre Kucherov ein Traum für unsere Mannschaft? 🤔 #Oilers #LetsGoOilers #Kucherov\n\nQuelle: https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkctblMyVnhPc1M2VjZFMDMyODJYY1BWeGpKYjEyWERVUVI0YUFacFJ3SUQyNnI0YUd2Z0F2ejd4QXliaC1pX1otTnh4cG5rdUc2LVN2NEU2bl8wU2V1V0RYM0xnUFFieFNfQy1DbXBYQWctdUJHQkpRU18xNnF5MFBQX0JVMGN5NndOVlJwS0VrVDA1WlphdFFFMkpGZkxOdEpfVUJ3?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkctblMyVnhPc1M2VjZFMDMyODJYY1BWeGpKYjEyWERVUVI0YUFacFJ3SUQyNnI0YUd2Z0F2ejd4QXliaC1pX1otTnh4cG5rdUc2LVN2NEU2bl8wU2V1V0RYM0xnUFFieFNfQy1DbXBYQWctdUJHQkpRU18xNnF5MFBQX0JVMGN5NndOVlJwS0VrVDA1WlphdFFFMkpGZkxOdEpfVUJ3?oc=5",
+  "created": "2027-01-01T00:44:12+00:00"
+ },
+ {
+  "id": "ba8fb4cc86af",
+  "type": "News",
+  "text": "📰 NEWS\n\n🏒🔥 Oilers-Prospect Caden Harvey hat bei den Windsor Spitfires gegen die Saginaw Spirit am 30. Dezember sein 14. Tor erzielt! Das Video gibt's bei FloHockey zu sehen. Wer schon den nächsten Oilers-Star aufbauen sieht, darf hier gerne reinschauen! 👀\n\n#Oilers #LetsGoOilers #CadenHarvey\n\nQuelle: https://news.google.com/rss/articles/CBMizgFBVV95cUxPcXlzUVZwc2t1RXlEcmlmeExwYmRYMGNuN29WWXJMSVU3MEZMNFFvel9oMVFPNS1teG92bFRBbVhnbDJweXJGRHNNb0NDUTFJaG1kSnlhck9BWFJYMHlUQnFDVTlYT1JCeFVVX0xaR25YN0Z3VnRVT1k4aE9LWjY2OWdDUThDbHRWWDZfd3RnRlc0SmxCOC15aWhQX0ZMaExQSTNkcFB2QU5FZ1c0ajNTNGN1cjF2ZlUxTTJvQTQ2OU5YMnBRZzNjQ0FHcEkwZw?oc=5",
+  "image": null,
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcXlzUVZwc2t1RXlEcmlmeExwYmRYMGNuN29WWXJMSVU3MEZMNFFvel9oMVFPNS1teG92bFRBbVhnbDJweXJGRHNNb0NDUTFJaG1kSnlhck9BWFJYMHlUQnFDVTlYT1JCeFVVX0xaR25YN0Z3VnRVT1k4aE9LWjY2OWdDUThDbHRWWDZfd3RnRlc0SmxCOC15aWhQX0ZMaExQSTNkcFB2QU5FZ1c0ajNTNGN1cjF2ZlUxTTJvQTQ2OU5YMnBRZzNjQ0FHcEkwZw?oc=5",
+  "created": "2027-01-01T00:44:12+00:00"
+ },
+ {
   "id": "56032f3984e4",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\nFun Fact gefällig? 🤯 Connor McDavid hat in dieser Saison schon 61 Vorlagen gesammelt, mehr als doppelt so viele wie seine 28 Tore! Insgesamt stehen nach 42 Spielen 89 Punkte auf seinem Konto. Der Mann ist einfach eine Maschine! 🏒 #Oilers #LetsGoOilers #McDavid",
@@ -451,37 +484,5 @@
   "image": null,
   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOYVpyUmZ0ZEFnUVRTX3NZLWFpZmlEdHo5ZV95Z0VNaWlFV0Z3bkVLV0lPM2pYQjVfbDZDTkY0UTR1cVB3WnItbHdBZ09Vb3NhTllTR1RaVjlUREZ1eDh6RWxEZ2FWOE1QVHN3QTdjT1Y2U1VvSG1MN3FmS2Y?oc=5",
   "created": "2026-12-27T01:35:20+00:00"
- },
- {
-  "id": "2f98ccf36402",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Der Trade Deadline rückt näher, und Inside The Rink hat fünf Center ausgemacht, auf die die Oilers ein Auge werfen sollten! Welche Namen dabei fallen, steht im Artikel. Was meint ihr, braucht unser Team noch einen Center? 👀 Schreibt's in die Kommentare! #Oilers #LetsGoOilers #TradeDeadline\n\nQuelle: https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzByQnNfRm55anRUakNBemJNaTY3VlFmNE5HazBiWTlkVkRRUUpLMHFUdmxvMEN2NFk5d1ptU3d1bWFhYVFodVBydUROLUdNVXBXenZKamYtaVM4NHNJYW82NWFRMHNhb2JiRlZoNmdDSXcxNGc3OWdpVTBjM01jYW1UQ0pzUnFVTlAyeTlQUER0MlVkZ3hwbFV1NA?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzByQnNfRm55anRUakNBemJNaTY3VlFmNE5HazBiWTlkVkRRUUpLMHFUdmxvMEN2NFk5d1ptU3d1bWFhYVFodVBydUROLUdNVXBXenZKamYtaVM4NHNJYW82NWFRMHNhb2JiRlZoNmdDSXcxNGc3OWdpVTBjM01jYW1UQ0pzUnFVTlAyeTlQUER0MlVkZ3hwbFV1NA?oc=5",
-  "created": "2026-12-27T01:35:20+00:00"
- },
- {
-  "id": "fc6f594cf315",
-  "type": "Spiel",
-  "text": "🏒 SPIELBERICHT\n\n🔥 Oilers zuhause! Am 19.12.2026 holen sich Edmonton drei Punkte gegen die Utah Mammoth, 3:2! Entschieden wurde das Ding erst nach Verlängerung/Shootout, was für eine Nervenschlacht! Danke an alle, die mitgefiebert haben! 💙 #Oilers #LetsGoOilers #NHL",
-  "image": null,
-  "link": null,
-  "created": "2026-12-26T13:14:44+00:00"
- },
- {
-  "id": "43ba16303b50",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\nFun Fact der Woche! 🏒 Mathieu Joseph hat diese Saison bereits 16 Punkte in 39 Spielen gesammelt: 7 Tore und 9 Vorlagen. Starke Arbeit, Joey! 🔥 Wer hätte gedacht, dass er so viel zum Scoring beiträgt? 💙🧡\n\n#Oilers #LetsGoOilers #MathieuJoseph",
-  "image": "img/cd595bc1808a.png",
-  "link": null,
-  "created": "2026-12-26T13:14:48+00:00"
- },
- {
-  "id": "a439afcee8dd",
-  "type": "News",
-  "text": "📰 NEWS\n\n🏒 Achtung, Oilers-Fans! Am 28. Dezember 2026 geht's gegen die Washington Capitals. Die Info dazu kommt von NHL.com. Haltet euch den Termin frei, das wird spannend! 🔥 #Oilers #LetsGoOilers #NHL\n\nQuelle: https://news.google.com/rss/articles/CBMicEFVX3lxTE5uN1NRdXk1YlZWaWxyODRRRlhoTW16UUc3OUhSYXV5SkFZa1FtV1FBb3A1X2hoaFQ2RFNQcGFqREMyVENVSk0wcnJVSEExZGtEenZSRGdPeUd0OWg3bG9UaWptZmh5RkdKaEZrTmZEM1k?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uN1NRdXk1YlZWaWxyODRRRlhoTW16UUc3OUhSYXV5SkFZa1FtV1FBb3A1X2hoaFQ2RFNQcGFqREMyVENVSk0wcnJVSEExZGtEenZSRGdPeUd0OWg3bG9UaWptZmh5RkdKaEZrTmZEM1k?oc=5",
-  "created": "2026-12-26T13:14:53+00:00"
  }
 ]
