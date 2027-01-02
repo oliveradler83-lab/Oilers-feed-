@@ -1,5 +1,22 @@
 [
  {
+  "id": "cc90c4e9bea6",
+  "type": "Quiz",
+  "text": "🧠 OILERS-QUIZ\nWer hat aktuell die meisten Punkte bei den Oilers in dieser Saison?\n\nA) Kasperi Kapanen\nB) Mattias Ekholm\nC) Evan Bouchard\nD) Connor McDavid\n\nAntwort in den Kanal-Reaktionen! 👇",
+  "answer": "✅ Auflösung: D) Connor McDavid mit 89! 🔥\n#Oilers #LetsGoOilers",
+  "image": null,
+  "link": null,
+  "created": "2027-01-02T06:32:18+00:00"
+ },
+ {
+  "id": "111ae5340a09",
+  "type": "Fact",
+  "text": "⭐ FACT DES TAGES\n\n🔥 Fun Fact für alle Oilers-Fans: Vasily Podkolzin hat in dieser Saison 42 Spiele absolviert, 20 Tore erzielt und 12 Vorlagen gegeben. Das macht zusammen 32 Punkte! 🏒 Let's go, Podko! 🧡\n\n#Oilers #LetsGoOilers #Podkolzin",
+  "image": "img/5c57d34b21cf.png",
+  "link": null,
+  "created": "2027-01-02T06:32:22+00:00"
+ },
+ {
   "id": "de83ce4d03f6",
   "type": "Fact",
   "text": "⭐ FACT DES TAGES\n\n🏒 Fun Fact für alle Oilers-Fans: Mattias Ekholm hat in dieser Saison 18 Punkte in 40 Spielen gesammelt, und 14 davon sind Vorlagen! 🎯 Das heißt, über drei Viertel seiner Punkte hat er mit Assists aufgelegt. Der Mann ist ein echter Playmaker! 🔥\n\n#Oilers #LetsGoOilers #Ekholm",
@@ -467,21 +484,5 @@
   "image": "img/19c80e79b691.png",
   "link": null,
   "created": "2026-12-27T16:16:59+00:00"
- },
- {
-  "id": "5f2e78b9adbc",
-  "type": "News",
-  "text": "📰 NEWS\n\nGewagte Prognosen für die Edmonton Oilers im Jahr 2027! 🔥 Bei Oil On Whyte gibt's einen Ausblick, wie es in ein paar Jahren für unsere Oilers aussehen könnte. Was denkt ihr: Wird das so kommen? Schreibt uns eure Meinung! 🏒 #Oilers #LetsGoOilers\n\nQuelle: https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFJoVnlaMjVLV3QyWWJuVXFIZXNqWUtEc3ZRS2hXMll1YmZabWYtNG9vQ0wwRWtGcVM0RkZuU1JxU3lrZ0JqSzBnYVNsT1FHQkRvZlN5QVBVZnhKVTdfdW5qbXZCNk9UaUZhQXVXSzdDV1VOeTM2OVhQSmx6Snc1YnBTRl9OX2piM0NIMA?oc=5",
-  "image": null,
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFJoVnlaMjVLV3QyWWJuVXFIZXNqWUtEc3ZRS2hXMll1YmZabWYtNG9vQ0wwRWtGcVM0RkZuU1JxU3lrZ0JqSzBnYVNsT1FHQkRvZlN5QVBVZnhKVTdfdW5qbXZCNk9UaUZhQXVXSzdDV1VOeTM2OVhQSmx6Snc1YnBTRl9OX2piM0NIMA?oc=5",
-  "created": "2026-12-27T16:17:03+00:00"
- },
- {
-  "id": "62a4606ba5ab",
-  "type": "Fact",
-  "text": "⭐ FACT DES TAGES\n\n🤯 Connor McDavid hat in dieser Saison bisher 39 Spiele absolviert und dabei 82 Punkte gesammelt: 26 Tore und 56 Vorlagen! Das sind mehr als 2 Punkte pro Spiel. Der Mann legt mehr auf, als er selbst trifft. 🏒🔥 #Oilers #LetsGoOilers #McDavid",
-  "image": "img/a0ea9f702ee5.png",
-  "link": null,
-  "created": "2026-12-27T08:54:57+00:00"
  }
 ]
